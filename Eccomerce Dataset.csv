@@ -1,0 +1,1896 @@
+order_id,order_date,product_category,customer_region,unit_price,quantity,total_order_value,fulfilment_status,shipping_days
+ORD-10001,2024-01-01,Electronics,Quebec,258.15,1,258.15,Fulfilled,6
+ORD-10002,2024-01-01,Books,Ontario,26.87,1,26.87,Fulfilled,5
+ORD-10003,2024-01-01,Home & Garden,Quebec,221.9,1,221.9,Fulfilled,4
+ORD-10004,2024-01-01,Home & Garden,Alberta,26.78,2,53.56,Fulfilled,3
+ORD-10005,2024-01-01,Clothing,Ontario,119.24,1,119.24,Fulfilled,3
+ORD-10006,2024-01-02,Home & Garden,Alberta,225.67,1,225.67,Returned,9
+ORD-10007,2024-01-02,Electronics,Ontario,584.33,2,1168.66,Fulfilled,2
+ORD-10008,2024-01-02,Sports & Outdoors,Ontario,80.13,1,80.13,Fulfilled,2
+ORD-10009,2024-01-02,Books,British Columbia,28.13,2,56.26,Fulfilled,3
+ORD-10010,2024-01-03,Sports & Outdoors,Quebec,180.37,1,180.37,Fulfilled,5
+ORD-10011,2024-01-03,Sports & Outdoors,Ontario,113.47,3,340.41,Fulfilled,5
+ORD-10012,2024-01-03,Clothing,Ontario,119.87,1,119.87,Pending,20
+ORD-10013,2024-01-04,Clothing,Ontario,138.7,1,138.7,Fulfilled,2
+ORD-10014,2024-01-04,Sports & Outdoors,British Columbia,231.19,1,231.19,Fulfilled,2
+ORD-10015,2024-01-04,Sports & Outdoors,Quebec,194.33,1,194.33,Fulfilled,3
+ORD-10016,2024-01-04,Clothing,Nova Scotia,86.23,1,86.23,Fulfilled,1
+ORD-10017,2024-01-05,Home & Garden,Alberta,141.08,1,141.08,Fulfilled,4
+ORD-10018,2024-01-05,Home & Garden,Nova Scotia,261.7,1,261.7,Fulfilled,6
+ORD-10019,2024-01-05,Books,Alberta,40.73,1,40.73,Fulfilled,2
+ORD-10020,2024-01-06,Beauty & Personal Care,Manitoba,28.43,1,28.43,Fulfilled,1
+ORD-10021,2024-01-06,Books,Ontario,35.55,1,35.55,Fulfilled,7
+ORD-10022,2024-01-06,Electronics,Nova Scotia,834.06,2,1668.12,Fulfilled,4
+ORD-10023,2024-01-06,Electronics,Manitoba,796.9,2,1593.8,Fulfilled,1
+ORD-10024,2024-01-06,Clothing,Quebec,30.23,1,30.23,Fulfilled,7
+ORD-10025,2024-01-07,Electronics,British Columbia,517.32,1,517.32,Pending,14
+ORD-10026,2024-01-07,Beauty & Personal Care,Manitoba,62.86,1,62.86,Fulfilled,4
+ORD-10027,2024-01-07,Beauty & Personal Care,Quebec,40.66,1,40.66,Fulfilled,2
+ORD-10028,2024-01-07,Electronics,Ontario,520.82,1,520.82,Fulfilled,6
+ORD-10029,2024-01-07,Sports & Outdoors,Ontario,229.18,2,458.36,Fulfilled,2
+ORD-10030,2024-01-07,Clothing,British Columbia,90.09,1,90.09,Pending,17
+ORD-10031,2024-01-08,Clothing,British Columbia,72.91,1,72.91,Fulfilled,3
+ORD-10032,2024-01-08,Clothing,British Columbia,114.77,1,114.77,Returned,4
+ORD-10033,2024-01-08,Electronics,Quebec,730.49,1,730.49,Fulfilled,5
+ORD-10034,2024-01-08,Clothing,British Columbia,56.2,1,56.2,Pending,15
+ORD-10035,2024-01-09,Electronics,Quebec,509.49,1,509.49,Fulfilled,7
+ORD-10036,2024-01-09,Books,Ontario,29.42,1,29.42,Fulfilled,1
+ORD-10037,2024-01-09,Electronics,Ontario,381.85,2,763.7,Fulfilled,3
+ORD-10038,2024-01-09,Clothing,Nova Scotia,149.39,1,149.39,Fulfilled,2
+ORD-10039,2024-01-09,Electronics,Ontario,99.7,1,99.7,Fulfilled,3
+ORD-10040,2024-01-10,Electronics,British Columbia,831.47,1,831.47,Fulfilled,5
+ORD-10041,2024-01-10,Electronics,Ontario,555.77,1,555.77,Fulfilled,1
+ORD-10042,2024-01-10,Beauty & Personal Care,Quebec,50.51,1,50.51,Fulfilled,6
+ORD-10043,2024-01-11,Home & Garden,Ontario,96.7,1,96.7,Fulfilled,3
+ORD-10044,2024-01-11,Clothing,Quebec,58.99,1,58.99,Fulfilled,1
+ORD-10045,2024-01-11,Electronics,Quebec,528.53,1,528.53,Fulfilled,5
+ORD-10046,2024-01-11,Clothing,Nova Scotia,134.5,2,269.0,Fulfilled,2
+ORD-10047,2024-01-11,Clothing,Quebec,59.32,3,177.96,Fulfilled,5
+ORD-10048,2024-01-12,Sports & Outdoors,Quebec,234.98,1,234.98,Pending,12
+ORD-10049,2024-01-12,Electronics,Ontario,520.23,1,520.23,Fulfilled,6
+ORD-10050,2024-01-12,Clothing,Quebec,130.87,1,130.87,Fulfilled,7
+ORD-10051,2024-01-13,Sports & Outdoors,Alberta,39.69,1,39.69,Fulfilled,3
+ORD-10052,2024-01-13,Electronics,British Columbia,649.81,1,649.81,Fulfilled,6
+ORD-10053,2024-01-13,Beauty & Personal Care,Quebec,68.41,1,68.41,Fulfilled,2
+ORD-10054,2024-01-13,Electronics,Ontario,843.11,3,2529.33,Fulfilled,3
+ORD-10055,2024-01-14,Clothing,Ontario,121.41,2,242.82,Fulfilled,5
+ORD-10056,2024-01-14,Sports & Outdoors,Manitoba,82.07,1,82.07,Fulfilled,2
+ORD-10057,2024-01-14,Books,Ontario,39.45,1,39.45,Pending,20
+ORD-10058,2024-01-14,Sports & Outdoors,Quebec,84.59,1,84.59,Fulfilled,4
+ORD-10059,2024-01-14,Books,Alberta,18.89,2,37.78,Fulfilled,3
+ORD-10060,2024-01-14,Books,Manitoba,18.91,1,18.91,Fulfilled,3
+ORD-10061,2024-01-15,Beauty & Personal Care,Ontario,54.89,1,54.89,Returned,8
+ORD-10062,2024-01-15,Beauty & Personal Care,Ontario,77.92,1,77.92,Returned,7
+ORD-10063,2024-01-15,Electronics,Quebec,343.82,2,687.64,Fulfilled,5
+ORD-10064,2024-01-16,Clothing,Quebec,53.1,1,53.1,Fulfilled,7
+ORD-10065,2024-01-16,Home & Garden,Quebec,229.03,1,229.03,Fulfilled,1
+ORD-10066,2024-01-16,Beauty & Personal Care,Manitoba,53.61,1,53.61,Fulfilled,3
+ORD-10067,2024-01-17,Clothing,British Columbia,72.3,1,72.3,Fulfilled,4
+ORD-10068,2024-01-17,Sports & Outdoors,Ontario,194.58,1,194.58,Fulfilled,4
+ORD-10069,2024-01-17,Home & Garden,Ontario,103.89,1,103.89,Fulfilled,6
+ORD-10070,2024-01-17,Clothing,British Columbia,107.82,1,107.82,Fulfilled,7
+ORD-10071,2024-01-17,Sports & Outdoors,Quebec,92.42,1,92.42,Fulfilled,1
+ORD-10072,2024-01-18,Sports & Outdoors,Ontario,73.8,1,73.8,Fulfilled,4
+ORD-10073,2024-01-18,Home & Garden,Alberta,150.23,2,300.46,Fulfilled,6
+ORD-10074,2024-01-18,Sports & Outdoors,British Columbia,83.67,1,83.67,Fulfilled,7
+ORD-10075,2024-01-19,Sports & Outdoors,Ontario,206.89,1,206.89,Fulfilled,5
+ORD-10076,2024-01-19,Clothing,Alberta,79.33,2,158.66,Fulfilled,5
+ORD-10077,2024-01-19,Home & Garden,Nova Scotia,270.13,1,270.13,Fulfilled,5
+ORD-10078,2024-01-20,Clothing,Ontario,131.98,1,131.98,Fulfilled,7
+ORD-10079,2024-01-20,Sports & Outdoors,Alberta,144.68,1,144.68,Fulfilled,1
+ORD-10080,2024-01-20,Sports & Outdoors,Ontario,103.88,2,207.76,Fulfilled,2
+ORD-10081,2024-01-20,Clothing,Quebec,111.82,1,111.82,Fulfilled,5
+ORD-10082,2024-01-20,Home & Garden,Ontario,254.04,1,254.04,Fulfilled,6
+ORD-10083,2024-01-20,Electronics,Manitoba,539.33,1,539.33,Returned,7
+ORD-10084,2024-01-20,Sports & Outdoors,Alberta,239.74,1,239.74,Fulfilled,5
+ORD-10085,2024-01-21,Home & Garden,Ontario,158.54,1,158.54,Fulfilled,7
+ORD-10086,2024-01-21,Clothing,Ontario,80.75,1,80.75,Fulfilled,1
+ORD-10087,2024-01-21,Beauty & Personal Care,Quebec,56.4,1,56.4,Fulfilled,7
+ORD-10088,2024-01-21,Home & Garden,Ontario,129.24,1,129.24,Fulfilled,7
+ORD-10089,2024-01-21,Books,Ontario,48.04,1,48.04,Pending,15
+ORD-10090,2024-01-21,Electronics,Quebec,899.91,1,899.91,Fulfilled,7
+ORD-10091,2024-01-22,Electronics,Ontario,260.18,2,520.36,Fulfilled,2
+ORD-10092,2024-01-22,Electronics,Quebec,529.36,1,529.36,Fulfilled,7
+ORD-10093,2024-01-22,Clothing,Quebec,145.28,1,145.28,Fulfilled,2
+ORD-10094,2024-01-22,Beauty & Personal Care,Ontario,11.79,1,11.79,Fulfilled,4
+ORD-10095,2024-01-22,Clothing,Quebec,29.87,1,29.87,Fulfilled,1
+ORD-10096,2024-01-23,Sports & Outdoors,Alberta,162.08,1,162.08,Returned,3
+ORD-10097,2024-01-23,Clothing,British Columbia,68.16,1,68.16,Fulfilled,7
+ORD-10098,2024-01-23,Clothing,British Columbia,76.35,1,76.35,Pending,15
+ORD-10099,2024-01-23,Sports & Outdoors,British Columbia,191.42,3,574.26,Fulfilled,7
+ORD-10100,2024-01-23,Beauty & Personal Care,Alberta,42.53,2,85.06,Fulfilled,3
+ORD-10101,2024-01-24,Books,Ontario,45.26,1,45.26,Fulfilled,5
+ORD-10102,2024-01-24,Sports & Outdoors,Ontario,138.74,1,138.74,Fulfilled,3
+ORD-10103,2024-01-24,Books,Ontario,45.2,1,45.2,Fulfilled,1
+ORD-10104,2024-01-25,Beauty & Personal Care,Ontario,60.4,1,60.4,Fulfilled,6
+ORD-10105,2024-01-25,Home & Garden,Quebec,148.24,1,148.24,Fulfilled,4
+ORD-10106,2024-01-25,Sports & Outdoors,Ontario,157.93,1,157.93,Fulfilled,4
+ORD-10107,2024-01-25,Beauty & Personal Care,Quebec,34.62,1,34.62,Fulfilled,2
+ORD-10108,2024-01-25,Electronics,Ontario,151.61,1,151.61,Fulfilled,2
+ORD-10109,2024-01-26,Clothing,British Columbia,114.19,3,342.57,Fulfilled,3
+ORD-10110,2024-01-26,Beauty & Personal Care,Alberta,30.73,1,30.73,Fulfilled,6
+ORD-10111,2024-01-26,Home & Garden,Ontario,292.92,1,292.92,Fulfilled,2
+ORD-10112,2024-01-27,Electronics,Ontario,291.68,1,291.68,Fulfilled,1
+ORD-10113,2024-01-27,Clothing,Alberta,34.82,1,34.82,Fulfilled,5
+ORD-10114,2024-01-27,Home & Garden,Ontario,66.02,1,66.02,Fulfilled,2
+ORD-10115,2024-01-27,Electronics,Alberta,565.36,2,1130.72,Fulfilled,5
+ORD-10116,2024-01-27,Clothing,Manitoba,58.65,1,58.65,Fulfilled,5
+ORD-10117,2024-01-27,Home & Garden,Quebec,228.51,2,457.02,Fulfilled,2
+ORD-10118,2024-01-27,Clothing,Ontario,51.17,1,51.17,Fulfilled,4
+ORD-10119,2024-01-28,Home & Garden,Ontario,88.65,1,88.65,Fulfilled,4
+ORD-10120,2024-01-28,Electronics,Ontario,274.86,2,549.72,Fulfilled,7
+ORD-10121,2024-01-28,Beauty & Personal Care,British Columbia,48.11,1,48.11,Pending,21
+ORD-10122,2024-01-28,Electronics,Ontario,723.72,1,723.72,Pending,12
+ORD-10123,2024-01-28,Clothing,British Columbia,59.52,1,59.52,Fulfilled,5
+ORD-10124,2024-01-28,Home & Garden,Ontario,35.95,1,35.95,Fulfilled,3
+ORD-10125,2024-01-28,Electronics,Ontario,623.14,2,1246.28,Fulfilled,1
+ORD-10126,2024-01-29,Books,Quebec,40.51,1,40.51,Fulfilled,4
+ORD-10127,2024-01-29,Beauty & Personal Care,Ontario,50.96,1,50.96,Fulfilled,1
+ORD-10128,2024-01-29,Home & Garden,British Columbia,113.28,1,113.28,Fulfilled,4
+ORD-10129,2024-01-29,Sports & Outdoors,Ontario,237.93,2,475.86,Fulfilled,4
+ORD-10130,2024-01-29,Electronics,Ontario,148.52,2,297.04,Pending,21
+ORD-10131,2024-01-30,Sports & Outdoors,Quebec,120.9,1,120.9,Fulfilled,7
+ORD-10132,2024-01-30,Home & Garden,British Columbia,39.18,1,39.18,Fulfilled,3
+ORD-10133,2024-01-30,Clothing,Quebec,35.78,3,107.34,Fulfilled,2
+ORD-10134,2024-01-31,Electronics,Quebec,519.4,1,519.4,Returned,4
+ORD-10135,2024-01-31,Home & Garden,Ontario,253.83,1,253.83,Fulfilled,5
+ORD-10136,2024-01-31,Sports & Outdoors,British Columbia,136.14,1,136.14,Fulfilled,2
+ORD-10137,2024-01-31,Clothing,Manitoba,86.06,2,172.12,Pending,12
+ORD-10138,2024-01-31,Sports & Outdoors,Alberta,104.76,2,209.52,Fulfilled,1
+ORD-10139,2024-02-01,Sports & Outdoors,Alberta,157.57,1,157.57,Pending,15
+ORD-10140,2024-02-01,Home & Garden,Ontario,176.77,1,176.77,Fulfilled,3
+ORD-10141,2024-02-01,Books,Nova Scotia,19.54,1,19.54,Pending,14
+ORD-10142,2024-02-01,Electronics,Quebec,649.43,2,1298.86,Fulfilled,6
+ORD-10143,2024-02-02,Beauty & Personal Care,British Columbia,12.58,1,12.58,Fulfilled,7
+ORD-10144,2024-02-02,Electronics,Alberta,134.74,2,269.48,Fulfilled,2
+ORD-10145,2024-02-02,Clothing,Quebec,40.06,1,40.06,Returned,8
+ORD-10146,2024-02-02,Home & Garden,British Columbia,47.08,1,47.08,Fulfilled,5
+ORD-10147,2024-02-02,Clothing,Ontario,113.42,2,226.84,Pending,8
+ORD-10148,2024-02-03,Clothing,Quebec,57.35,1,57.35,Fulfilled,1
+ORD-10149,2024-02-03,Sports & Outdoors,Quebec,52.1,1,52.1,Fulfilled,1
+ORD-10150,2024-02-03,Electronics,Alberta,299.35,1,299.35,Fulfilled,5
+ORD-10151,2024-02-03,Clothing,Quebec,43.4,1,43.4,Fulfilled,4
+ORD-10152,2024-02-03,Home & Garden,Ontario,276.02,1,276.02,Fulfilled,3
+ORD-10153,2024-02-03,Home & Garden,Quebec,272.19,1,272.19,Fulfilled,5
+ORD-10154,2024-02-04,Clothing,Ontario,96.37,1,96.37,Fulfilled,3
+ORD-10155,2024-02-04,Home & Garden,Ontario,299.82,2,599.64,Fulfilled,4
+ORD-10156,2024-02-04,Home & Garden,Quebec,297.98,1,297.98,Returned,9
+ORD-10157,2024-02-04,Clothing,Quebec,109.14,1,109.14,Fulfilled,5
+ORD-10158,2024-02-05,Home & Garden,Manitoba,103.69,2,207.38,Fulfilled,3
+ORD-10159,2024-02-05,Clothing,Ontario,52.57,2,105.14,Fulfilled,6
+ORD-10160,2024-02-05,Books,Quebec,46.13,1,46.13,Fulfilled,4
+ORD-10161,2024-02-05,Electronics,Ontario,161.69,2,323.38,Fulfilled,4
+ORD-10162,2024-02-05,Electronics,Ontario,508.49,3,1525.47,Fulfilled,3
+ORD-10163,2024-02-06,Clothing,Alberta,82.63,2,165.26,Fulfilled,3
+ORD-10164,2024-02-06,Books,British Columbia,13.0,2,26.0,Fulfilled,6
+ORD-10165,2024-02-06,Sports & Outdoors,Nova Scotia,242.79,2,485.58,Fulfilled,7
+ORD-10166,2024-02-07,Electronics,Quebec,436.56,1,436.56,Fulfilled,5
+ORD-10167,2024-02-07,Clothing,Quebec,68.28,1,68.28,Fulfilled,5
+ORD-10168,2024-02-07,Books,Quebec,46.6,1,46.6,Fulfilled,7
+ORD-10169,2024-02-07,Home & Garden,Quebec,203.53,1,203.53,Fulfilled,1
+ORD-10170,2024-02-08,Beauty & Personal Care,Ontario,26.43,1,26.43,Fulfilled,3
+ORD-10171,2024-02-08,Sports & Outdoors,Quebec,238.1,1,238.1,Fulfilled,2
+ORD-10172,2024-02-08,Books,Quebec,43.34,1,43.34,Pending,12
+ORD-10173,2024-02-08,Electronics,Ontario,426.87,3,1280.61,Pending,9
+ORD-10174,2024-02-09,Clothing,Manitoba,103.82,1,103.82,Fulfilled,1
+ORD-10175,2024-02-09,Beauty & Personal Care,Alberta,16.41,1,16.41,Fulfilled,1
+ORD-10176,2024-02-09,Electronics,Ontario,890.49,2,1780.98,Fulfilled,7
+ORD-10177,2024-02-09,Sports & Outdoors,Ontario,77.5,2,155.0,Fulfilled,2
+ORD-10178,2024-02-09,Books,Quebec,21.08,3,63.24,Returned,7
+ORD-10179,2024-02-10,Sports & Outdoors,Ontario,33.26,2,66.52,Fulfilled,3
+ORD-10180,2024-02-10,Electronics,Ontario,157.73,1,157.73,Fulfilled,1
+ORD-10181,2024-02-10,Home & Garden,Alberta,166.13,1,166.13,Fulfilled,5
+ORD-10182,2024-02-10,Electronics,Alberta,786.92,1,786.92,Fulfilled,1
+ORD-10183,2024-02-11,Books,British Columbia,14.31,1,14.31,Fulfilled,1
+ORD-10184,2024-02-11,Clothing,Ontario,36.39,1,36.39,Fulfilled,6
+ORD-10185,2024-02-11,Clothing,Nova Scotia,88.96,1,88.96,Fulfilled,1
+ORD-10186,2024-02-11,Books,Ontario,36.18,2,72.36,Fulfilled,7
+ORD-10187,2024-02-11,Clothing,British Columbia,49.69,1,49.69,Fulfilled,4
+ORD-10188,2024-02-12,Electronics,British Columbia,615.33,1,615.33,Fulfilled,4
+ORD-10189,2024-02-12,Electronics,Alberta,129.24,1,129.24,Fulfilled,7
+ORD-10190,2024-02-12,Electronics,Ontario,863.12,1,863.12,Fulfilled,4
+ORD-10191,2024-02-12,Clothing,Quebec,117.53,2,235.06,Fulfilled,3
+ORD-10192,2024-02-12,Home & Garden,Ontario,183.92,1,183.92,Fulfilled,2
+ORD-10193,2024-02-13,Clothing,Quebec,34.93,1,34.93,Fulfilled,4
+ORD-10194,2024-02-13,Books,Nova Scotia,42.73,1,42.73,Fulfilled,1
+ORD-10195,2024-02-13,Home & Garden,Quebec,215.69,1,215.69,Fulfilled,7
+ORD-10196,2024-02-14,Beauty & Personal Care,Ontario,22.69,1,22.69,Fulfilled,1
+ORD-10197,2024-02-14,Electronics,Quebec,76.05,1,76.05,Fulfilled,4
+ORD-10198,2024-02-14,Home & Garden,Ontario,110.69,1,110.69,Returned,4
+ORD-10199,2024-02-14,Books,Ontario,40.17,1,40.17,Fulfilled,4
+ORD-10200,2024-02-15,Clothing,Quebec,73.83,1,73.83,Fulfilled,3
+ORD-10201,2024-02-15,Clothing,Ontario,108.19,1,108.19,Fulfilled,1
+ORD-10202,2024-02-15,Clothing,Nova Scotia,27.11,1,27.11,Returned,5
+ORD-10203,2024-02-15,Sports & Outdoors,Ontario,56.39,1,56.39,Fulfilled,2
+ORD-10204,2024-02-15,Clothing,Quebec,85.02,2,170.04,Fulfilled,1
+ORD-10205,2024-02-16,Books,Ontario,10.74,2,21.48,Pending,17
+ORD-10206,2024-02-16,Clothing,British Columbia,103.21,1,103.21,Fulfilled,3
+ORD-10207,2024-02-16,Electronics,Nova Scotia,441.07,1,441.07,Fulfilled,4
+ORD-10208,2024-02-16,Books,Ontario,33.54,1,33.54,Fulfilled,3
+ORD-10209,2024-02-17,Clothing,Alberta,29.92,1,29.92,Fulfilled,2
+ORD-10210,2024-02-17,Beauty & Personal Care,Ontario,60.91,2,121.82,Fulfilled,2
+ORD-10211,2024-02-17,Electronics,Ontario,197.46,1,197.46,Fulfilled,1
+ORD-10212,2024-02-17,Electronics,Alberta,469.99,2,939.98,Fulfilled,4
+ORD-10213,2024-02-17,Sports & Outdoors,Manitoba,171.45,3,514.35,Fulfilled,6
+ORD-10214,2024-02-17,Clothing,British Columbia,80.95,1,80.95,Fulfilled,5
+ORD-10215,2024-02-17,Electronics,British Columbia,313.84,1,313.84,Fulfilled,7
+ORD-10216,2024-02-18,Sports & Outdoors,Nova Scotia,49.86,1,49.86,Fulfilled,5
+ORD-10217,2024-02-18,Home & Garden,Alberta,271.36,1,271.36,Fulfilled,6
+ORD-10218,2024-02-18,Electronics,Quebec,476.15,3,1428.45,Fulfilled,7
+ORD-10219,2024-02-18,Books,Ontario,38.56,1,38.56,Fulfilled,2
+ORD-10220,2024-02-18,Sports & Outdoors,Nova Scotia,145.29,1,145.29,Fulfilled,3
+ORD-10221,2024-02-19,Clothing,Ontario,97.72,2,195.44,Fulfilled,1
+ORD-10222,2024-02-19,Clothing,Quebec,70.24,1,70.24,Pending,17
+ORD-10223,2024-02-19,Books,Ontario,33.3,1,33.3,Fulfilled,6
+ORD-10224,2024-02-19,Sports & Outdoors,British Columbia,160.9,2,321.8,Fulfilled,4
+ORD-10225,2024-02-20,Books,Alberta,36.79,2,73.58,Fulfilled,6
+ORD-10226,2024-02-20,Beauty & Personal Care,Ontario,56.92,1,56.92,Fulfilled,3
+ORD-10227,2024-02-20,Electronics,Ontario,855.51,1,855.51,Fulfilled,2
+ORD-10228,2024-02-20,Electronics,Ontario,719.89,1,719.89,Fulfilled,6
+ORD-10229,2024-02-20,Books,Ontario,23.46,2,46.92,Fulfilled,4
+ORD-10230,2024-02-21,Electronics,Alberta,705.42,2,1410.84,Fulfilled,4
+ORD-10231,2024-02-21,Electronics,Ontario,661.64,3,1984.92,Fulfilled,7
+ORD-10232,2024-02-21,Sports & Outdoors,British Columbia,147.47,1,147.47,Fulfilled,4
+ORD-10233,2024-02-22,Clothing,Nova Scotia,147.97,1,147.97,Fulfilled,4
+ORD-10234,2024-02-22,Home & Garden,British Columbia,69.56,1,69.56,Fulfilled,7
+ORD-10235,2024-02-22,Clothing,Quebec,133.63,1,133.63,Fulfilled,7
+ORD-10236,2024-02-23,Books,Ontario,40.51,1,40.51,Pending,10
+ORD-10237,2024-02-23,Books,Ontario,46.41,2,92.82,Pending,8
+ORD-10238,2024-02-23,Clothing,British Columbia,68.6,1,68.6,Fulfilled,2
+ORD-10239,2024-02-23,Electronics,Nova Scotia,763.29,1,763.29,Fulfilled,2
+ORD-10240,2024-02-23,Electronics,Manitoba,451.58,2,903.16,Fulfilled,4
+ORD-10241,2024-02-24,Electronics,Ontario,267.53,2,535.06,Fulfilled,6
+ORD-10242,2024-02-24,Home & Garden,British Columbia,238.44,1,238.44,Fulfilled,2
+ORD-10243,2024-02-24,Clothing,Alberta,79.41,1,79.41,Pending,17
+ORD-10244,2024-02-24,Home & Garden,Quebec,183.13,1,183.13,Fulfilled,1
+ORD-10245,2024-02-24,Home & Garden,Ontario,139.55,1,139.55,Fulfilled,3
+ORD-10246,2024-02-24,Electronics,Quebec,481.22,3,1443.66,Fulfilled,4
+ORD-10247,2024-02-24,Books,Ontario,25.47,1,25.47,Fulfilled,3
+ORD-10248,2024-02-25,Clothing,Quebec,33.47,1,33.47,Fulfilled,2
+ORD-10249,2024-02-25,Electronics,Quebec,741.47,1,741.47,Fulfilled,4
+ORD-10250,2024-02-25,Beauty & Personal Care,British Columbia,22.75,1,22.75,Fulfilled,4
+ORD-10251,2024-02-25,Electronics,Ontario,722.43,2,1444.86,Fulfilled,3
+ORD-10252,2024-02-25,Home & Garden,Nova Scotia,174.32,1,174.32,Fulfilled,2
+ORD-10253,2024-02-26,Clothing,Alberta,132.54,1,132.54,Fulfilled,3
+ORD-10254,2024-02-26,Clothing,British Columbia,77.16,3,231.48,Fulfilled,2
+ORD-10255,2024-02-26,Home & Garden,British Columbia,279.18,1,279.18,Fulfilled,6
+ORD-10256,2024-02-26,Clothing,British Columbia,149.35,1,149.35,Fulfilled,1
+ORD-10257,2024-02-27,Clothing,Ontario,77.96,1,77.96,Fulfilled,4
+ORD-10258,2024-02-27,Clothing,Ontario,133.09,1,133.09,Returned,7
+ORD-10259,2024-02-27,Sports & Outdoors,Alberta,42.61,1,42.61,Fulfilled,5
+ORD-10260,2024-02-28,Sports & Outdoors,Nova Scotia,61.4,1,61.4,Fulfilled,1
+ORD-10261,2024-02-28,Electronics,Ontario,598.38,1,598.38,Returned,3
+ORD-10262,2024-02-28,Home & Garden,Quebec,285.92,1,285.92,Fulfilled,5
+ORD-10263,2024-02-28,Electronics,Ontario,317.22,1,317.22,Returned,3
+ORD-10264,2024-02-28,Sports & Outdoors,British Columbia,115.13,1,115.13,Fulfilled,3
+ORD-10265,2024-02-29,Clothing,Nova Scotia,57.11,2,114.22,Fulfilled,1
+ORD-10266,2024-02-29,Electronics,Ontario,196.75,1,196.75,Returned,8
+ORD-10267,2024-02-29,Sports & Outdoors,Quebec,150.99,1,150.99,Fulfilled,2
+ORD-10268,2024-02-29,Sports & Outdoors,Manitoba,170.28,2,340.56,Fulfilled,1
+ORD-10269,2024-02-29,Beauty & Personal Care,Alberta,26.56,1,26.56,Fulfilled,5
+ORD-10270,2024-03-01,Home & Garden,Nova Scotia,60.68,2,121.36,Fulfilled,4
+ORD-10271,2024-03-01,Beauty & Personal Care,Quebec,46.79,2,93.58,Pending,9
+ORD-10272,2024-03-01,Electronics,Ontario,113.03,1,113.03,Fulfilled,2
+ORD-10273,2024-03-01,Books,Alberta,35.58,1,35.58,Returned,9
+ORD-10274,2024-03-02,Books,British Columbia,22.15,1,22.15,Returned,6
+ORD-10275,2024-03-02,Clothing,Nova Scotia,136.33,2,272.66,Fulfilled,6
+ORD-10276,2024-03-02,Beauty & Personal Care,Ontario,53.74,1,53.74,Fulfilled,6
+ORD-10277,2024-03-02,Electronics,Nova Scotia,181.06,1,181.06,Pending,17
+ORD-10278,2024-03-02,Clothing,Manitoba,25.35,2,50.7,Fulfilled,6
+ORD-10279,2024-03-02,Sports & Outdoors,Ontario,76.37,1,76.37,Pending,8
+ORD-10280,2024-03-03,Home & Garden,Quebec,108.07,1,108.07,Pending,14
+ORD-10281,2024-03-03,Clothing,Ontario,27.78,1,27.78,Fulfilled,2
+ORD-10282,2024-03-03,Clothing,Ontario,131.98,1,131.98,Returned,8
+ORD-10283,2024-03-03,Beauty & Personal Care,Ontario,35.93,1,35.93,Fulfilled,4
+ORD-10284,2024-03-03,Electronics,British Columbia,169.74,1,169.74,Returned,9
+ORD-10285,2024-03-03,Clothing,Alberta,40.75,1,40.75,Pending,13
+ORD-10286,2024-03-03,Electronics,Ontario,896.56,1,896.56,Returned,10
+ORD-10287,2024-03-04,Electronics,British Columbia,438.64,1,438.64,Pending,8
+ORD-10288,2024-03-04,Electronics,British Columbia,799.98,1,799.98,Fulfilled,5
+ORD-10289,2024-03-04,Electronics,Ontario,163.83,1,163.83,Fulfilled,4
+ORD-10290,2024-03-05,Electronics,Ontario,527.53,1,527.53,Fulfilled,4
+ORD-10291,2024-03-05,Home & Garden,Alberta,101.91,3,305.73,Pending,9
+ORD-10292,2024-03-05,Electronics,Ontario,367.21,3,1101.63,Pending,13
+ORD-10293,2024-03-05,Sports & Outdoors,Ontario,142.0,1,142.0,Fulfilled,2
+ORD-10294,2024-03-06,Clothing,British Columbia,79.4,1,79.4,Fulfilled,3
+ORD-10295,2024-03-06,Beauty & Personal Care,Ontario,37.5,1,37.5,Pending,17
+ORD-10296,2024-03-06,Clothing,Alberta,89.19,1,89.19,Fulfilled,7
+ORD-10297,2024-03-06,Electronics,Ontario,143.15,1,143.15,Fulfilled,6
+ORD-10298,2024-03-06,Books,Quebec,33.87,1,33.87,Pending,20
+ORD-10299,2024-03-07,Home & Garden,Quebec,185.46,1,185.46,Pending,17
+ORD-10300,2024-03-07,Sports & Outdoors,British Columbia,210.76,1,210.76,Pending,19
+ORD-10301,2024-03-07,Electronics,Ontario,316.63,1,316.63,Pending,14
+ORD-10302,2024-03-07,Home & Garden,Quebec,154.68,2,309.36,Pending,19
+ORD-10303,2024-03-07,Electronics,Ontario,326.28,1,326.28,Fulfilled,3
+ORD-10304,2024-03-08,Home & Garden,Quebec,175.22,1,175.22,Returned,7
+ORD-10305,2024-03-08,Home & Garden,Ontario,92.78,1,92.78,Fulfilled,3
+ORD-10306,2024-03-08,Sports & Outdoors,Quebec,181.84,1,181.84,Fulfilled,5
+ORD-10307,2024-03-09,Clothing,Quebec,90.6,2,181.2,Fulfilled,3
+ORD-10308,2024-03-09,Beauty & Personal Care,Alberta,30.32,1,30.32,Pending,13
+ORD-10309,2024-03-09,Beauty & Personal Care,Quebec,62.3,1,62.3,Pending,12
+ORD-10310,2024-03-09,Beauty & Personal Care,Quebec,19.6,1,19.6,Pending,11
+ORD-10311,2024-03-09,Electronics,Manitoba,241.81,1,241.81,Fulfilled,3
+ORD-10312,2024-03-09,Sports & Outdoors,Ontario,199.56,1,199.56,Pending,10
+ORD-10313,2024-03-09,Clothing,Nova Scotia,134.18,1,134.18,Fulfilled,3
+ORD-10314,2024-03-10,Sports & Outdoors,Manitoba,49.67,1,49.67,Fulfilled,6
+ORD-10315,2024-03-10,Books,Ontario,46.85,1,46.85,Pending,8
+ORD-10316,2024-03-10,Beauty & Personal Care,British Columbia,44.67,2,89.34,Returned,7
+ORD-10317,2024-03-10,Books,Ontario,32.71,1,32.71,Returned,7
+ORD-10318,2024-03-10,Home & Garden,Quebec,169.18,2,338.36,Fulfilled,5
+ORD-10319,2024-03-10,Home & Garden,Ontario,55.97,1,55.97,Fulfilled,3
+ORD-10320,2024-03-11,Electronics,Quebec,722.14,1,722.14,Pending,10
+ORD-10321,2024-03-11,Home & Garden,Quebec,136.5,1,136.5,Fulfilled,4
+ORD-10322,2024-03-11,Sports & Outdoors,Ontario,60.92,1,60.92,Fulfilled,3
+ORD-10323,2024-03-11,Clothing,British Columbia,54.7,1,54.7,Pending,17
+ORD-10324,2024-03-11,Electronics,Quebec,638.84,1,638.84,Fulfilled,3
+ORD-10325,2024-03-12,Clothing,British Columbia,136.36,1,136.36,Fulfilled,1
+ORD-10326,2024-03-12,Sports & Outdoors,Nova Scotia,110.85,1,110.85,Returned,10
+ORD-10327,2024-03-12,Electronics,Quebec,564.87,1,564.87,Fulfilled,4
+ORD-10328,2024-03-13,Books,Alberta,40.46,1,40.46,Pending,20
+ORD-10329,2024-03-13,Electronics,British Columbia,648.19,1,648.19,Pending,8
+ORD-10330,2024-03-13,Books,Manitoba,18.08,1,18.08,Fulfilled,7
+ORD-10331,2024-03-13,Home & Garden,Ontario,81.48,1,81.48,Fulfilled,5
+ORD-10332,2024-03-13,Clothing,Ontario,37.14,1,37.14,Pending,16
+ORD-10333,2024-03-14,Sports & Outdoors,Ontario,34.78,1,34.78,Fulfilled,2
+ORD-10334,2024-03-14,Home & Garden,Ontario,119.74,1,119.74,Returned,4
+ORD-10335,2024-03-14,Beauty & Personal Care,British Columbia,30.09,1,30.09,Fulfilled,6
+ORD-10336,2024-03-14,Beauty & Personal Care,Quebec,39.42,3,118.26,Fulfilled,7
+ORD-10337,2024-03-15,Clothing,Quebec,106.02,1,106.02,Pending,13
+ORD-10338,2024-03-15,Electronics,Nova Scotia,384.09,1,384.09,Returned,3
+ORD-10339,2024-03-15,Sports & Outdoors,Nova Scotia,131.85,1,131.85,Fulfilled,4
+ORD-10340,2024-03-15,Books,Ontario,23.84,1,23.84,Returned,4
+ORD-10341,2024-03-16,Clothing,Alberta,134.88,1,134.88,Fulfilled,1
+ORD-10342,2024-03-16,Home & Garden,British Columbia,209.8,2,419.6,Fulfilled,1
+ORD-10343,2024-03-16,Clothing,Ontario,48.23,2,96.46,Fulfilled,5
+ORD-10344,2024-03-16,Beauty & Personal Care,Ontario,74.14,1,74.14,Pending,20
+ORD-10345,2024-03-16,Sports & Outdoors,Ontario,96.38,1,96.38,Pending,11
+ORD-10346,2024-03-16,Clothing,Ontario,92.36,1,92.36,Pending,10
+ORD-10347,2024-03-17,Clothing,British Columbia,146.39,2,292.78,Pending,20
+ORD-10348,2024-03-17,Home & Garden,Quebec,137.26,1,137.26,Fulfilled,5
+ORD-10349,2024-03-17,Home & Garden,Alberta,107.69,1,107.69,Pending,8
+ORD-10350,2024-03-17,Home & Garden,Nova Scotia,178.24,1,178.24,Fulfilled,2
+ORD-10351,2024-03-17,Clothing,Ontario,78.46,1,78.46,Fulfilled,7
+ORD-10352,2024-03-17,Electronics,Ontario,622.61,1,622.61,Returned,6
+ORD-10353,2024-03-17,Books,Quebec,36.85,1,36.85,Fulfilled,3
+ORD-10354,2024-03-17,Clothing,Manitoba,47.53,1,47.53,Pending,19
+ORD-10355,2024-03-18,Beauty & Personal Care,Quebec,59.25,1,59.25,Fulfilled,3
+ORD-10356,2024-03-18,Sports & Outdoors,British Columbia,147.39,1,147.39,Fulfilled,5
+ORD-10357,2024-03-18,Books,British Columbia,42.1,1,42.1,Pending,13
+ORD-10358,2024-03-18,Beauty & Personal Care,Ontario,38.97,1,38.97,Fulfilled,2
+ORD-10359,2024-03-19,Clothing,Nova Scotia,95.28,1,95.28,Fulfilled,3
+ORD-10360,2024-03-19,Clothing,Quebec,51.93,1,51.93,Returned,8
+ORD-10361,2024-03-19,Clothing,Alberta,145.64,1,145.64,Fulfilled,2
+ORD-10362,2024-03-20,Books,Ontario,38.8,1,38.8,Returned,3
+ORD-10363,2024-03-20,Home & Garden,Alberta,45.43,2,90.86,Fulfilled,1
+ORD-10364,2024-03-20,Clothing,Alberta,50.08,1,50.08,Fulfilled,5
+ORD-10365,2024-03-20,Home & Garden,Ontario,200.37,2,400.74,Returned,10
+ORD-10366,2024-03-20,Electronics,Quebec,399.63,1,399.63,Pending,16
+ORD-10367,2024-03-21,Electronics,Alberta,622.92,2,1245.84,Returned,4
+ORD-10368,2024-03-21,Beauty & Personal Care,Quebec,26.86,1,26.86,Fulfilled,3
+ORD-10369,2024-03-21,Clothing,British Columbia,68.49,1,68.49,Pending,19
+ORD-10370,2024-03-21,Clothing,Quebec,130.21,1,130.21,Returned,3
+ORD-10371,2024-03-22,Clothing,Ontario,81.87,1,81.87,Pending,9
+ORD-10372,2024-03-22,Home & Garden,British Columbia,240.69,1,240.69,Returned,4
+ORD-10373,2024-03-22,Books,Manitoba,19.18,2,38.36,Pending,17
+ORD-10374,2024-03-23,Electronics,Ontario,836.74,2,1673.48,Pending,8
+ORD-10375,2024-03-23,Electronics,Alberta,63.3,1,63.3,Fulfilled,7
+ORD-10376,2024-03-23,Sports & Outdoors,British Columbia,46.92,1,46.92,Fulfilled,7
+ORD-10377,2024-03-23,Books,Quebec,31.61,1,31.61,Pending,20
+ORD-10378,2024-03-23,Beauty & Personal Care,Quebec,45.05,3,135.15,Fulfilled,4
+ORD-10379,2024-03-23,Clothing,Ontario,98.66,1,98.66,Pending,20
+ORD-10380,2024-03-24,Sports & Outdoors,Alberta,129.11,1,129.11,Pending,14
+ORD-10381,2024-03-24,Clothing,Quebec,105.88,1,105.88,Pending,20
+ORD-10382,2024-03-24,Clothing,Ontario,54.83,1,54.83,Pending,10
+ORD-10383,2024-03-24,Sports & Outdoors,Ontario,53.43,1,53.43,Fulfilled,3
+ORD-10384,2024-03-24,Sports & Outdoors,Ontario,49.2,1,49.2,Pending,16
+ORD-10385,2024-03-25,Electronics,Ontario,521.08,1,521.08,Pending,21
+ORD-10386,2024-03-25,Clothing,Ontario,70.4,1,70.4,Returned,6
+ORD-10387,2024-03-25,Home & Garden,Ontario,129.69,1,129.69,Fulfilled,4
+ORD-10388,2024-03-25,Electronics,Ontario,284.56,1,284.56,Pending,13
+ORD-10389,2024-03-26,Beauty & Personal Care,Quebec,44.7,1,44.7,Fulfilled,2
+ORD-10390,2024-03-26,Clothing,Nova Scotia,63.18,1,63.18,Pending,13
+ORD-10391,2024-03-26,Clothing,British Columbia,127.05,1,127.05,Pending,12
+ORD-10392,2024-03-26,Clothing,Nova Scotia,46.1,1,46.1,Returned,8
+ORD-10393,2024-03-27,Sports & Outdoors,Quebec,242.9,2,485.8,Fulfilled,3
+ORD-10394,2024-03-27,Books,British Columbia,14.55,1,14.55,Pending,16
+ORD-10395,2024-03-27,Electronics,Alberta,72.87,1,72.87,Returned,6
+ORD-10396,2024-03-27,Clothing,Ontario,110.06,2,220.12,Pending,14
+ORD-10397,2024-03-28,Home & Garden,Quebec,91.55,1,91.55,Pending,20
+ORD-10398,2024-03-28,Clothing,British Columbia,97.72,1,97.72,Fulfilled,7
+ORD-10399,2024-03-28,Sports & Outdoors,Quebec,203.95,1,203.95,Returned,4
+ORD-10400,2024-03-28,Electronics,Ontario,614.98,1,614.98,Pending,17
+ORD-10401,2024-03-28,Beauty & Personal Care,Quebec,37.96,2,75.92,Returned,9
+ORD-10402,2024-03-29,Electronics,Ontario,484.06,1,484.06,Pending,17
+ORD-10403,2024-03-29,Clothing,Ontario,80.19,1,80.19,Pending,10
+ORD-10404,2024-03-29,Clothing,Ontario,33.58,1,33.58,Returned,4
+ORD-10405,2024-03-30,Clothing,Ontario,121.95,1,121.95,Fulfilled,1
+ORD-10406,2024-03-30,Clothing,Quebec,61.45,1,61.45,Pending,9
+ORD-10407,2024-03-30,Electronics,Ontario,142.95,2,285.9,Returned,6
+ORD-10408,2024-03-30,Home & Garden,Quebec,116.01,1,116.01,Fulfilled,7
+ORD-10409,2024-03-30,Clothing,Ontario,103.25,1,103.25,Fulfilled,5
+ORD-10410,2024-03-30,Books,British Columbia,27.17,1,27.17,Fulfilled,3
+ORD-10411,2024-03-31,Home & Garden,Alberta,172.63,1,172.63,Fulfilled,1
+ORD-10412,2024-03-31,Clothing,Alberta,88.59,1,88.59,Pending,17
+ORD-10413,2024-03-31,Clothing,Ontario,65.75,1,65.75,Fulfilled,6
+ORD-10414,2024-03-31,Sports & Outdoors,Ontario,165.18,1,165.18,Fulfilled,1
+ORD-10415,2024-03-31,Clothing,Ontario,68.52,1,68.52,Fulfilled,5
+ORD-10416,2024-03-31,Electronics,British Columbia,207.88,1,207.88,Pending,18
+ORD-10417,2024-04-01,Home & Garden,British Columbia,63.57,1,63.57,Fulfilled,1
+ORD-10418,2024-04-01,Books,Nova Scotia,29.37,1,29.37,Fulfilled,5
+ORD-10419,2024-04-01,Home & Garden,British Columbia,213.28,1,213.28,Pending,15
+ORD-10420,2024-04-02,Electronics,Ontario,696.89,1,696.89,Fulfilled,5
+ORD-10421,2024-04-02,Clothing,Alberta,93.52,2,187.04,Fulfilled,5
+ORD-10422,2024-04-02,Electronics,Ontario,708.84,2,1417.68,Fulfilled,7
+ORD-10423,2024-04-03,Sports & Outdoors,British Columbia,78.07,1,78.07,Fulfilled,6
+ORD-10424,2024-04-03,Sports & Outdoors,Ontario,249.84,1,249.84,Fulfilled,7
+ORD-10425,2024-04-03,Electronics,Alberta,149.77,2,299.54,Fulfilled,6
+ORD-10426,2024-04-04,Sports & Outdoors,Alberta,164.25,1,164.25,Fulfilled,7
+ORD-10427,2024-04-04,Clothing,Ontario,27.71,1,27.71,Fulfilled,5
+ORD-10428,2024-04-04,Electronics,Nova Scotia,298.73,1,298.73,Returned,4
+ORD-10429,2024-04-04,Electronics,Alberta,399.85,1,399.85,Fulfilled,6
+ORD-10430,2024-04-04,Electronics,Alberta,262.22,1,262.22,Pending,20
+ORD-10431,2024-04-05,Clothing,Ontario,102.2,1,102.2,Fulfilled,1
+ORD-10432,2024-04-05,Sports & Outdoors,Manitoba,50.47,1,50.47,Fulfilled,3
+ORD-10433,2024-04-05,Home & Garden,British Columbia,185.03,2,370.06,Pending,9
+ORD-10434,2024-04-05,Sports & Outdoors,British Columbia,176.1,1,176.1,Fulfilled,5
+ORD-10435,2024-04-05,Clothing,Nova Scotia,127.22,1,127.22,Fulfilled,3
+ORD-10436,2024-04-06,Home & Garden,Quebec,158.46,1,158.46,Fulfilled,1
+ORD-10437,2024-04-06,Electronics,Quebec,761.19,1,761.19,Pending,10
+ORD-10438,2024-04-06,Clothing,Ontario,144.53,1,144.53,Fulfilled,2
+ORD-10439,2024-04-06,Books,Ontario,44.97,2,89.94,Fulfilled,3
+ORD-10440,2024-04-06,Clothing,Ontario,137.48,1,137.48,Fulfilled,3
+ORD-10441,2024-04-06,Sports & Outdoors,Alberta,124.42,1,124.42,Fulfilled,2
+ORD-10442,2024-04-06,Home & Garden,Ontario,87.19,1,87.19,Fulfilled,6
+ORD-10443,2024-04-07,Beauty & Personal Care,British Columbia,19.24,1,19.24,Fulfilled,6
+ORD-10444,2024-04-07,Books,Ontario,24.69,1,24.69,Fulfilled,7
+ORD-10445,2024-04-07,Sports & Outdoors,Ontario,248.44,1,248.44,Fulfilled,1
+ORD-10446,2024-04-07,Home & Garden,Ontario,121.57,1,121.57,Fulfilled,4
+ORD-10447,2024-04-07,Home & Garden,British Columbia,84.73,2,169.46,Fulfilled,1
+ORD-10448,2024-04-08,Sports & Outdoors,Ontario,124.46,2,248.92,Fulfilled,6
+ORD-10449,2024-04-08,Electronics,Quebec,560.0,1,560.0,Fulfilled,6
+ORD-10450,2024-04-08,Electronics,Alberta,794.44,1,794.44,Fulfilled,2
+ORD-10451,2024-04-08,Sports & Outdoors,Ontario,42.0,2,84.0,Returned,10
+ORD-10452,2024-04-08,Clothing,Ontario,102.94,1,102.94,Pending,8
+ORD-10453,2024-04-09,Beauty & Personal Care,Ontario,70.25,1,70.25,Fulfilled,6
+ORD-10454,2024-04-09,Electronics,British Columbia,889.25,1,889.25,Fulfilled,1
+ORD-10455,2024-04-09,Clothing,Ontario,27.85,2,55.7,Fulfilled,6
+ORD-10456,2024-04-09,Sports & Outdoors,Alberta,123.18,1,123.18,Fulfilled,5
+ORD-10457,2024-04-10,Electronics,Ontario,117.16,2,234.32,Returned,5
+ORD-10458,2024-04-10,Home & Garden,British Columbia,199.42,2,398.84,Fulfilled,1
+ORD-10459,2024-04-10,Clothing,British Columbia,143.94,1,143.94,Fulfilled,4
+ORD-10460,2024-04-10,Electronics,Quebec,96.76,1,96.76,Fulfilled,2
+ORD-10461,2024-04-10,Electronics,Quebec,646.26,1,646.26,Returned,7
+ORD-10462,2024-04-11,Clothing,Quebec,133.54,1,133.54,Fulfilled,1
+ORD-10463,2024-04-11,Clothing,British Columbia,88.09,1,88.09,Returned,4
+ORD-10464,2024-04-11,Home & Garden,British Columbia,40.24,2,80.48,Fulfilled,2
+ORD-10465,2024-04-12,Sports & Outdoors,Manitoba,178.3,1,178.3,Fulfilled,1
+ORD-10466,2024-04-12,Electronics,Alberta,257.86,1,257.86,Fulfilled,2
+ORD-10467,2024-04-12,Electronics,Nova Scotia,80.05,2,160.1,Fulfilled,6
+ORD-10468,2024-04-12,Clothing,Ontario,74.1,1,74.1,Fulfilled,1
+ORD-10469,2024-04-13,Electronics,Quebec,94.76,1,94.76,Fulfilled,1
+ORD-10470,2024-04-13,Beauty & Personal Care,Ontario,42.55,1,42.55,Pending,13
+ORD-10471,2024-04-13,Electronics,British Columbia,363.57,1,363.57,Fulfilled,6
+ORD-10472,2024-04-13,Home & Garden,British Columbia,187.71,1,187.71,Fulfilled,2
+ORD-10473,2024-04-13,Sports & Outdoors,Quebec,205.1,1,205.1,Pending,8
+ORD-10474,2024-04-13,Clothing,Ontario,129.13,2,258.26,Returned,3
+ORD-10475,2024-04-13,Sports & Outdoors,Ontario,192.37,1,192.37,Fulfilled,2
+ORD-10476,2024-04-14,Beauty & Personal Care,Nova Scotia,19.96,1,19.96,Fulfilled,2
+ORD-10477,2024-04-14,Books,British Columbia,38.02,1,38.02,Returned,4
+ORD-10478,2024-04-14,Home & Garden,British Columbia,200.22,1,200.22,Fulfilled,1
+ORD-10479,2024-04-14,Clothing,Nova Scotia,50.77,1,50.77,Fulfilled,7
+ORD-10480,2024-04-14,Clothing,Alberta,62.4,1,62.4,Fulfilled,2
+ORD-10481,2024-04-14,Electronics,Alberta,142.62,1,142.62,Fulfilled,3
+ORD-10482,2024-04-15,Electronics,Ontario,704.78,1,704.78,Fulfilled,7
+ORD-10483,2024-04-15,Electronics,Ontario,633.14,2,1266.28,Fulfilled,1
+ORD-10484,2024-04-15,Clothing,Alberta,39.27,1,39.27,Returned,9
+ORD-10485,2024-04-15,Home & Garden,Quebec,96.54,3,289.62,Fulfilled,4
+ORD-10486,2024-04-16,Home & Garden,Quebec,51.04,1,51.04,Fulfilled,1
+ORD-10487,2024-04-16,Electronics,Alberta,885.17,1,885.17,Pending,13
+ORD-10488,2024-04-16,Sports & Outdoors,Nova Scotia,48.48,1,48.48,Pending,9
+ORD-10489,2024-04-16,Electronics,Ontario,817.11,1,817.11,Fulfilled,7
+ORD-10490,2024-04-17,Electronics,Nova Scotia,93.03,2,186.06,Fulfilled,6
+ORD-10491,2024-04-17,Clothing,Ontario,108.81,1,108.81,Fulfilled,2
+ORD-10492,2024-04-17,Clothing,British Columbia,39.31,1,39.31,Fulfilled,6
+ORD-10493,2024-04-17,Clothing,British Columbia,91.58,1,91.58,Fulfilled,2
+ORD-10494,2024-04-18,Electronics,Manitoba,496.93,1,496.93,Fulfilled,7
+ORD-10495,2024-04-18,Electronics,British Columbia,656.36,1,656.36,Fulfilled,3
+ORD-10496,2024-04-18,Beauty & Personal Care,British Columbia,37.18,1,37.18,Fulfilled,2
+ORD-10497,2024-04-18,Electronics,Alberta,288.78,2,577.56,Fulfilled,3
+ORD-10498,2024-04-19,Beauty & Personal Care,Nova Scotia,17.0,1,17.0,Fulfilled,7
+ORD-10499,2024-04-19,Books,Quebec,40.55,2,81.1,Fulfilled,7
+ORD-10500,2024-04-19,Clothing,Nova Scotia,148.89,1,148.89,Fulfilled,3
+ORD-10501,2024-04-19,Books,Quebec,46.55,1,46.55,Fulfilled,5
+ORD-10502,2024-04-19,Home & Garden,Quebec,76.75,3,230.25,Pending,15
+ORD-10503,2024-04-20,Electronics,Ontario,97.73,1,97.73,Fulfilled,4
+ORD-10504,2024-04-20,Electronics,Manitoba,221.23,1,221.23,Fulfilled,7
+ORD-10505,2024-04-20,Books,Ontario,10.87,1,10.87,Pending,20
+ORD-10506,2024-04-20,Electronics,Quebec,360.15,1,360.15,Fulfilled,6
+ORD-10507,2024-04-20,Clothing,Ontario,59.22,1,59.22,Fulfilled,4
+ORD-10508,2024-04-20,Books,Nova Scotia,35.96,1,35.96,Returned,8
+ORD-10509,2024-04-20,Clothing,Quebec,42.79,1,42.79,Fulfilled,2
+ORD-10510,2024-04-21,Electronics,Quebec,536.9,2,1073.8,Fulfilled,5
+ORD-10511,2024-04-21,Electronics,Quebec,832.87,3,2498.61,Fulfilled,5
+ORD-10512,2024-04-21,Electronics,British Columbia,331.48,1,331.48,Fulfilled,3
+ORD-10513,2024-04-21,Electronics,Manitoba,125.41,1,125.41,Fulfilled,3
+ORD-10514,2024-04-21,Clothing,Ontario,52.43,1,52.43,Fulfilled,1
+ORD-10515,2024-04-21,Sports & Outdoors,Ontario,126.4,1,126.4,Fulfilled,4
+ORD-10516,2024-04-22,Books,Ontario,25.0,2,50.0,Fulfilled,5
+ORD-10517,2024-04-22,Sports & Outdoors,Quebec,65.77,1,65.77,Pending,12
+ORD-10518,2024-04-22,Electronics,Ontario,139.01,1,139.01,Pending,10
+ORD-10519,2024-04-22,Sports & Outdoors,Quebec,227.58,1,227.58,Fulfilled,5
+ORD-10520,2024-04-23,Sports & Outdoors,British Columbia,173.79,1,173.79,Fulfilled,1
+ORD-10521,2024-04-23,Electronics,Ontario,211.48,1,211.48,Fulfilled,6
+ORD-10522,2024-04-23,Home & Garden,Quebec,106.78,1,106.78,Fulfilled,5
+ORD-10523,2024-04-23,Books,Ontario,24.42,1,24.42,Fulfilled,6
+ORD-10524,2024-04-24,Home & Garden,Ontario,32.07,1,32.07,Fulfilled,1
+ORD-10525,2024-04-24,Home & Garden,Ontario,240.83,1,240.83,Pending,12
+ORD-10526,2024-04-24,Electronics,Quebec,207.14,2,414.28,Fulfilled,4
+ORD-10527,2024-04-24,Electronics,British Columbia,273.88,2,547.76,Fulfilled,2
+ORD-10528,2024-04-24,Sports & Outdoors,Quebec,48.85,1,48.85,Fulfilled,7
+ORD-10529,2024-04-25,Clothing,Ontario,70.31,1,70.31,Returned,10
+ORD-10530,2024-04-25,Home & Garden,Ontario,107.17,1,107.17,Pending,8
+ORD-10531,2024-04-25,Home & Garden,Manitoba,245.11,1,245.11,Fulfilled,1
+ORD-10532,2024-04-25,Beauty & Personal Care,British Columbia,76.42,1,76.42,Fulfilled,2
+ORD-10533,2024-04-25,Electronics,British Columbia,890.03,1,890.03,Returned,5
+ORD-10534,2024-04-26,Clothing,Manitoba,138.83,1,138.83,Fulfilled,4
+ORD-10535,2024-04-26,Home & Garden,Alberta,167.9,2,335.8,Fulfilled,6
+ORD-10536,2024-04-26,Home & Garden,Quebec,140.38,1,140.38,Fulfilled,5
+ORD-10537,2024-04-26,Home & Garden,Nova Scotia,52.55,1,52.55,Fulfilled,7
+ORD-10538,2024-04-26,Clothing,Quebec,64.69,1,64.69,Fulfilled,4
+ORD-10539,2024-04-27,Home & Garden,Ontario,135.81,1,135.81,Fulfilled,4
+ORD-10540,2024-04-27,Electronics,Manitoba,331.76,1,331.76,Fulfilled,3
+ORD-10541,2024-04-27,Books,Ontario,42.69,1,42.69,Fulfilled,4
+ORD-10542,2024-04-27,Books,Quebec,48.89,1,48.89,Fulfilled,6
+ORD-10543,2024-04-27,Clothing,Alberta,55.01,1,55.01,Fulfilled,2
+ORD-10544,2024-04-27,Clothing,Manitoba,72.92,1,72.92,Fulfilled,3
+ORD-10545,2024-04-27,Books,British Columbia,16.35,1,16.35,Fulfilled,2
+ORD-10546,2024-04-27,Books,Quebec,32.74,1,32.74,Pending,11
+ORD-10547,2024-04-28,Electronics,Ontario,356.31,1,356.31,Fulfilled,4
+ORD-10548,2024-04-28,Home & Garden,Quebec,59.06,1,59.06,Fulfilled,5
+ORD-10549,2024-04-28,Clothing,Nova Scotia,81.69,1,81.69,Fulfilled,7
+ORD-10550,2024-04-28,Books,Quebec,37.54,1,37.54,Fulfilled,2
+ORD-10551,2024-04-29,Sports & Outdoors,Ontario,78.69,1,78.69,Fulfilled,6
+ORD-10552,2024-04-29,Clothing,Ontario,121.43,2,242.86,Fulfilled,2
+ORD-10553,2024-04-29,Sports & Outdoors,Quebec,31.85,1,31.85,Fulfilled,3
+ORD-10554,2024-04-29,Sports & Outdoors,Quebec,90.57,2,181.14,Pending,15
+ORD-10555,2024-04-29,Clothing,British Columbia,108.03,2,216.06,Fulfilled,1
+ORD-10556,2024-04-30,Home & Garden,Quebec,256.89,1,256.89,Fulfilled,5
+ORD-10557,2024-04-30,Clothing,Quebec,82.62,1,82.62,Fulfilled,3
+ORD-10558,2024-04-30,Books,Ontario,38.43,2,76.86,Fulfilled,2
+ORD-10559,2024-05-01,Sports & Outdoors,Manitoba,207.18,2,414.36,Fulfilled,6
+ORD-10560,2024-05-01,Clothing,Ontario,23.3,1,23.3,Fulfilled,4
+ORD-10561,2024-05-01,Clothing,Quebec,95.78,3,287.34,Fulfilled,3
+ORD-10562,2024-05-01,Sports & Outdoors,Ontario,147.61,2,295.22,Pending,18
+ORD-10563,2024-05-01,Clothing,Ontario,42.09,1,42.09,Fulfilled,3
+ORD-10564,2024-05-02,Home & Garden,Quebec,224.42,1,224.42,Pending,18
+ORD-10565,2024-05-02,Books,Quebec,18.88,1,18.88,Pending,14
+ORD-10566,2024-05-02,Books,Ontario,20.41,1,20.41,Pending,15
+ORD-10567,2024-05-03,Books,Quebec,47.76,1,47.76,Pending,16
+ORD-10568,2024-05-03,Electronics,Quebec,500.35,1,500.35,Pending,10
+ORD-10569,2024-05-03,Electronics,Ontario,397.8,1,397.8,Pending,15
+ORD-10570,2024-05-04,Books,Ontario,13.22,1,13.22,Returned,8
+ORD-10571,2024-05-04,Sports & Outdoors,Ontario,90.17,2,180.34,Fulfilled,7
+ORD-10572,2024-05-04,Electronics,Alberta,712.78,1,712.78,Fulfilled,4
+ORD-10573,2024-05-04,Clothing,Nova Scotia,69.82,1,69.82,Fulfilled,3
+ORD-10574,2024-05-04,Beauty & Personal Care,Manitoba,62.97,1,62.97,Fulfilled,1
+ORD-10575,2024-05-05,Clothing,Quebec,64.76,1,64.76,Fulfilled,5
+ORD-10576,2024-05-05,Clothing,Ontario,25.93,2,51.86,Fulfilled,5
+ORD-10577,2024-05-05,Home & Garden,Ontario,269.18,3,807.54,Fulfilled,4
+ORD-10578,2024-05-05,Clothing,Ontario,143.24,2,286.48,Fulfilled,2
+ORD-10579,2024-05-05,Clothing,Nova Scotia,47.44,1,47.44,Fulfilled,1
+ORD-10580,2024-05-05,Clothing,Quebec,24.85,2,49.7,Fulfilled,5
+ORD-10581,2024-05-05,Home & Garden,Quebec,38.18,1,38.18,Pending,8
+ORD-10582,2024-05-05,Sports & Outdoors,British Columbia,113.65,1,113.65,Fulfilled,2
+ORD-10583,2024-05-06,Sports & Outdoors,Quebec,96.24,1,96.24,Fulfilled,3
+ORD-10584,2024-05-06,Home & Garden,Quebec,140.17,2,280.34,Fulfilled,5
+ORD-10585,2024-05-06,Electronics,Ontario,140.31,1,140.31,Fulfilled,3
+ORD-10586,2024-05-07,Beauty & Personal Care,Ontario,38.67,1,38.67,Fulfilled,2
+ORD-10587,2024-05-07,Sports & Outdoors,British Columbia,81.58,1,81.58,Fulfilled,1
+ORD-10588,2024-05-07,Books,Quebec,15.96,1,15.96,Fulfilled,6
+ORD-10589,2024-05-07,Sports & Outdoors,Manitoba,171.74,1,171.74,Returned,7
+ORD-10590,2024-05-07,Home & Garden,Ontario,73.03,1,73.03,Fulfilled,7
+ORD-10591,2024-05-08,Clothing,Quebec,32.34,2,64.68,Fulfilled,7
+ORD-10592,2024-05-08,Electronics,Quebec,329.35,2,658.7,Returned,7
+ORD-10593,2024-05-08,Books,Ontario,42.59,1,42.59,Fulfilled,4
+ORD-10594,2024-05-08,Clothing,British Columbia,130.58,2,261.16,Fulfilled,7
+ORD-10595,2024-05-08,Electronics,Ontario,667.44,3,2002.32,Pending,9
+ORD-10596,2024-05-09,Beauty & Personal Care,British Columbia,49.82,1,49.82,Fulfilled,7
+ORD-10597,2024-05-09,Clothing,Ontario,108.97,2,217.94,Returned,5
+ORD-10598,2024-05-09,Home & Garden,British Columbia,269.08,1,269.08,Fulfilled,6
+ORD-10599,2024-05-09,Clothing,Quebec,108.12,2,216.24,Fulfilled,5
+ORD-10600,2024-05-10,Beauty & Personal Care,Quebec,33.67,1,33.67,Fulfilled,1
+ORD-10601,2024-05-10,Clothing,Quebec,82.64,1,82.64,Fulfilled,2
+ORD-10602,2024-05-10,Books,Quebec,49.5,1,49.5,Fulfilled,2
+ORD-10603,2024-05-11,Books,Alberta,12.98,1,12.98,Fulfilled,3
+ORD-10604,2024-05-11,Electronics,Ontario,596.81,1,596.81,Fulfilled,4
+ORD-10605,2024-05-11,Clothing,Quebec,31.43,1,31.43,Fulfilled,4
+ORD-10606,2024-05-11,Sports & Outdoors,Ontario,118.75,1,118.75,Fulfilled,7
+ORD-10607,2024-05-11,Electronics,Quebec,576.2,1,576.2,Fulfilled,2
+ORD-10608,2024-05-11,Sports & Outdoors,British Columbia,104.98,2,209.96,Fulfilled,7
+ORD-10609,2024-05-11,Home & Garden,Quebec,195.42,1,195.42,Fulfilled,6
+ORD-10610,2024-05-12,Electronics,Quebec,51.86,1,51.86,Fulfilled,7
+ORD-10611,2024-05-12,Clothing,Quebec,111.26,1,111.26,Fulfilled,2
+ORD-10612,2024-05-12,Books,Quebec,26.36,1,26.36,Fulfilled,1
+ORD-10613,2024-05-12,Beauty & Personal Care,British Columbia,41.98,2,83.96,Fulfilled,1
+ORD-10614,2024-05-12,Sports & Outdoors,Ontario,169.3,1,169.3,Fulfilled,4
+ORD-10615,2024-05-13,Sports & Outdoors,Nova Scotia,59.61,1,59.61,Fulfilled,1
+ORD-10616,2024-05-13,Home & Garden,British Columbia,185.9,2,371.8,Fulfilled,2
+ORD-10617,2024-05-13,Sports & Outdoors,Ontario,209.34,1,209.34,Fulfilled,5
+ORD-10618,2024-05-13,Books,British Columbia,25.38,3,76.14,Pending,20
+ORD-10619,2024-05-14,Clothing,Nova Scotia,146.15,1,146.15,Fulfilled,4
+ORD-10620,2024-05-14,Home & Garden,Manitoba,165.87,2,331.74,Fulfilled,3
+ORD-10621,2024-05-14,Sports & Outdoors,Nova Scotia,169.16,1,169.16,Fulfilled,3
+ORD-10622,2024-05-15,Clothing,Quebec,147.56,1,147.56,Returned,8
+ORD-10623,2024-05-15,Sports & Outdoors,Alberta,153.69,1,153.69,Returned,9
+ORD-10624,2024-05-15,Sports & Outdoors,Manitoba,147.45,2,294.9,Fulfilled,1
+ORD-10625,2024-05-15,Home & Garden,Ontario,64.95,1,64.95,Fulfilled,7
+ORD-10626,2024-05-15,Books,Nova Scotia,37.33,1,37.33,Fulfilled,7
+ORD-10627,2024-05-16,Clothing,Quebec,66.62,1,66.62,Fulfilled,6
+ORD-10628,2024-05-16,Sports & Outdoors,Alberta,193.32,1,193.32,Fulfilled,7
+ORD-10629,2024-05-16,Books,Quebec,37.71,1,37.71,Fulfilled,4
+ORD-10630,2024-05-16,Beauty & Personal Care,Nova Scotia,31.88,1,31.88,Fulfilled,3
+ORD-10631,2024-05-17,Home & Garden,Alberta,264.27,2,528.54,Pending,19
+ORD-10632,2024-05-17,Sports & Outdoors,Ontario,159.43,1,159.43,Fulfilled,6
+ORD-10633,2024-05-17,Beauty & Personal Care,Ontario,22.41,1,22.41,Fulfilled,2
+ORD-10634,2024-05-18,Electronics,Ontario,287.24,1,287.24,Fulfilled,7
+ORD-10635,2024-05-18,Clothing,Ontario,112.25,1,112.25,Fulfilled,3
+ORD-10636,2024-05-18,Home & Garden,Alberta,196.97,2,393.94,Fulfilled,7
+ORD-10637,2024-05-18,Home & Garden,Ontario,240.6,1,240.6,Fulfilled,2
+ORD-10638,2024-05-18,Home & Garden,Alberta,68.82,1,68.82,Fulfilled,3
+ORD-10639,2024-05-18,Clothing,Ontario,63.13,1,63.13,Fulfilled,7
+ORD-10640,2024-05-18,Home & Garden,British Columbia,179.36,2,358.72,Fulfilled,1
+ORD-10641,2024-05-18,Sports & Outdoors,British Columbia,228.98,1,228.98,Fulfilled,1
+ORD-10642,2024-05-19,Clothing,Alberta,34.73,1,34.73,Fulfilled,1
+ORD-10643,2024-05-19,Beauty & Personal Care,Alberta,36.24,2,72.48,Fulfilled,1
+ORD-10644,2024-05-19,Clothing,Quebec,61.63,1,61.63,Fulfilled,7
+ORD-10645,2024-05-19,Home & Garden,Ontario,42.99,1,42.99,Fulfilled,7
+ORD-10646,2024-05-19,Sports & Outdoors,Alberta,75.22,2,150.44,Pending,19
+ORD-10647,2024-05-19,Sports & Outdoors,Quebec,236.74,1,236.74,Fulfilled,4
+ORD-10648,2024-05-19,Sports & Outdoors,Ontario,46.1,1,46.1,Fulfilled,1
+ORD-10649,2024-05-20,Books,Manitoba,26.3,1,26.3,Fulfilled,3
+ORD-10650,2024-05-20,Electronics,Quebec,504.6,1,504.6,Fulfilled,7
+ORD-10651,2024-05-20,Sports & Outdoors,Ontario,216.61,1,216.61,Fulfilled,3
+ORD-10652,2024-05-20,Books,Ontario,13.45,2,26.9,Fulfilled,4
+ORD-10653,2024-05-20,Books,Ontario,16.24,1,16.24,Fulfilled,7
+ORD-10654,2024-05-21,Clothing,Quebec,58.74,2,117.48,Returned,8
+ORD-10655,2024-05-21,Beauty & Personal Care,Ontario,71.22,1,71.22,Fulfilled,5
+ORD-10656,2024-05-21,Home & Garden,Quebec,285.41,1,285.41,Fulfilled,6
+ORD-10657,2024-05-21,Clothing,British Columbia,103.96,1,103.96,Fulfilled,2
+ORD-10658,2024-05-21,Home & Garden,Ontario,56.51,1,56.51,Fulfilled,1
+ORD-10659,2024-05-22,Home & Garden,Quebec,104.92,1,104.92,Fulfilled,6
+ORD-10660,2024-05-22,Home & Garden,Nova Scotia,123.2,1,123.2,Fulfilled,3
+ORD-10661,2024-05-22,Home & Garden,Manitoba,112.38,1,112.38,Fulfilled,3
+ORD-10662,2024-05-22,Sports & Outdoors,Ontario,154.7,2,309.4,Returned,5
+ORD-10663,2024-05-22,Electronics,Ontario,238.29,1,238.29,Fulfilled,7
+ORD-10664,2024-05-23,Electronics,Quebec,796.19,1,796.19,Fulfilled,3
+ORD-10665,2024-05-23,Home & Garden,Ontario,202.52,1,202.52,Fulfilled,7
+ORD-10666,2024-05-23,Electronics,Quebec,273.74,2,547.48,Fulfilled,1
+ORD-10667,2024-05-23,Books,Alberta,35.26,2,70.52,Fulfilled,7
+ORD-10668,2024-05-24,Clothing,Ontario,53.87,2,107.74,Fulfilled,6
+ORD-10669,2024-05-24,Sports & Outdoors,Ontario,79.12,2,158.24,Fulfilled,3
+ORD-10670,2024-05-24,Electronics,British Columbia,126.96,1,126.96,Fulfilled,2
+ORD-10671,2024-05-24,Books,Alberta,34.55,1,34.55,Fulfilled,4
+ORD-10672,2024-05-24,Electronics,Quebec,530.93,2,1061.86,Fulfilled,6
+ORD-10673,2024-05-25,Electronics,Alberta,246.98,1,246.98,Fulfilled,6
+ORD-10674,2024-05-25,Clothing,Manitoba,66.95,1,66.95,Fulfilled,1
+ORD-10675,2024-05-25,Electronics,Quebec,137.73,3,413.19,Fulfilled,3
+ORD-10676,2024-05-25,Books,Ontario,31.76,1,31.76,Fulfilled,3
+ORD-10677,2024-05-25,Home & Garden,Manitoba,46.4,1,46.4,Returned,6
+ORD-10678,2024-05-25,Home & Garden,Ontario,263.61,1,263.61,Fulfilled,5
+ORD-10679,2024-05-26,Books,British Columbia,19.19,1,19.19,Fulfilled,2
+ORD-10680,2024-05-26,Electronics,Ontario,659.7,1,659.7,Fulfilled,7
+ORD-10681,2024-05-26,Clothing,Ontario,107.77,1,107.77,Fulfilled,6
+ORD-10682,2024-05-26,Books,Ontario,11.72,1,11.72,Fulfilled,6
+ORD-10683,2024-05-26,Home & Garden,Manitoba,65.38,1,65.38,Pending,16
+ORD-10684,2024-05-26,Beauty & Personal Care,Quebec,49.44,1,49.44,Fulfilled,6
+ORD-10685,2024-05-27,Beauty & Personal Care,Ontario,52.45,1,52.45,Fulfilled,2
+ORD-10686,2024-05-27,Books,Quebec,41.77,2,83.54,Fulfilled,6
+ORD-10687,2024-05-27,Home & Garden,Ontario,213.53,2,427.06,Fulfilled,1
+ORD-10688,2024-05-27,Clothing,British Columbia,34.1,1,34.1,Pending,16
+ORD-10689,2024-05-28,Clothing,Ontario,32.51,1,32.51,Fulfilled,1
+ORD-10690,2024-05-28,Books,Quebec,40.09,1,40.09,Fulfilled,5
+ORD-10691,2024-05-28,Home & Garden,Ontario,282.87,1,282.87,Fulfilled,4
+ORD-10692,2024-05-28,Clothing,Ontario,88.87,1,88.87,Fulfilled,7
+ORD-10693,2024-05-28,Sports & Outdoors,Ontario,207.01,2,414.02,Pending,17
+ORD-10694,2024-05-29,Clothing,Ontario,119.55,2,239.1,Fulfilled,5
+ORD-10695,2024-05-29,Books,British Columbia,17.55,1,17.55,Fulfilled,5
+ORD-10696,2024-05-29,Home & Garden,British Columbia,128.12,1,128.12,Fulfilled,4
+ORD-10697,2024-05-30,Electronics,British Columbia,547.55,1,547.55,Fulfilled,5
+ORD-10698,2024-05-30,Clothing,Ontario,108.47,2,216.94,Fulfilled,7
+ORD-10699,2024-05-30,Home & Garden,Ontario,178.74,1,178.74,Returned,8
+ORD-10700,2024-05-30,Sports & Outdoors,British Columbia,60.37,2,120.74,Fulfilled,2
+ORD-10701,2024-05-31,Books,Nova Scotia,14.0,1,14.0,Fulfilled,7
+ORD-10702,2024-05-31,Home & Garden,Quebec,219.36,1,219.36,Returned,3
+ORD-10703,2024-05-31,Books,Alberta,28.86,1,28.86,Fulfilled,3
+ORD-10704,2024-05-31,Clothing,Ontario,24.9,1,24.9,Returned,7
+ORD-10705,2024-06-01,Electronics,Alberta,198.97,1,198.97,Fulfilled,7
+ORD-10706,2024-06-01,Sports & Outdoors,Alberta,92.91,1,92.91,Fulfilled,5
+ORD-10707,2024-06-01,Sports & Outdoors,Quebec,178.28,1,178.28,Fulfilled,2
+ORD-10708,2024-06-01,Electronics,Ontario,389.51,1,389.51,Fulfilled,2
+ORD-10709,2024-06-01,Home & Garden,Quebec,43.86,1,43.86,Fulfilled,7
+ORD-10710,2024-06-01,Home & Garden,Quebec,120.55,2,241.1,Fulfilled,2
+ORD-10711,2024-06-01,Home & Garden,British Columbia,26.27,1,26.27,Fulfilled,5
+ORD-10712,2024-06-01,Electronics,Ontario,854.95,2,1709.9,Returned,7
+ORD-10713,2024-06-02,Beauty & Personal Care,Quebec,63.89,2,127.78,Returned,10
+ORD-10714,2024-06-02,Sports & Outdoors,Manitoba,219.64,1,219.64,Fulfilled,4
+ORD-10715,2024-06-02,Sports & Outdoors,Nova Scotia,178.91,1,178.91,Fulfilled,3
+ORD-10716,2024-06-02,Home & Garden,Ontario,253.84,1,253.84,Fulfilled,6
+ORD-10717,2024-06-02,Sports & Outdoors,Ontario,151.99,1,151.99,Fulfilled,2
+ORD-10718,2024-06-02,Books,Ontario,47.87,1,47.87,Pending,15
+ORD-10719,2024-06-02,Sports & Outdoors,Ontario,83.24,1,83.24,Fulfilled,7
+ORD-10720,2024-06-03,Books,Ontario,41.15,1,41.15,Fulfilled,6
+ORD-10721,2024-06-03,Home & Garden,Ontario,260.69,3,782.07,Pending,13
+ORD-10722,2024-06-03,Home & Garden,British Columbia,295.96,2,591.92,Pending,15
+ORD-10723,2024-06-04,Beauty & Personal Care,Manitoba,29.61,1,29.61,Fulfilled,1
+ORD-10724,2024-06-04,Home & Garden,British Columbia,283.39,1,283.39,Fulfilled,7
+ORD-10725,2024-06-04,Sports & Outdoors,Ontario,244.82,1,244.82,Fulfilled,6
+ORD-10726,2024-06-05,Electronics,Ontario,543.85,1,543.85,Fulfilled,3
+ORD-10727,2024-06-05,Electronics,Ontario,278.99,3,836.97,Fulfilled,2
+ORD-10728,2024-06-05,Home & Garden,Ontario,217.69,1,217.69,Pending,12
+ORD-10729,2024-06-06,Electronics,Ontario,539.5,1,539.5,Fulfilled,3
+ORD-10730,2024-06-06,Books,Quebec,44.24,1,44.24,Fulfilled,6
+ORD-10731,2024-06-06,Electronics,Alberta,200.11,1,200.11,Returned,8
+ORD-10732,2024-06-06,Books,Ontario,32.48,1,32.48,Fulfilled,6
+ORD-10733,2024-06-07,Electronics,Alberta,455.05,1,455.05,Fulfilled,3
+ORD-10734,2024-06-07,Clothing,Ontario,92.46,2,184.92,Fulfilled,4
+ORD-10735,2024-06-07,Electronics,Alberta,868.64,1,868.64,Fulfilled,6
+ORD-10736,2024-06-08,Beauty & Personal Care,Ontario,32.75,1,32.75,Fulfilled,4
+ORD-10737,2024-06-08,Books,British Columbia,21.45,1,21.45,Fulfilled,2
+ORD-10738,2024-06-08,Sports & Outdoors,Manitoba,122.79,1,122.79,Fulfilled,1
+ORD-10739,2024-06-08,Electronics,Ontario,316.45,1,316.45,Fulfilled,5
+ORD-10740,2024-06-08,Sports & Outdoors,Ontario,127.87,2,255.74,Fulfilled,5
+ORD-10741,2024-06-08,Home & Garden,British Columbia,71.0,2,142.0,Fulfilled,2
+ORD-10742,2024-06-09,Beauty & Personal Care,Quebec,15.59,1,15.59,Fulfilled,1
+ORD-10743,2024-06-09,Beauty & Personal Care,British Columbia,13.76,2,27.52,Fulfilled,1
+ORD-10744,2024-06-09,Electronics,Quebec,121.65,2,243.3,Fulfilled,2
+ORD-10745,2024-06-09,Clothing,Ontario,101.43,1,101.43,Pending,8
+ORD-10746,2024-06-09,Electronics,Ontario,827.97,2,1655.94,Fulfilled,7
+ORD-10747,2024-06-09,Home & Garden,Ontario,147.32,3,441.96,Fulfilled,2
+ORD-10748,2024-06-09,Home & Garden,British Columbia,230.94,2,461.88,Fulfilled,6
+ORD-10749,2024-06-10,Home & Garden,Manitoba,157.44,1,157.44,Fulfilled,3
+ORD-10750,2024-06-10,Clothing,Ontario,59.45,1,59.45,Fulfilled,7
+ORD-10751,2024-06-10,Electronics,Ontario,504.82,1,504.82,Fulfilled,7
+ORD-10752,2024-06-10,Home & Garden,Ontario,143.36,1,143.36,Fulfilled,1
+ORD-10753,2024-06-10,Home & Garden,Ontario,267.58,1,267.58,Fulfilled,6
+ORD-10754,2024-06-11,Sports & Outdoors,Alberta,78.52,1,78.52,Fulfilled,5
+ORD-10755,2024-06-11,Sports & Outdoors,Manitoba,207.66,1,207.66,Fulfilled,6
+ORD-10756,2024-06-11,Home & Garden,Ontario,76.69,1,76.69,Fulfilled,1
+ORD-10757,2024-06-11,Sports & Outdoors,Quebec,89.86,1,89.86,Fulfilled,1
+ORD-10758,2024-06-11,Electronics,Nova Scotia,68.8,3,206.4,Fulfilled,2
+ORD-10759,2024-06-12,Clothing,Ontario,31.72,1,31.72,Fulfilled,4
+ORD-10760,2024-06-12,Clothing,Alberta,149.73,1,149.73,Fulfilled,3
+ORD-10761,2024-06-12,Electronics,Alberta,174.16,1,174.16,Fulfilled,5
+ORD-10762,2024-06-12,Home & Garden,Ontario,256.41,2,512.82,Pending,9
+ORD-10763,2024-06-12,Beauty & Personal Care,Quebec,36.93,3,110.79,Fulfilled,1
+ORD-10764,2024-06-13,Home & Garden,Alberta,168.3,3,504.9,Fulfilled,6
+ORD-10765,2024-06-13,Beauty & Personal Care,Nova Scotia,21.09,1,21.09,Fulfilled,5
+ORD-10766,2024-06-13,Home & Garden,Ontario,200.58,1,200.58,Pending,21
+ORD-10767,2024-06-14,Clothing,Ontario,102.27,1,102.27,Fulfilled,3
+ORD-10768,2024-06-14,Home & Garden,British Columbia,91.84,3,275.52,Fulfilled,6
+ORD-10769,2024-06-14,Home & Garden,Quebec,127.12,1,127.12,Fulfilled,1
+ORD-10770,2024-06-14,Sports & Outdoors,Ontario,243.31,2,486.62,Fulfilled,3
+ORD-10771,2024-06-14,Sports & Outdoors,Quebec,204.11,1,204.11,Fulfilled,5
+ORD-10772,2024-06-15,Books,British Columbia,17.71,1,17.71,Fulfilled,2
+ORD-10773,2024-06-15,Clothing,Ontario,111.85,1,111.85,Fulfilled,4
+ORD-10774,2024-06-15,Electronics,Ontario,345.5,1,345.5,Fulfilled,7
+ORD-10775,2024-06-15,Home & Garden,Alberta,69.08,1,69.08,Fulfilled,7
+ORD-10776,2024-06-15,Clothing,Ontario,20.08,1,20.08,Fulfilled,2
+ORD-10777,2024-06-15,Books,Quebec,24.55,1,24.55,Fulfilled,1
+ORD-10778,2024-06-15,Sports & Outdoors,Quebec,115.24,1,115.24,Fulfilled,5
+ORD-10779,2024-06-16,Clothing,British Columbia,61.85,1,61.85,Fulfilled,1
+ORD-10780,2024-06-16,Books,Ontario,44.93,1,44.93,Fulfilled,1
+ORD-10781,2024-06-16,Electronics,Quebec,380.3,1,380.3,Fulfilled,5
+ORD-10782,2024-06-16,Clothing,Ontario,98.76,1,98.76,Pending,11
+ORD-10783,2024-06-16,Sports & Outdoors,Manitoba,213.05,1,213.05,Fulfilled,3
+ORD-10784,2024-06-16,Home & Garden,Nova Scotia,139.38,1,139.38,Fulfilled,7
+ORD-10785,2024-06-17,Clothing,Ontario,29.14,1,29.14,Returned,4
+ORD-10786,2024-06-17,Electronics,Ontario,377.52,1,377.52,Fulfilled,5
+ORD-10787,2024-06-17,Home & Garden,Ontario,231.02,1,231.02,Fulfilled,6
+ORD-10788,2024-06-17,Home & Garden,Quebec,218.19,1,218.19,Fulfilled,7
+ORD-10789,2024-06-17,Electronics,British Columbia,336.88,1,336.88,Returned,10
+ORD-10790,2024-06-18,Beauty & Personal Care,Quebec,79.77,2,159.54,Fulfilled,6
+ORD-10791,2024-06-18,Clothing,Quebec,99.08,1,99.08,Fulfilled,7
+ORD-10792,2024-06-18,Home & Garden,Quebec,123.99,1,123.99,Returned,3
+ORD-10793,2024-06-18,Sports & Outdoors,Nova Scotia,161.06,1,161.06,Returned,7
+ORD-10794,2024-06-19,Clothing,Ontario,131.23,1,131.23,Pending,19
+ORD-10795,2024-06-19,Books,Manitoba,30.44,1,30.44,Fulfilled,1
+ORD-10796,2024-06-19,Electronics,Ontario,167.64,1,167.64,Fulfilled,2
+ORD-10797,2024-06-20,Books,Ontario,25.98,2,51.96,Fulfilled,6
+ORD-10798,2024-06-20,Clothing,British Columbia,83.47,2,166.94,Fulfilled,7
+ORD-10799,2024-06-20,Beauty & Personal Care,Quebec,31.02,1,31.02,Fulfilled,1
+ORD-10800,2024-06-20,Books,Manitoba,23.37,2,46.74,Fulfilled,7
+ORD-10801,2024-06-21,Books,Ontario,36.1,1,36.1,Fulfilled,7
+ORD-10802,2024-06-21,Sports & Outdoors,Ontario,145.35,1,145.35,Fulfilled,3
+ORD-10803,2024-06-21,Home & Garden,Ontario,38.88,1,38.88,Fulfilled,4
+ORD-10804,2024-06-22,Home & Garden,Ontario,104.68,1,104.68,Fulfilled,1
+ORD-10805,2024-06-22,Home & Garden,Quebec,175.73,1,175.73,Fulfilled,4
+ORD-10806,2024-06-22,Sports & Outdoors,Ontario,59.66,1,59.66,Fulfilled,6
+ORD-10807,2024-06-22,Home & Garden,Quebec,299.19,1,299.19,Fulfilled,3
+ORD-10808,2024-06-22,Sports & Outdoors,Ontario,233.3,1,233.3,Fulfilled,4
+ORD-10809,2024-06-22,Clothing,Ontario,64.78,1,64.78,Fulfilled,2
+ORD-10810,2024-06-22,Beauty & Personal Care,Quebec,79.3,1,79.3,Fulfilled,1
+ORD-10811,2024-06-22,Beauty & Personal Care,Ontario,57.97,1,57.97,Fulfilled,1
+ORD-10812,2024-06-23,Electronics,Nova Scotia,837.71,2,1675.42,Pending,8
+ORD-10813,2024-06-23,Clothing,Alberta,59.66,1,59.66,Fulfilled,6
+ORD-10814,2024-06-23,Home & Garden,Ontario,168.89,1,168.89,Fulfilled,6
+ORD-10815,2024-06-23,Beauty & Personal Care,Quebec,56.77,1,56.77,Pending,16
+ORD-10816,2024-06-23,Electronics,Ontario,291.4,2,582.8,Fulfilled,1
+ORD-10817,2024-06-23,Home & Garden,Nova Scotia,43.3,1,43.3,Fulfilled,6
+ORD-10818,2024-06-24,Books,Ontario,44.69,1,44.69,Fulfilled,4
+ORD-10819,2024-06-24,Home & Garden,Quebec,273.55,1,273.55,Fulfilled,1
+ORD-10820,2024-06-24,Electronics,British Columbia,439.28,2,878.56,Fulfilled,2
+ORD-10821,2024-06-24,Beauty & Personal Care,Ontario,44.29,1,44.29,Fulfilled,6
+ORD-10822,2024-06-25,Clothing,Ontario,149.47,3,448.41,Fulfilled,1
+ORD-10823,2024-06-25,Home & Garden,Manitoba,269.85,2,539.7,Fulfilled,5
+ORD-10824,2024-06-25,Beauty & Personal Care,Ontario,33.92,1,33.92,Fulfilled,6
+ORD-10825,2024-06-25,Clothing,Nova Scotia,99.61,1,99.61,Fulfilled,2
+ORD-10826,2024-06-26,Electronics,Nova Scotia,823.27,1,823.27,Fulfilled,2
+ORD-10827,2024-06-26,Sports & Outdoors,Quebec,180.48,1,180.48,Fulfilled,6
+ORD-10828,2024-06-26,Sports & Outdoors,Quebec,59.75,3,179.25,Returned,5
+ORD-10829,2024-06-26,Sports & Outdoors,Quebec,64.76,1,64.76,Fulfilled,6
+ORD-10830,2024-06-26,Electronics,Ontario,797.68,1,797.68,Fulfilled,4
+ORD-10831,2024-06-27,Clothing,Quebec,126.81,1,126.81,Fulfilled,2
+ORD-10832,2024-06-27,Sports & Outdoors,Ontario,70.63,2,141.26,Fulfilled,3
+ORD-10833,2024-06-27,Home & Garden,Quebec,188.99,1,188.99,Fulfilled,1
+ORD-10834,2024-06-27,Sports & Outdoors,British Columbia,140.5,1,140.5,Fulfilled,3
+ORD-10835,2024-06-28,Books,British Columbia,15.49,1,15.49,Fulfilled,7
+ORD-10836,2024-06-28,Beauty & Personal Care,Manitoba,76.5,1,76.5,Fulfilled,2
+ORD-10837,2024-06-28,Sports & Outdoors,Ontario,233.95,3,701.85,Pending,15
+ORD-10838,2024-06-29,Books,Manitoba,27.09,2,54.18,Fulfilled,7
+ORD-10839,2024-06-29,Clothing,Ontario,99.49,1,99.49,Fulfilled,5
+ORD-10840,2024-06-29,Sports & Outdoors,Quebec,38.46,1,38.46,Fulfilled,1
+ORD-10841,2024-06-29,Books,Ontario,31.5,3,94.5,Fulfilled,4
+ORD-10842,2024-06-29,Home & Garden,Quebec,38.55,1,38.55,Fulfilled,3
+ORD-10843,2024-06-29,Sports & Outdoors,Ontario,66.62,1,66.62,Pending,19
+ORD-10844,2024-06-29,Home & Garden,Ontario,253.21,1,253.21,Fulfilled,1
+ORD-10845,2024-06-30,Beauty & Personal Care,Quebec,19.46,1,19.46,Fulfilled,2
+ORD-10846,2024-06-30,Home & Garden,Manitoba,271.33,2,542.66,Fulfilled,3
+ORD-10847,2024-06-30,Sports & Outdoors,Manitoba,205.22,1,205.22,Fulfilled,1
+ORD-10848,2024-06-30,Sports & Outdoors,Quebec,48.76,1,48.76,Fulfilled,5
+ORD-10849,2024-06-30,Home & Garden,Ontario,176.34,1,176.34,Fulfilled,3
+ORD-10850,2024-06-30,Home & Garden,Quebec,66.26,2,132.52,Fulfilled,6
+ORD-10851,2024-07-01,Clothing,Ontario,119.91,1,119.91,Fulfilled,1
+ORD-10852,2024-07-01,Books,Nova Scotia,10.13,2,20.26,Fulfilled,4
+ORD-10853,2024-07-01,Books,Quebec,10.22,2,20.44,Fulfilled,5
+ORD-10854,2024-07-02,Home & Garden,British Columbia,46.83,1,46.83,Fulfilled,5
+ORD-10855,2024-07-02,Clothing,Quebec,126.61,1,126.61,Fulfilled,1
+ORD-10856,2024-07-02,Sports & Outdoors,Ontario,217.83,1,217.83,Pending,12
+ORD-10857,2024-07-02,Clothing,Ontario,34.15,3,102.45,Fulfilled,3
+ORD-10858,2024-07-02,Home & Garden,Quebec,188.61,2,377.22,Fulfilled,4
+ORD-10859,2024-07-03,Home & Garden,Nova Scotia,50.6,1,50.6,Fulfilled,4
+ORD-10860,2024-07-03,Books,Alberta,43.72,1,43.72,Fulfilled,1
+ORD-10861,2024-07-03,Sports & Outdoors,Ontario,145.94,1,145.94,Fulfilled,5
+ORD-10862,2024-07-03,Electronics,Quebec,882.44,1,882.44,Fulfilled,6
+ORD-10863,2024-07-03,Sports & Outdoors,Nova Scotia,246.97,1,246.97,Fulfilled,3
+ORD-10864,2024-07-04,Home & Garden,Nova Scotia,122.3,1,122.3,Fulfilled,5
+ORD-10865,2024-07-04,Sports & Outdoors,British Columbia,207.75,2,415.5,Fulfilled,3
+ORD-10866,2024-07-04,Beauty & Personal Care,Ontario,11.67,1,11.67,Fulfilled,7
+ORD-10867,2024-07-04,Clothing,Quebec,73.89,1,73.89,Fulfilled,7
+ORD-10868,2024-07-05,Clothing,Quebec,109.69,1,109.69,Fulfilled,3
+ORD-10869,2024-07-05,Home & Garden,Ontario,26.68,1,26.68,Fulfilled,6
+ORD-10870,2024-07-05,Home & Garden,Nova Scotia,253.8,1,253.8,Pending,18
+ORD-10871,2024-07-05,Home & Garden,British Columbia,34.77,1,34.77,Fulfilled,4
+ORD-10872,2024-07-05,Books,Quebec,23.39,2,46.78,Fulfilled,6
+ORD-10873,2024-07-06,Clothing,Quebec,61.01,1,61.01,Fulfilled,6
+ORD-10874,2024-07-06,Clothing,Manitoba,123.44,1,123.44,Fulfilled,7
+ORD-10875,2024-07-06,Electronics,Nova Scotia,582.52,2,1165.04,Fulfilled,4
+ORD-10876,2024-07-06,Electronics,Ontario,714.98,1,714.98,Pending,19
+ORD-10877,2024-07-06,Electronics,British Columbia,472.49,1,472.49,Fulfilled,3
+ORD-10878,2024-07-06,Clothing,Ontario,34.58,2,69.16,Fulfilled,1
+ORD-10879,2024-07-07,Electronics,British Columbia,475.04,1,475.04,Pending,19
+ORD-10880,2024-07-07,Books,Ontario,23.08,2,46.16,Fulfilled,5
+ORD-10881,2024-07-07,Sports & Outdoors,Ontario,189.4,1,189.4,Fulfilled,5
+ORD-10882,2024-07-07,Electronics,Ontario,87.42,2,174.84,Pending,13
+ORD-10883,2024-07-07,Home & Garden,Ontario,168.15,1,168.15,Fulfilled,5
+ORD-10884,2024-07-07,Sports & Outdoors,Quebec,76.16,1,76.16,Fulfilled,5
+ORD-10885,2024-07-07,Clothing,British Columbia,35.28,1,35.28,Fulfilled,1
+ORD-10886,2024-07-08,Home & Garden,Ontario,174.19,1,174.19,Fulfilled,6
+ORD-10887,2024-07-08,Books,Quebec,16.84,1,16.84,Pending,16
+ORD-10888,2024-07-08,Clothing,Ontario,81.19,1,81.19,Fulfilled,1
+ORD-10889,2024-07-08,Electronics,British Columbia,648.97,2,1297.94,Fulfilled,6
+ORD-10890,2024-07-08,Sports & Outdoors,Quebec,98.73,2,197.46,Fulfilled,6
+ORD-10891,2024-07-09,Electronics,Manitoba,699.75,1,699.75,Fulfilled,7
+ORD-10892,2024-07-09,Beauty & Personal Care,British Columbia,41.88,1,41.88,Fulfilled,4
+ORD-10893,2024-07-09,Home & Garden,Nova Scotia,64.51,2,129.02,Fulfilled,3
+ORD-10894,2024-07-09,Clothing,Quebec,106.46,2,212.92,Pending,15
+ORD-10895,2024-07-09,Home & Garden,Ontario,56.03,1,56.03,Pending,12
+ORD-10896,2024-07-10,Home & Garden,Ontario,53.3,2,106.6,Fulfilled,3
+ORD-10897,2024-07-10,Home & Garden,Ontario,108.07,1,108.07,Fulfilled,2
+ORD-10898,2024-07-10,Home & Garden,Quebec,292.81,1,292.81,Fulfilled,7
+ORD-10899,2024-07-10,Sports & Outdoors,British Columbia,245.64,1,245.64,Fulfilled,6
+ORD-10900,2024-07-11,Electronics,Quebec,678.45,1,678.45,Pending,9
+ORD-10901,2024-07-11,Home & Garden,British Columbia,177.64,2,355.28,Fulfilled,4
+ORD-10902,2024-07-11,Electronics,Ontario,741.95,2,1483.9,Fulfilled,4
+ORD-10903,2024-07-12,Sports & Outdoors,Ontario,209.74,2,419.48,Pending,18
+ORD-10904,2024-07-12,Books,Alberta,36.43,1,36.43,Fulfilled,5
+ORD-10905,2024-07-12,Home & Garden,Ontario,212.41,1,212.41,Fulfilled,6
+ORD-10906,2024-07-12,Clothing,Nova Scotia,76.5,3,229.5,Fulfilled,1
+ORD-10907,2024-07-12,Home & Garden,Quebec,165.36,2,330.72,Pending,8
+ORD-10908,2024-07-13,Beauty & Personal Care,Ontario,49.19,3,147.57,Fulfilled,3
+ORD-10909,2024-07-13,Books,Ontario,38.08,1,38.08,Fulfilled,4
+ORD-10910,2024-07-13,Clothing,British Columbia,47.45,1,47.45,Fulfilled,5
+ORD-10911,2024-07-13,Clothing,Manitoba,129.19,1,129.19,Returned,5
+ORD-10912,2024-07-13,Electronics,Ontario,63.34,1,63.34,Fulfilled,4
+ORD-10913,2024-07-13,Beauty & Personal Care,Ontario,19.6,2,39.2,Pending,20
+ORD-10914,2024-07-13,Sports & Outdoors,Nova Scotia,167.1,1,167.1,Fulfilled,7
+ORD-10915,2024-07-14,Clothing,Ontario,98.58,1,98.58,Pending,11
+ORD-10916,2024-07-14,Sports & Outdoors,Ontario,233.83,1,233.83,Fulfilled,1
+ORD-10917,2024-07-14,Home & Garden,Quebec,56.11,1,56.11,Fulfilled,2
+ORD-10918,2024-07-14,Sports & Outdoors,Quebec,219.05,2,438.1,Fulfilled,5
+ORD-10919,2024-07-14,Electronics,Manitoba,125.17,1,125.17,Fulfilled,6
+ORD-10920,2024-07-14,Electronics,Quebec,728.37,1,728.37,Fulfilled,3
+ORD-10921,2024-07-15,Sports & Outdoors,British Columbia,142.78,1,142.78,Fulfilled,4
+ORD-10922,2024-07-15,Clothing,Nova Scotia,58.29,1,58.29,Fulfilled,5
+ORD-10923,2024-07-15,Sports & Outdoors,Quebec,154.01,1,154.01,Fulfilled,2
+ORD-10924,2024-07-15,Home & Garden,Quebec,105.22,1,105.22,Fulfilled,4
+ORD-10925,2024-07-15,Electronics,British Columbia,773.72,1,773.72,Fulfilled,3
+ORD-10926,2024-07-16,Books,Ontario,14.45,1,14.45,Fulfilled,2
+ORD-10927,2024-07-16,Sports & Outdoors,Ontario,68.58,2,137.16,Fulfilled,2
+ORD-10928,2024-07-16,Books,Alberta,23.7,1,23.7,Fulfilled,7
+ORD-10929,2024-07-16,Electronics,British Columbia,894.54,2,1789.08,Fulfilled,4
+ORD-10930,2024-07-17,Sports & Outdoors,Ontario,191.55,1,191.55,Fulfilled,7
+ORD-10931,2024-07-17,Books,Ontario,28.55,1,28.55,Fulfilled,7
+ORD-10932,2024-07-17,Beauty & Personal Care,Ontario,57.84,1,57.84,Fulfilled,5
+ORD-10933,2024-07-17,Books,Ontario,47.08,1,47.08,Fulfilled,5
+ORD-10934,2024-07-17,Sports & Outdoors,Ontario,231.89,1,231.89,Returned,9
+ORD-10935,2024-07-18,Beauty & Personal Care,Alberta,33.44,1,33.44,Fulfilled,6
+ORD-10936,2024-07-18,Home & Garden,British Columbia,210.7,1,210.7,Fulfilled,7
+ORD-10937,2024-07-18,Electronics,Ontario,636.73,1,636.73,Fulfilled,6
+ORD-10938,2024-07-18,Electronics,Ontario,399.55,1,399.55,Fulfilled,3
+ORD-10939,2024-07-18,Clothing,Ontario,45.09,1,45.09,Fulfilled,5
+ORD-10940,2024-07-19,Books,Ontario,33.97,1,33.97,Returned,4
+ORD-10941,2024-07-19,Books,Ontario,36.25,2,72.5,Fulfilled,2
+ORD-10942,2024-07-19,Books,Quebec,20.12,1,20.12,Pending,18
+ORD-10943,2024-07-19,Home & Garden,Nova Scotia,236.56,1,236.56,Fulfilled,7
+ORD-10944,2024-07-19,Clothing,Ontario,29.61,2,59.22,Fulfilled,3
+ORD-10945,2024-07-20,Beauty & Personal Care,Ontario,40.83,1,40.83,Pending,17
+ORD-10946,2024-07-20,Clothing,Quebec,34.09,1,34.09,Fulfilled,5
+ORD-10947,2024-07-20,Sports & Outdoors,Manitoba,187.38,1,187.38,Fulfilled,5
+ORD-10948,2024-07-20,Sports & Outdoors,Alberta,34.12,1,34.12,Fulfilled,1
+ORD-10949,2024-07-20,Beauty & Personal Care,Quebec,28.64,1,28.64,Pending,17
+ORD-10950,2024-07-21,Sports & Outdoors,Alberta,135.18,1,135.18,Fulfilled,7
+ORD-10951,2024-07-21,Books,Quebec,10.12,3,30.36,Fulfilled,4
+ORD-10952,2024-07-21,Electronics,Quebec,892.85,1,892.85,Fulfilled,1
+ORD-10953,2024-07-21,Sports & Outdoors,Nova Scotia,49.94,1,49.94,Returned,4
+ORD-10954,2024-07-21,Books,Alberta,21.59,1,21.59,Fulfilled,4
+ORD-10955,2024-07-21,Sports & Outdoors,Ontario,115.81,1,115.81,Fulfilled,4
+ORD-10956,2024-07-22,Books,British Columbia,17.57,1,17.57,Fulfilled,5
+ORD-10957,2024-07-22,Clothing,British Columbia,123.05,1,123.05,Fulfilled,7
+ORD-10958,2024-07-22,Books,Nova Scotia,10.65,1,10.65,Fulfilled,6
+ORD-10959,2024-07-23,Clothing,Ontario,104.99,1,104.99,Returned,5
+ORD-10960,2024-07-23,Sports & Outdoors,Ontario,45.84,1,45.84,Fulfilled,1
+ORD-10961,2024-07-23,Home & Garden,Manitoba,37.59,1,37.59,Fulfilled,2
+ORD-10962,2024-07-24,Electronics,Ontario,724.63,1,724.63,Fulfilled,5
+ORD-10963,2024-07-24,Electronics,Alberta,147.04,1,147.04,Fulfilled,1
+ORD-10964,2024-07-24,Books,British Columbia,42.45,3,127.35,Fulfilled,3
+ORD-10965,2024-07-24,Electronics,Quebec,513.99,1,513.99,Returned,6
+ORD-10966,2024-07-24,Sports & Outdoors,Quebec,103.8,1,103.8,Fulfilled,4
+ORD-10967,2024-07-25,Sports & Outdoors,Quebec,126.5,2,253.0,Fulfilled,1
+ORD-10968,2024-07-25,Books,Quebec,25.04,1,25.04,Pending,9
+ORD-10969,2024-07-25,Electronics,Ontario,125.76,1,125.76,Pending,14
+ORD-10970,2024-07-26,Books,Alberta,37.68,1,37.68,Fulfilled,5
+ORD-10971,2024-07-26,Home & Garden,Ontario,72.99,1,72.99,Fulfilled,6
+ORD-10972,2024-07-26,Home & Garden,Nova Scotia,197.47,2,394.94,Fulfilled,1
+ORD-10973,2024-07-26,Home & Garden,Ontario,296.31,3,888.93,Fulfilled,7
+ORD-10974,2024-07-26,Sports & Outdoors,Quebec,78.23,2,156.46,Fulfilled,3
+ORD-10975,2024-07-27,Electronics,Ontario,767.2,2,1534.4,Fulfilled,2
+ORD-10976,2024-07-27,Sports & Outdoors,Ontario,171.86,1,171.86,Fulfilled,3
+ORD-10977,2024-07-27,Home & Garden,Manitoba,149.61,1,149.61,Fulfilled,5
+ORD-10978,2024-07-27,Electronics,Alberta,462.29,1,462.29,Pending,19
+ORD-10979,2024-07-28,Home & Garden,British Columbia,230.44,2,460.88,Fulfilled,1
+ORD-10980,2024-07-28,Clothing,Ontario,115.9,2,231.8,Fulfilled,2
+ORD-10981,2024-07-28,Electronics,Quebec,96.18,1,96.18,Fulfilled,5
+ORD-10982,2024-07-28,Home & Garden,British Columbia,62.5,1,62.5,Fulfilled,3
+ORD-10983,2024-07-28,Clothing,Ontario,109.98,1,109.98,Fulfilled,7
+ORD-10984,2024-07-28,Home & Garden,British Columbia,234.08,1,234.08,Fulfilled,2
+ORD-10985,2024-07-28,Books,Quebec,34.45,1,34.45,Returned,6
+ORD-10986,2024-07-29,Clothing,Quebec,132.08,1,132.08,Fulfilled,4
+ORD-10987,2024-07-29,Clothing,Quebec,115.69,1,115.69,Fulfilled,5
+ORD-10988,2024-07-29,Clothing,Manitoba,143.0,2,286.0,Pending,14
+ORD-10989,2024-07-30,Electronics,British Columbia,703.31,1,703.31,Fulfilled,4
+ORD-10990,2024-07-30,Books,Quebec,13.91,1,13.91,Fulfilled,7
+ORD-10991,2024-07-30,Electronics,Quebec,857.43,1,857.43,Fulfilled,6
+ORD-10992,2024-07-31,Electronics,Quebec,187.52,1,187.52,Fulfilled,5
+ORD-10993,2024-07-31,Electronics,British Columbia,706.05,2,1412.1,Fulfilled,7
+ORD-10994,2024-07-31,Books,Quebec,38.15,1,38.15,Fulfilled,4
+ORD-10995,2024-08-01,Electronics,British Columbia,279.31,2,558.62,Fulfilled,7
+ORD-10996,2024-08-01,Clothing,Quebec,100.65,1,100.65,Pending,16
+ORD-10997,2024-08-01,Beauty & Personal Care,Quebec,72.15,1,72.15,Fulfilled,5
+ORD-10998,2024-08-02,Electronics,Quebec,106.95,1,106.95,Fulfilled,3
+ORD-10999,2024-08-03,Home & Garden,Nova Scotia,184.52,3,553.56,Fulfilled,6
+ORD-11000,2024-08-03,Sports & Outdoors,Ontario,227.54,1,227.54,Fulfilled,1
+ORD-11001,2024-08-03,Electronics,Ontario,463.28,1,463.28,Fulfilled,6
+ORD-11002,2024-08-04,Books,British Columbia,24.72,1,24.72,Fulfilled,1
+ORD-11003,2024-08-04,Electronics,Manitoba,124.2,1,124.2,Fulfilled,1
+ORD-11004,2024-08-04,Electronics,Ontario,642.51,1,642.51,Pending,16
+ORD-11005,2024-08-04,Beauty & Personal Care,Ontario,39.15,1,39.15,Pending,15
+ORD-11006,2024-08-04,Clothing,British Columbia,103.8,1,103.8,Fulfilled,7
+ORD-11007,2024-08-05,Home & Garden,Ontario,184.13,1,184.13,Fulfilled,4
+ORD-11008,2024-08-05,Home & Garden,Quebec,256.51,1,256.51,Fulfilled,2
+ORD-11009,2024-08-06,Clothing,British Columbia,146.18,2,292.36,Fulfilled,3
+ORD-11010,2024-08-06,Clothing,Nova Scotia,100.41,1,100.41,Fulfilled,2
+ORD-11011,2024-08-07,Sports & Outdoors,Quebec,63.76,1,63.76,Fulfilled,3
+ORD-11012,2024-08-07,Home & Garden,British Columbia,126.65,1,126.65,Fulfilled,6
+ORD-11013,2024-08-08,Electronics,British Columbia,879.14,1,879.14,Fulfilled,1
+ORD-11014,2024-08-08,Clothing,British Columbia,38.89,1,38.89,Fulfilled,1
+ORD-11015,2024-08-09,Home & Garden,Quebec,106.27,2,212.54,Returned,5
+ORD-11016,2024-08-09,Books,Quebec,46.88,1,46.88,Fulfilled,4
+ORD-11017,2024-08-09,Beauty & Personal Care,Ontario,48.56,1,48.56,Fulfilled,7
+ORD-11018,2024-08-10,Clothing,Quebec,45.36,1,45.36,Fulfilled,7
+ORD-11019,2024-08-10,Clothing,Ontario,89.98,1,89.98,Fulfilled,1
+ORD-11020,2024-08-10,Beauty & Personal Care,British Columbia,44.32,1,44.32,Fulfilled,1
+ORD-11021,2024-08-11,Sports & Outdoors,British Columbia,114.93,1,114.93,Fulfilled,3
+ORD-11022,2024-08-11,Beauty & Personal Care,Manitoba,16.12,1,16.12,Fulfilled,4
+ORD-11023,2024-08-11,Books,Ontario,42.22,3,126.66,Fulfilled,4
+ORD-11024,2024-08-11,Electronics,Quebec,123.16,1,123.16,Fulfilled,7
+ORD-11025,2024-08-12,Electronics,Nova Scotia,692.69,1,692.69,Fulfilled,3
+ORD-11026,2024-08-12,Clothing,Quebec,112.32,2,224.64,Fulfilled,2
+ORD-11027,2024-08-12,Books,Ontario,29.61,2,59.22,Fulfilled,5
+ORD-11028,2024-08-13,Sports & Outdoors,Ontario,204.06,1,204.06,Fulfilled,6
+ORD-11029,2024-08-13,Books,British Columbia,36.14,2,72.28,Fulfilled,4
+ORD-11030,2024-08-14,Electronics,Alberta,469.08,3,1407.24,Fulfilled,3
+ORD-11031,2024-08-14,Home & Garden,Quebec,263.79,1,263.79,Fulfilled,6
+ORD-11032,2024-08-14,Books,Ontario,39.31,1,39.31,Fulfilled,5
+ORD-11033,2024-08-15,Home & Garden,Quebec,123.27,1,123.27,Fulfilled,6
+ORD-11034,2024-08-16,Clothing,Quebec,29.98,1,29.98,Fulfilled,7
+ORD-11035,2024-08-16,Electronics,Alberta,512.15,2,1024.3,Pending,18
+ORD-11036,2024-08-17,Sports & Outdoors,Ontario,157.6,2,315.2,Fulfilled,5
+ORD-11037,2024-08-17,Clothing,Alberta,73.55,2,147.1,Fulfilled,2
+ORD-11038,2024-08-17,Electronics,Ontario,210.14,2,420.28,Fulfilled,7
+ORD-11039,2024-08-17,Beauty & Personal Care,Alberta,59.87,1,59.87,Fulfilled,4
+ORD-11040,2024-08-18,Electronics,Ontario,345.97,1,345.97,Fulfilled,4
+ORD-11041,2024-08-18,Books,Quebec,40.53,1,40.53,Fulfilled,1
+ORD-11042,2024-08-19,Clothing,Alberta,38.5,1,38.5,Fulfilled,2
+ORD-11043,2024-08-19,Beauty & Personal Care,British Columbia,63.4,1,63.4,Fulfilled,4
+ORD-11044,2024-08-19,Sports & Outdoors,Ontario,53.71,2,107.42,Fulfilled,1
+ORD-11045,2024-08-20,Clothing,Ontario,106.78,2,213.56,Fulfilled,5
+ORD-11046,2024-08-20,Clothing,Manitoba,44.01,1,44.01,Fulfilled,7
+ORD-11047,2024-08-21,Beauty & Personal Care,Ontario,21.23,1,21.23,Fulfilled,2
+ORD-11048,2024-08-21,Home & Garden,Ontario,250.38,2,500.76,Fulfilled,6
+ORD-11049,2024-08-21,Electronics,Ontario,816.4,1,816.4,Returned,4
+ORD-11050,2024-08-22,Books,British Columbia,37.92,1,37.92,Fulfilled,1
+ORD-11051,2024-08-22,Electronics,Ontario,372.66,1,372.66,Fulfilled,1
+ORD-11052,2024-08-23,Electronics,Ontario,697.92,1,697.92,Fulfilled,1
+ORD-11053,2024-08-23,Electronics,British Columbia,377.05,1,377.05,Fulfilled,6
+ORD-11054,2024-08-24,Clothing,Alberta,44.53,1,44.53,Pending,15
+ORD-11055,2024-08-24,Beauty & Personal Care,Ontario,10.89,1,10.89,Fulfilled,4
+ORD-11056,2024-08-24,Clothing,Quebec,31.04,1,31.04,Fulfilled,5
+ORD-11057,2024-08-25,Beauty & Personal Care,Ontario,78.25,1,78.25,Fulfilled,4
+ORD-11058,2024-08-25,Electronics,Alberta,666.41,1,666.41,Fulfilled,5
+ORD-11059,2024-08-25,Home & Garden,Alberta,245.26,2,490.52,Fulfilled,6
+ORD-11060,2024-08-25,Home & Garden,British Columbia,158.24,1,158.24,Fulfilled,1
+ORD-11061,2024-08-26,Home & Garden,Quebec,62.01,1,62.01,Fulfilled,1
+ORD-11062,2024-08-27,Beauty & Personal Care,British Columbia,57.53,1,57.53,Fulfilled,1
+ORD-11063,2024-08-27,Sports & Outdoors,Quebec,144.38,1,144.38,Fulfilled,3
+ORD-11064,2024-08-28,Home & Garden,Quebec,247.6,1,247.6,Fulfilled,7
+ORD-11065,2024-08-28,Electronics,British Columbia,827.69,1,827.69,Fulfilled,4
+ORD-11066,2024-08-28,Clothing,Ontario,42.98,1,42.98,Fulfilled,6
+ORD-11067,2024-08-29,Electronics,Quebec,464.33,1,464.33,Fulfilled,6
+ORD-11068,2024-08-30,Home & Garden,British Columbia,259.94,1,259.94,Fulfilled,4
+ORD-11069,2024-08-30,Home & Garden,Ontario,211.02,2,422.04,Fulfilled,1
+ORD-11070,2024-08-30,Electronics,Ontario,761.38,1,761.38,Fulfilled,1
+ORD-11071,2024-08-31,Clothing,Nova Scotia,73.54,1,73.54,Fulfilled,2
+ORD-11072,2024-08-31,Sports & Outdoors,Quebec,230.28,1,230.28,Fulfilled,3
+ORD-11073,2024-08-31,Electronics,Quebec,81.76,1,81.76,Fulfilled,5
+ORD-11074,2024-08-31,Beauty & Personal Care,Ontario,58.71,1,58.71,Returned,9
+ORD-11075,2024-09-01,Clothing,Ontario,83.48,1,83.48,Fulfilled,4
+ORD-11076,2024-09-01,Home & Garden,Alberta,118.36,1,118.36,Fulfilled,4
+ORD-11077,2024-09-01,Clothing,Quebec,146.62,1,146.62,Pending,11
+ORD-11078,2024-09-01,Clothing,Ontario,149.5,1,149.5,Fulfilled,6
+ORD-11079,2024-09-01,Beauty & Personal Care,Quebec,50.46,1,50.46,Fulfilled,5
+ORD-11080,2024-09-01,Books,British Columbia,18.38,2,36.76,Fulfilled,3
+ORD-11081,2024-09-01,Home & Garden,Ontario,207.44,1,207.44,Fulfilled,3
+ORD-11082,2024-09-02,Home & Garden,Quebec,175.57,2,351.14,Fulfilled,5
+ORD-11083,2024-09-02,Books,Quebec,18.51,3,55.53,Fulfilled,4
+ORD-11084,2024-09-02,Clothing,Quebec,125.15,2,250.3,Pending,17
+ORD-11085,2024-09-02,Sports & Outdoors,Ontario,74.13,1,74.13,Fulfilled,6
+ORD-11086,2024-09-02,Sports & Outdoors,Ontario,125.78,1,125.78,Pending,9
+ORD-11087,2024-09-03,Clothing,British Columbia,127.07,1,127.07,Fulfilled,5
+ORD-11088,2024-09-03,Clothing,Ontario,39.49,1,39.49,Fulfilled,3
+ORD-11089,2024-09-03,Home & Garden,Quebec,144.93,1,144.93,Fulfilled,2
+ORD-11090,2024-09-03,Clothing,Ontario,122.65,1,122.65,Fulfilled,6
+ORD-11091,2024-09-03,Books,Nova Scotia,29.42,1,29.42,Pending,9
+ORD-11092,2024-09-04,Home & Garden,Alberta,272.65,1,272.65,Fulfilled,6
+ORD-11093,2024-09-04,Books,British Columbia,43.58,2,87.16,Fulfilled,5
+ORD-11094,2024-09-04,Sports & Outdoors,Nova Scotia,144.82,2,289.64,Returned,7
+ORD-11095,2024-09-04,Home & Garden,Ontario,189.94,2,379.88,Fulfilled,7
+ORD-11096,2024-09-05,Sports & Outdoors,Alberta,193.66,2,387.32,Fulfilled,1
+ORD-11097,2024-09-05,Electronics,Nova Scotia,423.54,1,423.54,Fulfilled,4
+ORD-11098,2024-09-05,Home & Garden,Quebec,56.05,1,56.05,Fulfilled,2
+ORD-11099,2024-09-05,Beauty & Personal Care,Manitoba,75.58,1,75.58,Fulfilled,7
+ORD-11100,2024-09-05,Clothing,Quebec,137.67,1,137.67,Fulfilled,7
+ORD-11101,2024-09-06,Sports & Outdoors,Alberta,82.72,1,82.72,Fulfilled,6
+ORD-11102,2024-09-06,Clothing,Alberta,35.86,2,71.72,Pending,14
+ORD-11103,2024-09-06,Electronics,Nova Scotia,838.37,2,1676.74,Fulfilled,7
+ORD-11104,2024-09-07,Clothing,Manitoba,139.06,1,139.06,Pending,20
+ORD-11105,2024-09-07,Sports & Outdoors,Alberta,90.28,1,90.28,Fulfilled,4
+ORD-11106,2024-09-07,Home & Garden,British Columbia,256.31,1,256.31,Pending,21
+ORD-11107,2024-09-07,Electronics,Ontario,271.81,1,271.81,Fulfilled,6
+ORD-11108,2024-09-07,Books,Quebec,28.12,1,28.12,Fulfilled,6
+ORD-11109,2024-09-08,Clothing,Quebec,20.39,1,20.39,Fulfilled,5
+ORD-11110,2024-09-08,Electronics,Ontario,488.9,3,1466.7,Pending,20
+ORD-11111,2024-09-08,Electronics,Quebec,398.76,2,797.52,Fulfilled,7
+ORD-11112,2024-09-08,Sports & Outdoors,Ontario,181.23,2,362.46,Fulfilled,2
+ORD-11113,2024-09-08,Electronics,Ontario,384.46,1,384.46,Pending,17
+ORD-11114,2024-09-08,Clothing,Nova Scotia,139.99,1,139.99,Fulfilled,1
+ORD-11115,2024-09-09,Electronics,Quebec,193.43,1,193.43,Fulfilled,3
+ORD-11116,2024-09-09,Electronics,Nova Scotia,194.59,1,194.59,Fulfilled,5
+ORD-11117,2024-09-09,Clothing,Manitoba,78.97,1,78.97,Fulfilled,6
+ORD-11118,2024-09-09,Clothing,Nova Scotia,125.73,1,125.73,Fulfilled,4
+ORD-11119,2024-09-10,Clothing,Ontario,48.01,2,96.02,Fulfilled,2
+ORD-11120,2024-09-10,Clothing,British Columbia,38.96,1,38.96,Fulfilled,5
+ORD-11121,2024-09-10,Home & Garden,Ontario,185.29,1,185.29,Fulfilled,4
+ORD-11122,2024-09-11,Books,Nova Scotia,25.89,1,25.89,Fulfilled,4
+ORD-11123,2024-09-11,Sports & Outdoors,Ontario,50.95,1,50.95,Fulfilled,2
+ORD-11124,2024-09-11,Home & Garden,Ontario,191.74,1,191.74,Fulfilled,6
+ORD-11125,2024-09-12,Books,Ontario,30.17,1,30.17,Returned,8
+ORD-11126,2024-09-12,Electronics,Manitoba,84.95,1,84.95,Fulfilled,4
+ORD-11127,2024-09-12,Beauty & Personal Care,Manitoba,19.22,1,19.22,Fulfilled,2
+ORD-11128,2024-09-12,Clothing,Ontario,147.2,1,147.2,Returned,7
+ORD-11129,2024-09-12,Sports & Outdoors,Manitoba,92.23,2,184.46,Fulfilled,7
+ORD-11130,2024-09-13,Home & Garden,British Columbia,70.36,1,70.36,Fulfilled,2
+ORD-11131,2024-09-13,Home & Garden,Manitoba,200.07,1,200.07,Fulfilled,1
+ORD-11132,2024-09-13,Clothing,Ontario,53.82,1,53.82,Fulfilled,4
+ORD-11133,2024-09-13,Electronics,Ontario,652.66,1,652.66,Fulfilled,7
+ORD-11134,2024-09-14,Electronics,Ontario,787.94,1,787.94,Fulfilled,5
+ORD-11135,2024-09-14,Books,Quebec,36.52,1,36.52,Returned,3
+ORD-11136,2024-09-14,Home & Garden,Quebec,139.51,1,139.51,Fulfilled,6
+ORD-11137,2024-09-14,Electronics,Ontario,291.63,3,874.89,Fulfilled,3
+ORD-11138,2024-09-14,Home & Garden,Nova Scotia,255.16,1,255.16,Fulfilled,7
+ORD-11139,2024-09-14,Sports & Outdoors,British Columbia,168.23,1,168.23,Fulfilled,3
+ORD-11140,2024-09-15,Home & Garden,British Columbia,285.53,3,856.59,Pending,20
+ORD-11141,2024-09-15,Home & Garden,Ontario,38.38,1,38.38,Fulfilled,1
+ORD-11142,2024-09-15,Sports & Outdoors,Quebec,162.49,1,162.49,Fulfilled,2
+ORD-11143,2024-09-15,Beauty & Personal Care,Alberta,16.23,2,32.46,Fulfilled,7
+ORD-11144,2024-09-15,Clothing,Quebec,144.07,1,144.07,Fulfilled,7
+ORD-11145,2024-09-15,Clothing,Alberta,60.3,1,60.3,Fulfilled,6
+ORD-11146,2024-09-16,Books,British Columbia,29.57,2,59.14,Fulfilled,5
+ORD-11147,2024-09-16,Home & Garden,Ontario,141.19,1,141.19,Fulfilled,6
+ORD-11148,2024-09-16,Clothing,Ontario,64.42,1,64.42,Fulfilled,6
+ORD-11149,2024-09-17,Electronics,British Columbia,585.12,1,585.12,Fulfilled,4
+ORD-11150,2024-09-17,Electronics,Alberta,305.32,3,915.96,Fulfilled,3
+ORD-11151,2024-09-17,Books,Quebec,21.81,1,21.81,Fulfilled,1
+ORD-11152,2024-09-17,Home & Garden,British Columbia,138.57,1,138.57,Fulfilled,7
+ORD-11153,2024-09-17,Clothing,Ontario,30.62,1,30.62,Fulfilled,6
+ORD-11154,2024-09-18,Electronics,Ontario,384.0,1,384.0,Pending,12
+ORD-11155,2024-09-18,Clothing,Quebec,118.45,1,118.45,Fulfilled,3
+ORD-11156,2024-09-18,Beauty & Personal Care,Manitoba,23.09,1,23.09,Fulfilled,5
+ORD-11157,2024-09-18,Clothing,Quebec,76.38,1,76.38,Fulfilled,1
+ORD-11158,2024-09-19,Sports & Outdoors,British Columbia,119.11,1,119.11,Fulfilled,6
+ORD-11159,2024-09-19,Home & Garden,Quebec,292.82,1,292.82,Fulfilled,6
+ORD-11160,2024-09-19,Sports & Outdoors,Alberta,49.27,1,49.27,Fulfilled,7
+ORD-11161,2024-09-20,Sports & Outdoors,Ontario,35.89,1,35.89,Fulfilled,2
+ORD-11162,2024-09-20,Clothing,Quebec,122.69,1,122.69,Fulfilled,4
+ORD-11163,2024-09-20,Electronics,British Columbia,148.98,2,297.96,Fulfilled,4
+ORD-11164,2024-09-21,Electronics,British Columbia,256.23,1,256.23,Pending,14
+ORD-11165,2024-09-21,Electronics,Ontario,585.84,1,585.84,Returned,10
+ORD-11166,2024-09-21,Sports & Outdoors,Quebec,151.94,1,151.94,Fulfilled,4
+ORD-11167,2024-09-21,Home & Garden,Quebec,282.19,2,564.38,Pending,11
+ORD-11168,2024-09-21,Sports & Outdoors,Quebec,122.83,1,122.83,Fulfilled,6
+ORD-11169,2024-09-21,Clothing,British Columbia,84.31,2,168.62,Fulfilled,6
+ORD-11170,2024-09-22,Electronics,Quebec,448.84,1,448.84,Fulfilled,5
+ORD-11171,2024-09-22,Beauty & Personal Care,Ontario,52.14,2,104.28,Fulfilled,2
+ORD-11172,2024-09-22,Books,Quebec,25.6,1,25.6,Returned,8
+ORD-11173,2024-09-22,Books,Alberta,43.77,1,43.77,Fulfilled,6
+ORD-11174,2024-09-22,Electronics,British Columbia,197.29,1,197.29,Fulfilled,7
+ORD-11175,2024-09-23,Beauty & Personal Care,British Columbia,26.42,1,26.42,Returned,8
+ORD-11176,2024-09-23,Books,Ontario,16.33,2,32.66,Pending,8
+ORD-11177,2024-09-23,Books,Ontario,14.55,1,14.55,Fulfilled,4
+ORD-11178,2024-09-23,Clothing,Ontario,66.17,1,66.17,Pending,12
+ORD-11179,2024-09-24,Books,Manitoba,34.16,1,34.16,Fulfilled,4
+ORD-11180,2024-09-24,Books,Nova Scotia,40.22,3,120.66,Fulfilled,5
+ORD-11181,2024-09-24,Books,Nova Scotia,42.93,1,42.93,Fulfilled,6
+ORD-11182,2024-09-25,Books,Manitoba,16.27,1,16.27,Fulfilled,5
+ORD-11183,2024-09-25,Home & Garden,Manitoba,67.42,1,67.42,Fulfilled,1
+ORD-11184,2024-09-25,Books,British Columbia,26.62,2,53.24,Fulfilled,7
+ORD-11185,2024-09-26,Clothing,British Columbia,31.07,1,31.07,Fulfilled,3
+ORD-11186,2024-09-26,Home & Garden,Ontario,232.12,1,232.12,Fulfilled,2
+ORD-11187,2024-09-26,Books,British Columbia,26.36,1,26.36,Pending,20
+ORD-11188,2024-09-26,Sports & Outdoors,Nova Scotia,127.36,2,254.72,Fulfilled,5
+ORD-11189,2024-09-27,Electronics,Ontario,884.64,1,884.64,Fulfilled,7
+ORD-11190,2024-09-27,Electronics,Manitoba,178.3,1,178.3,Returned,7
+ORD-11191,2024-09-27,Clothing,Manitoba,111.09,2,222.18,Fulfilled,3
+ORD-11192,2024-09-28,Books,Manitoba,34.41,1,34.41,Fulfilled,6
+ORD-11193,2024-09-28,Clothing,Quebec,122.47,1,122.47,Fulfilled,7
+ORD-11194,2024-09-28,Books,British Columbia,17.88,1,17.88,Fulfilled,3
+ORD-11195,2024-09-28,Clothing,Quebec,134.37,1,134.37,Fulfilled,2
+ORD-11196,2024-09-28,Electronics,Quebec,493.13,2,986.26,Fulfilled,1
+ORD-11197,2024-09-29,Clothing,Alberta,59.5,1,59.5,Fulfilled,6
+ORD-11198,2024-09-29,Electronics,Ontario,582.93,1,582.93,Fulfilled,6
+ORD-11199,2024-09-29,Beauty & Personal Care,British Columbia,50.06,1,50.06,Fulfilled,2
+ORD-11200,2024-09-29,Books,Nova Scotia,32.61,2,65.22,Fulfilled,5
+ORD-11201,2024-09-29,Books,Ontario,21.96,1,21.96,Fulfilled,5
+ORD-11202,2024-09-29,Sports & Outdoors,Quebec,144.32,1,144.32,Fulfilled,5
+ORD-11203,2024-09-29,Electronics,Alberta,436.15,1,436.15,Fulfilled,4
+ORD-11204,2024-09-29,Electronics,Ontario,805.22,1,805.22,Fulfilled,3
+ORD-11205,2024-09-30,Home & Garden,Quebec,167.7,1,167.7,Fulfilled,4
+ORD-11206,2024-09-30,Sports & Outdoors,Nova Scotia,181.57,2,363.14,Fulfilled,4
+ORD-11207,2024-09-30,Books,Ontario,15.07,1,15.07,Fulfilled,6
+ORD-11208,2024-09-30,Home & Garden,Quebec,215.97,1,215.97,Fulfilled,2
+ORD-11209,2024-09-30,Beauty & Personal Care,Ontario,76.62,1,76.62,Fulfilled,1
+ORD-11210,2024-10-01,Home & Garden,Ontario,67.15,1,67.15,Returned,7
+ORD-11211,2024-10-01,Clothing,Ontario,38.56,2,77.12,Fulfilled,3
+ORD-11212,2024-10-01,Books,Ontario,42.76,1,42.76,Fulfilled,3
+ORD-11213,2024-10-01,Electronics,Ontario,458.99,1,458.99,Fulfilled,3
+ORD-11214,2024-10-02,Home & Garden,Quebec,191.56,2,383.12,Fulfilled,4
+ORD-11215,2024-10-02,Sports & Outdoors,Quebec,62.77,1,62.77,Fulfilled,5
+ORD-11216,2024-10-02,Sports & Outdoors,British Columbia,81.21,1,81.21,Fulfilled,6
+ORD-11217,2024-10-02,Books,Quebec,35.83,2,71.66,Fulfilled,5
+ORD-11218,2024-10-03,Books,Quebec,32.43,1,32.43,Fulfilled,2
+ORD-11219,2024-10-03,Beauty & Personal Care,Quebec,63.02,3,189.06,Fulfilled,7
+ORD-11220,2024-10-03,Home & Garden,Manitoba,58.07,2,116.14,Fulfilled,1
+ORD-11221,2024-10-03,Clothing,Ontario,127.85,2,255.7,Fulfilled,1
+ORD-11222,2024-10-03,Books,Quebec,26.06,1,26.06,Pending,8
+ORD-11223,2024-10-04,Clothing,British Columbia,131.74,1,131.74,Fulfilled,1
+ORD-11224,2024-10-04,Beauty & Personal Care,Quebec,29.96,1,29.96,Fulfilled,2
+ORD-11225,2024-10-04,Clothing,British Columbia,41.98,1,41.98,Fulfilled,1
+ORD-11226,2024-10-04,Sports & Outdoors,Ontario,51.71,1,51.71,Pending,12
+ORD-11227,2024-10-05,Electronics,Ontario,557.44,1,557.44,Fulfilled,5
+ORD-11228,2024-10-05,Clothing,Ontario,27.87,1,27.87,Fulfilled,4
+ORD-11229,2024-10-05,Electronics,Quebec,826.66,1,826.66,Fulfilled,5
+ORD-11230,2024-10-05,Sports & Outdoors,Ontario,152.03,2,304.06,Fulfilled,4
+ORD-11231,2024-10-05,Clothing,Alberta,85.05,2,170.1,Fulfilled,5
+ORD-11232,2024-10-06,Home & Garden,British Columbia,275.65,1,275.65,Fulfilled,4
+ORD-11233,2024-10-06,Beauty & Personal Care,Quebec,55.7,1,55.7,Fulfilled,4
+ORD-11234,2024-10-06,Clothing,Ontario,108.39,3,325.17,Pending,11
+ORD-11235,2024-10-06,Home & Garden,British Columbia,37.5,1,37.5,Fulfilled,3
+ORD-11236,2024-10-07,Clothing,Ontario,38.14,1,38.14,Fulfilled,4
+ORD-11237,2024-10-07,Clothing,British Columbia,124.26,2,248.52,Returned,7
+ORD-11238,2024-10-07,Beauty & Personal Care,Quebec,29.1,1,29.1,Fulfilled,2
+ORD-11239,2024-10-08,Beauty & Personal Care,Ontario,73.97,1,73.97,Pending,17
+ORD-11240,2024-10-08,Home & Garden,Manitoba,209.98,1,209.98,Pending,19
+ORD-11241,2024-10-08,Home & Garden,British Columbia,47.31,2,94.62,Fulfilled,5
+ORD-11242,2024-10-08,Electronics,Alberta,620.86,1,620.86,Fulfilled,7
+ORD-11243,2024-10-09,Books,Ontario,17.08,2,34.16,Fulfilled,1
+ORD-11244,2024-10-09,Electronics,Ontario,214.03,1,214.03,Fulfilled,7
+ORD-11245,2024-10-09,Clothing,Manitoba,66.51,1,66.51,Fulfilled,3
+ORD-11246,2024-10-09,Books,Ontario,49.19,3,147.57,Fulfilled,4
+ORD-11247,2024-10-10,Sports & Outdoors,Ontario,73.13,2,146.26,Fulfilled,7
+ORD-11248,2024-10-10,Clothing,British Columbia,42.15,1,42.15,Fulfilled,6
+ORD-11249,2024-10-10,Sports & Outdoors,Quebec,44.37,1,44.37,Fulfilled,3
+ORD-11250,2024-10-10,Beauty & Personal Care,Alberta,71.66,1,71.66,Fulfilled,7
+ORD-11251,2024-10-10,Sports & Outdoors,Nova Scotia,182.45,1,182.45,Fulfilled,5
+ORD-11252,2024-10-11,Electronics,British Columbia,622.12,1,622.12,Pending,13
+ORD-11253,2024-10-11,Clothing,Nova Scotia,55.61,1,55.61,Fulfilled,3
+ORD-11254,2024-10-11,Home & Garden,Ontario,223.33,1,223.33,Pending,16
+ORD-11255,2024-10-11,Clothing,Ontario,45.29,1,45.29,Fulfilled,1
+ORD-11256,2024-10-12,Beauty & Personal Care,British Columbia,15.2,1,15.2,Fulfilled,3
+ORD-11257,2024-10-12,Electronics,Quebec,73.68,1,73.68,Fulfilled,7
+ORD-11258,2024-10-12,Home & Garden,Ontario,93.85,1,93.85,Fulfilled,3
+ORD-11259,2024-10-12,Books,Alberta,30.78,1,30.78,Fulfilled,5
+ORD-11260,2024-10-12,Home & Garden,Alberta,196.96,1,196.96,Fulfilled,1
+ORD-11261,2024-10-12,Beauty & Personal Care,Ontario,72.3,1,72.3,Fulfilled,1
+ORD-11262,2024-10-13,Clothing,Quebec,28.54,1,28.54,Fulfilled,3
+ORD-11263,2024-10-13,Books,British Columbia,34.68,1,34.68,Pending,20
+ORD-11264,2024-10-13,Sports & Outdoors,Ontario,114.45,2,228.9,Pending,17
+ORD-11265,2024-10-13,Electronics,Quebec,624.4,1,624.4,Fulfilled,5
+ORD-11266,2024-10-13,Electronics,Ontario,555.89,1,555.89,Fulfilled,2
+ORD-11267,2024-10-14,Electronics,British Columbia,352.07,1,352.07,Fulfilled,2
+ORD-11268,2024-10-14,Clothing,Alberta,27.85,1,27.85,Fulfilled,6
+ORD-11269,2024-10-14,Sports & Outdoors,Ontario,224.74,2,449.48,Fulfilled,3
+ORD-11270,2024-10-14,Home & Garden,Ontario,291.81,1,291.81,Fulfilled,2
+ORD-11271,2024-10-14,Electronics,British Columbia,759.89,2,1519.78,Fulfilled,2
+ORD-11272,2024-10-15,Sports & Outdoors,Ontario,45.04,1,45.04,Fulfilled,6
+ORD-11273,2024-10-15,Beauty & Personal Care,Quebec,33.17,1,33.17,Returned,7
+ORD-11274,2024-10-15,Clothing,Ontario,79.05,2,158.1,Fulfilled,2
+ORD-11275,2024-10-16,Sports & Outdoors,Quebec,132.63,1,132.63,Fulfilled,7
+ORD-11276,2024-10-16,Beauty & Personal Care,Ontario,61.8,1,61.8,Fulfilled,1
+ORD-11277,2024-10-16,Clothing,Ontario,23.89,1,23.89,Fulfilled,2
+ORD-11278,2024-10-17,Home & Garden,Alberta,37.06,1,37.06,Fulfilled,2
+ORD-11279,2024-10-17,Clothing,Ontario,42.65,2,85.3,Fulfilled,2
+ORD-11280,2024-10-17,Electronics,Alberta,824.04,1,824.04,Fulfilled,4
+ORD-11281,2024-10-17,Sports & Outdoors,Manitoba,104.43,1,104.43,Fulfilled,3
+ORD-11282,2024-10-17,Books,Quebec,47.64,3,142.92,Returned,9
+ORD-11283,2024-10-18,Electronics,Ontario,835.52,2,1671.04,Fulfilled,4
+ORD-11284,2024-10-18,Sports & Outdoors,Ontario,124.49,1,124.49,Pending,20
+ORD-11285,2024-10-18,Home & Garden,Ontario,172.24,2,344.48,Fulfilled,1
+ORD-11286,2024-10-18,Home & Garden,Ontario,59.77,1,59.77,Fulfilled,4
+ORD-11287,2024-10-18,Clothing,Ontario,81.18,1,81.18,Fulfilled,5
+ORD-11288,2024-10-19,Sports & Outdoors,Ontario,144.15,1,144.15,Fulfilled,5
+ORD-11289,2024-10-19,Sports & Outdoors,Quebec,138.84,1,138.84,Fulfilled,7
+ORD-11290,2024-10-19,Home & Garden,Ontario,85.36,1,85.36,Pending,14
+ORD-11291,2024-10-19,Clothing,British Columbia,69.01,1,69.01,Pending,12
+ORD-11292,2024-10-19,Home & Garden,Ontario,48.1,1,48.1,Fulfilled,5
+ORD-11293,2024-10-19,Electronics,British Columbia,335.91,1,335.91,Fulfilled,3
+ORD-11294,2024-10-19,Books,Ontario,25.28,1,25.28,Fulfilled,6
+ORD-11295,2024-10-20,Beauty & Personal Care,Ontario,45.11,1,45.11,Fulfilled,3
+ORD-11296,2024-10-20,Beauty & Personal Care,Ontario,14.98,1,14.98,Fulfilled,2
+ORD-11297,2024-10-20,Sports & Outdoors,Ontario,193.94,2,387.88,Pending,11
+ORD-11298,2024-10-20,Sports & Outdoors,Nova Scotia,249.64,2,499.28,Fulfilled,3
+ORD-11299,2024-10-20,Electronics,Ontario,748.95,2,1497.9,Fulfilled,4
+ORD-11300,2024-10-21,Sports & Outdoors,Ontario,173.89,3,521.67,Returned,9
+ORD-11301,2024-10-21,Clothing,Quebec,47.27,1,47.27,Fulfilled,5
+ORD-11302,2024-10-21,Sports & Outdoors,Quebec,131.5,2,263.0,Fulfilled,2
+ORD-11303,2024-10-21,Clothing,Nova Scotia,74.29,1,74.29,Pending,8
+ORD-11304,2024-10-21,Clothing,Quebec,36.67,2,73.34,Fulfilled,7
+ORD-11305,2024-10-22,Books,Ontario,26.76,1,26.76,Fulfilled,7
+ORD-11306,2024-10-22,Sports & Outdoors,Ontario,159.12,1,159.12,Fulfilled,2
+ORD-11307,2024-10-22,Electronics,Nova Scotia,330.7,1,330.7,Fulfilled,5
+ORD-11308,2024-10-22,Home & Garden,British Columbia,129.85,2,259.7,Fulfilled,4
+ORD-11309,2024-10-22,Electronics,Ontario,534.08,1,534.08,Pending,9
+ORD-11310,2024-10-23,Electronics,Quebec,77.24,1,77.24,Fulfilled,2
+ORD-11311,2024-10-23,Electronics,Manitoba,378.0,1,378.0,Fulfilled,5
+ORD-11312,2024-10-23,Electronics,Ontario,490.74,1,490.74,Pending,14
+ORD-11313,2024-10-24,Electronics,Ontario,505.98,1,505.98,Fulfilled,7
+ORD-11314,2024-10-24,Clothing,Manitoba,60.26,2,120.52,Fulfilled,2
+ORD-11315,2024-10-24,Home & Garden,Nova Scotia,186.55,1,186.55,Fulfilled,3
+ORD-11316,2024-10-24,Clothing,Nova Scotia,77.94,2,155.88,Fulfilled,2
+ORD-11317,2024-10-25,Clothing,Quebec,83.81,1,83.81,Fulfilled,1
+ORD-11318,2024-10-25,Clothing,Manitoba,79.31,1,79.31,Fulfilled,3
+ORD-11319,2024-10-25,Clothing,Alberta,130.47,1,130.47,Fulfilled,5
+ORD-11320,2024-10-25,Sports & Outdoors,British Columbia,230.37,1,230.37,Fulfilled,4
+ORD-11321,2024-10-25,Sports & Outdoors,Ontario,224.81,1,224.81,Pending,16
+ORD-11322,2024-10-26,Beauty & Personal Care,Quebec,60.56,1,60.56,Fulfilled,7
+ORD-11323,2024-10-26,Home & Garden,Nova Scotia,46.04,1,46.04,Fulfilled,3
+ORD-11324,2024-10-26,Clothing,Ontario,46.95,1,46.95,Fulfilled,6
+ORD-11325,2024-10-26,Sports & Outdoors,Quebec,113.84,1,113.84,Pending,14
+ORD-11326,2024-10-26,Electronics,Ontario,652.72,1,652.72,Fulfilled,4
+ORD-11327,2024-10-26,Home & Garden,Ontario,175.81,1,175.81,Returned,5
+ORD-11328,2024-10-26,Home & Garden,Ontario,69.37,2,138.74,Fulfilled,2
+ORD-11329,2024-10-27,Home & Garden,British Columbia,46.33,2,92.66,Fulfilled,2
+ORD-11330,2024-10-27,Clothing,Ontario,112.86,2,225.72,Fulfilled,4
+ORD-11331,2024-10-27,Sports & Outdoors,Alberta,208.52,1,208.52,Fulfilled,1
+ORD-11332,2024-10-27,Clothing,Ontario,26.8,1,26.8,Fulfilled,7
+ORD-11333,2024-10-27,Clothing,Ontario,138.13,1,138.13,Fulfilled,1
+ORD-11334,2024-10-28,Clothing,Ontario,106.95,1,106.95,Pending,20
+ORD-11335,2024-10-28,Books,Quebec,38.95,1,38.95,Fulfilled,7
+ORD-11336,2024-10-28,Clothing,Quebec,44.63,1,44.63,Fulfilled,4
+ORD-11337,2024-10-29,Clothing,Ontario,62.03,1,62.03,Fulfilled,1
+ORD-11338,2024-10-29,Clothing,British Columbia,28.57,2,57.14,Fulfilled,3
+ORD-11339,2024-10-29,Electronics,Manitoba,399.42,2,798.84,Fulfilled,1
+ORD-11340,2024-10-30,Home & Garden,Nova Scotia,258.87,1,258.87,Returned,8
+ORD-11341,2024-10-30,Beauty & Personal Care,Quebec,57.44,3,172.32,Fulfilled,3
+ORD-11342,2024-10-30,Electronics,Alberta,634.47,3,1903.41,Fulfilled,1
+ORD-11343,2024-10-30,Clothing,Quebec,96.04,1,96.04,Fulfilled,2
+ORD-11344,2024-10-30,Home & Garden,Quebec,28.65,1,28.65,Fulfilled,1
+ORD-11345,2024-10-31,Clothing,British Columbia,51.65,1,51.65,Fulfilled,4
+ORD-11346,2024-10-31,Clothing,Ontario,46.56,1,46.56,Pending,17
+ORD-11347,2024-10-31,Beauty & Personal Care,British Columbia,71.4,1,71.4,Fulfilled,7
+ORD-11348,2024-10-31,Sports & Outdoors,Quebec,245.05,1,245.05,Fulfilled,1
+ORD-11349,2024-11-01,Electronics,Ontario,508.4,2,1016.8,Fulfilled,2
+ORD-11350,2024-11-01,Sports & Outdoors,Quebec,78.93,2,157.86,Fulfilled,2
+ORD-11351,2024-11-01,Clothing,Ontario,133.07,1,133.07,Fulfilled,6
+ORD-11352,2024-11-01,Beauty & Personal Care,Nova Scotia,18.78,1,18.78,Fulfilled,7
+ORD-11353,2024-11-01,Beauty & Personal Care,Ontario,15.46,1,15.46,Fulfilled,6
+ORD-11354,2024-11-01,Electronics,British Columbia,564.96,1,564.96,Fulfilled,6
+ORD-11355,2024-11-02,Clothing,Nova Scotia,66.74,1,66.74,Fulfilled,4
+ORD-11356,2024-11-02,Clothing,Quebec,118.83,2,237.66,Fulfilled,1
+ORD-11357,2024-11-02,Sports & Outdoors,British Columbia,48.3,2,96.6,Fulfilled,5
+ORD-11358,2024-11-02,Electronics,Quebec,268.69,1,268.69,Fulfilled,4
+ORD-11359,2024-11-02,Clothing,British Columbia,63.31,1,63.31,Fulfilled,2
+ORD-11360,2024-11-02,Electronics,Alberta,670.8,1,670.8,Fulfilled,4
+ORD-11361,2024-11-02,Beauty & Personal Care,Nova Scotia,36.11,1,36.11,Fulfilled,5
+ORD-11362,2024-11-02,Electronics,Manitoba,893.59,1,893.59,Pending,10
+ORD-11363,2024-11-02,Electronics,British Columbia,266.96,2,533.92,Fulfilled,5
+ORD-11364,2024-11-02,Home & Garden,Quebec,126.24,1,126.24,Fulfilled,4
+ORD-11365,2024-11-02,Sports & Outdoors,Ontario,37.58,2,75.16,Fulfilled,6
+ORD-11366,2024-11-03,Electronics,Quebec,852.62,1,852.62,Fulfilled,5
+ORD-11367,2024-11-03,Beauty & Personal Care,Alberta,10.85,2,21.7,Fulfilled,4
+ORD-11368,2024-11-03,Electronics,Quebec,815.84,1,815.84,Fulfilled,4
+ORD-11369,2024-11-03,Electronics,British Columbia,638.05,1,638.05,Fulfilled,4
+ORD-11370,2024-11-03,Clothing,Quebec,117.81,2,235.62,Pending,9
+ORD-11371,2024-11-03,Home & Garden,Alberta,119.7,1,119.7,Fulfilled,6
+ORD-11372,2024-11-03,Electronics,Ontario,888.96,2,1777.92,Fulfilled,1
+ORD-11373,2024-11-03,Sports & Outdoors,British Columbia,121.7,1,121.7,Fulfilled,2
+ORD-11374,2024-11-03,Electronics,Quebec,218.31,1,218.31,Returned,10
+ORD-11375,2024-11-03,Clothing,Ontario,46.11,1,46.11,Fulfilled,2
+ORD-11376,2024-11-03,Electronics,Manitoba,397.46,1,397.46,Fulfilled,7
+ORD-11377,2024-11-03,Home & Garden,Ontario,48.56,1,48.56,Fulfilled,1
+ORD-11378,2024-11-03,Clothing,British Columbia,107.45,1,107.45,Fulfilled,7
+ORD-11379,2024-11-04,Sports & Outdoors,Ontario,76.43,2,152.86,Fulfilled,5
+ORD-11380,2024-11-04,Beauty & Personal Care,Alberta,75.24,1,75.24,Fulfilled,4
+ORD-11381,2024-11-04,Electronics,Quebec,341.61,1,341.61,Fulfilled,3
+ORD-11382,2024-11-04,Home & Garden,Ontario,40.73,1,40.73,Fulfilled,1
+ORD-11383,2024-11-04,Electronics,Manitoba,391.53,2,783.06,Pending,8
+ORD-11384,2024-11-04,Home & Garden,Alberta,101.84,1,101.84,Fulfilled,3
+ORD-11385,2024-11-05,Home & Garden,British Columbia,138.6,1,138.6,Returned,8
+ORD-11386,2024-11-05,Electronics,Ontario,88.88,2,177.76,Fulfilled,4
+ORD-11387,2024-11-05,Electronics,British Columbia,678.31,2,1356.62,Fulfilled,4
+ORD-11388,2024-11-05,Beauty & Personal Care,Alberta,73.35,1,73.35,Fulfilled,2
+ORD-11389,2024-11-05,Home & Garden,Alberta,265.95,2,531.9,Fulfilled,1
+ORD-11390,2024-11-05,Electronics,Alberta,306.14,1,306.14,Fulfilled,7
+ORD-11391,2024-11-05,Clothing,Manitoba,144.15,1,144.15,Fulfilled,2
+ORD-11392,2024-11-05,Electronics,Alberta,610.77,1,610.77,Fulfilled,6
+ORD-11393,2024-11-06,Beauty & Personal Care,Manitoba,63.63,1,63.63,Fulfilled,4
+ORD-11394,2024-11-06,Beauty & Personal Care,Quebec,56.57,2,113.14,Fulfilled,4
+ORD-11395,2024-11-06,Electronics,Quebec,791.14,2,1582.28,Fulfilled,5
+ORD-11396,2024-11-06,Electronics,Ontario,823.63,1,823.63,Fulfilled,6
+ORD-11397,2024-11-06,Home & Garden,Quebec,260.43,2,520.86,Fulfilled,1
+ORD-11398,2024-11-07,Electronics,Quebec,846.62,1,846.62,Fulfilled,3
+ORD-11399,2024-11-07,Electronics,Ontario,373.16,1,373.16,Fulfilled,5
+ORD-11400,2024-11-07,Clothing,Alberta,147.37,1,147.37,Fulfilled,6
+ORD-11401,2024-11-07,Beauty & Personal Care,Ontario,56.45,1,56.45,Fulfilled,1
+ORD-11402,2024-11-07,Clothing,British Columbia,38.8,2,77.6,Pending,15
+ORD-11403,2024-11-07,Home & Garden,Ontario,102.92,1,102.92,Pending,21
+ORD-11404,2024-11-07,Home & Garden,Quebec,109.94,3,329.82,Fulfilled,7
+ORD-11405,2024-11-08,Home & Garden,Ontario,105.15,3,315.45,Fulfilled,7
+ORD-11406,2024-11-08,Electronics,Alberta,229.01,1,229.01,Fulfilled,6
+ORD-11407,2024-11-08,Sports & Outdoors,Manitoba,200.72,2,401.44,Fulfilled,3
+ORD-11408,2024-11-08,Beauty & Personal Care,Quebec,69.39,3,208.17,Fulfilled,3
+ORD-11409,2024-11-08,Clothing,British Columbia,65.27,1,65.27,Fulfilled,6
+ORD-11410,2024-11-08,Electronics,Quebec,215.82,2,431.64,Fulfilled,2
+ORD-11411,2024-11-08,Electronics,Alberta,785.97,1,785.97,Pending,12
+ORD-11412,2024-11-08,Clothing,Ontario,37.87,1,37.87,Fulfilled,2
+ORD-11413,2024-11-08,Electronics,Alberta,216.3,1,216.3,Fulfilled,7
+ORD-11414,2024-11-08,Clothing,Quebec,148.49,1,148.49,Returned,9
+ORD-11415,2024-11-09,Electronics,Nova Scotia,202.68,1,202.68,Returned,8
+ORD-11416,2024-11-09,Home & Garden,Nova Scotia,197.41,1,197.41,Fulfilled,2
+ORD-11417,2024-11-09,Electronics,Ontario,556.72,1,556.72,Fulfilled,7
+ORD-11418,2024-11-09,Home & Garden,Alberta,206.08,2,412.16,Pending,18
+ORD-11419,2024-11-09,Electronics,Quebec,428.34,1,428.34,Fulfilled,1
+ORD-11420,2024-11-09,Clothing,Quebec,86.26,1,86.26,Fulfilled,5
+ORD-11421,2024-11-09,Clothing,Quebec,32.28,1,32.28,Fulfilled,6
+ORD-11422,2024-11-09,Home & Garden,Ontario,59.43,1,59.43,Fulfilled,7
+ORD-11423,2024-11-09,Sports & Outdoors,Ontario,208.82,1,208.82,Fulfilled,5
+ORD-11424,2024-11-09,Sports & Outdoors,Quebec,44.05,2,88.1,Fulfilled,7
+ORD-11425,2024-11-09,Sports & Outdoors,Ontario,195.65,3,586.95,Pending,10
+ORD-11426,2024-11-09,Books,Quebec,10.2,1,10.2,Fulfilled,1
+ORD-11427,2024-11-09,Electronics,Ontario,187.02,1,187.02,Pending,8
+ORD-11428,2024-11-09,Electronics,Ontario,303.78,3,911.34,Fulfilled,6
+ORD-11429,2024-11-10,Beauty & Personal Care,British Columbia,64.79,1,64.79,Fulfilled,5
+ORD-11430,2024-11-10,Clothing,Ontario,138.39,3,415.17,Fulfilled,5
+ORD-11431,2024-11-10,Electronics,Ontario,746.79,1,746.79,Fulfilled,3
+ORD-11432,2024-11-10,Books,Ontario,15.36,1,15.36,Fulfilled,3
+ORD-11433,2024-11-10,Electronics,Quebec,113.2,1,113.2,Fulfilled,2
+ORD-11434,2024-11-10,Electronics,Ontario,266.04,1,266.04,Fulfilled,5
+ORD-11435,2024-11-10,Electronics,Quebec,278.98,1,278.98,Fulfilled,6
+ORD-11436,2024-11-11,Home & Garden,British Columbia,70.1,2,140.2,Fulfilled,7
+ORD-11437,2024-11-11,Clothing,Ontario,98.46,1,98.46,Fulfilled,1
+ORD-11438,2024-11-11,Home & Garden,British Columbia,115.56,1,115.56,Pending,20
+ORD-11439,2024-11-11,Electronics,Alberta,241.89,1,241.89,Fulfilled,2
+ORD-11440,2024-11-11,Electronics,Ontario,836.78,1,836.78,Fulfilled,3
+ORD-11441,2024-11-11,Clothing,Alberta,32.41,1,32.41,Fulfilled,3
+ORD-11442,2024-11-11,Clothing,Quebec,136.54,1,136.54,Returned,9
+ORD-11443,2024-11-11,Electronics,Alberta,626.13,2,1252.26,Fulfilled,7
+ORD-11444,2024-11-12,Electronics,Ontario,486.52,1,486.52,Fulfilled,4
+ORD-11445,2024-11-12,Clothing,Ontario,139.39,1,139.39,Fulfilled,7
+ORD-11446,2024-11-12,Electronics,Quebec,650.76,1,650.76,Returned,10
+ORD-11447,2024-11-12,Clothing,Ontario,75.6,2,151.2,Pending,21
+ORD-11448,2024-11-12,Electronics,Quebec,123.89,1,123.89,Fulfilled,7
+ORD-11449,2024-11-12,Electronics,Ontario,670.45,2,1340.9,Fulfilled,1
+ORD-11450,2024-11-12,Electronics,Ontario,840.14,2,1680.28,Fulfilled,4
+ORD-11451,2024-11-12,Home & Garden,Nova Scotia,62.51,1,62.51,Fulfilled,6
+ORD-11452,2024-11-13,Electronics,Quebec,824.24,1,824.24,Fulfilled,6
+ORD-11453,2024-11-13,Clothing,Ontario,149.24,1,149.24,Pending,16
+ORD-11454,2024-11-13,Home & Garden,Ontario,148.37,1,148.37,Pending,20
+ORD-11455,2024-11-13,Clothing,Ontario,29.76,2,59.52,Fulfilled,1
+ORD-11456,2024-11-13,Clothing,Ontario,68.52,1,68.52,Pending,11
+ORD-11457,2024-11-13,Sports & Outdoors,Alberta,218.71,1,218.71,Fulfilled,3
+ORD-11458,2024-11-13,Electronics,Quebec,533.51,1,533.51,Fulfilled,6
+ORD-11459,2024-11-13,Clothing,Manitoba,141.59,2,283.18,Pending,8
+ORD-11460,2024-11-13,Electronics,Quebec,329.26,1,329.26,Fulfilled,6
+ORD-11461,2024-11-13,Electronics,Ontario,136.13,1,136.13,Fulfilled,5
+ORD-11462,2024-11-13,Books,British Columbia,46.51,1,46.51,Fulfilled,3
+ORD-11463,2024-11-14,Electronics,Ontario,808.35,1,808.35,Fulfilled,4
+ORD-11464,2024-11-14,Home & Garden,British Columbia,63.46,1,63.46,Fulfilled,7
+ORD-11465,2024-11-14,Home & Garden,Ontario,103.34,1,103.34,Fulfilled,3
+ORD-11466,2024-11-14,Books,Ontario,17.95,1,17.95,Fulfilled,3
+ORD-11467,2024-11-14,Electronics,British Columbia,471.22,1,471.22,Fulfilled,7
+ORD-11468,2024-11-14,Sports & Outdoors,Manitoba,140.4,2,280.8,Pending,14
+ORD-11469,2024-11-15,Electronics,Ontario,182.2,1,182.2,Fulfilled,2
+ORD-11470,2024-11-15,Electronics,Alberta,415.21,1,415.21,Fulfilled,4
+ORD-11471,2024-11-15,Electronics,British Columbia,696.75,1,696.75,Fulfilled,5
+ORD-11472,2024-11-15,Electronics,Ontario,147.76,1,147.76,Fulfilled,6
+ORD-11473,2024-11-15,Sports & Outdoors,Ontario,185.41,2,370.82,Fulfilled,5
+ORD-11474,2024-11-16,Books,Quebec,15.94,1,15.94,Fulfilled,3
+ORD-11475,2024-11-16,Beauty & Personal Care,Manitoba,39.83,1,39.83,Fulfilled,1
+ORD-11476,2024-11-16,Electronics,Quebec,645.13,3,1935.39,Fulfilled,4
+ORD-11477,2024-11-16,Clothing,British Columbia,103.69,1,103.69,Fulfilled,3
+ORD-11478,2024-11-16,Beauty & Personal Care,Quebec,27.28,2,54.56,Fulfilled,1
+ORD-11479,2024-11-16,Electronics,Quebec,230.17,1,230.17,Pending,9
+ORD-11480,2024-11-16,Clothing,Ontario,83.86,1,83.86,Fulfilled,6
+ORD-11481,2024-11-16,Electronics,Quebec,782.67,1,782.67,Fulfilled,3
+ORD-11482,2024-11-16,Sports & Outdoors,Quebec,163.03,1,163.03,Fulfilled,5
+ORD-11483,2024-11-16,Electronics,Manitoba,160.9,1,160.9,Fulfilled,5
+ORD-11484,2024-11-16,Beauty & Personal Care,Manitoba,67.21,1,67.21,Fulfilled,1
+ORD-11485,2024-11-17,Electronics,British Columbia,696.83,1,696.83,Fulfilled,2
+ORD-11486,2024-11-17,Electronics,Quebec,264.64,2,529.28,Pending,16
+ORD-11487,2024-11-17,Beauty & Personal Care,Manitoba,41.38,1,41.38,Pending,9
+ORD-11488,2024-11-17,Clothing,Quebec,143.81,2,287.62,Fulfilled,3
+ORD-11489,2024-11-17,Home & Garden,Ontario,37.49,1,37.49,Fulfilled,6
+ORD-11490,2024-11-17,Electronics,Alberta,470.76,1,470.76,Fulfilled,1
+ORD-11491,2024-11-17,Electronics,Alberta,376.52,2,753.04,Fulfilled,3
+ORD-11492,2024-11-17,Electronics,Ontario,536.1,1,536.1,Fulfilled,7
+ORD-11493,2024-11-17,Clothing,British Columbia,113.67,1,113.67,Pending,12
+ORD-11494,2024-11-17,Home & Garden,Quebec,72.05,1,72.05,Fulfilled,1
+ORD-11495,2024-11-17,Home & Garden,Nova Scotia,101.37,1,101.37,Pending,8
+ORD-11496,2024-11-17,Home & Garden,Ontario,251.43,1,251.43,Fulfilled,3
+ORD-11497,2024-11-17,Home & Garden,Nova Scotia,114.24,2,228.48,Pending,12
+ORD-11498,2024-11-18,Books,Ontario,49.4,1,49.4,Fulfilled,3
+ORD-11499,2024-11-18,Electronics,Nova Scotia,200.21,3,600.63,Fulfilled,7
+ORD-11500,2024-11-18,Sports & Outdoors,Alberta,53.41,1,53.41,Fulfilled,6
+ORD-11501,2024-11-18,Electronics,Quebec,563.68,1,563.68,Fulfilled,3
+ORD-11502,2024-11-18,Electronics,Quebec,736.56,2,1473.12,Fulfilled,2
+ORD-11503,2024-11-18,Sports & Outdoors,British Columbia,62.62,1,62.62,Fulfilled,4
+ORD-11504,2024-11-18,Electronics,Alberta,210.52,1,210.52,Fulfilled,6
+ORD-11505,2024-11-18,Electronics,Ontario,802.46,2,1604.92,Fulfilled,2
+ORD-11506,2024-11-18,Electronics,Ontario,258.46,2,516.92,Returned,4
+ORD-11507,2024-11-19,Sports & Outdoors,Alberta,162.71,1,162.71,Fulfilled,7
+ORD-11508,2024-11-19,Electronics,Alberta,844.47,1,844.47,Fulfilled,3
+ORD-11509,2024-11-19,Electronics,Quebec,61.46,3,184.38,Returned,4
+ORD-11510,2024-11-19,Clothing,Alberta,130.84,1,130.84,Fulfilled,7
+ORD-11511,2024-11-19,Clothing,British Columbia,41.2,1,41.2,Fulfilled,1
+ORD-11512,2024-11-19,Clothing,Ontario,90.66,1,90.66,Fulfilled,5
+ORD-11513,2024-11-19,Electronics,British Columbia,761.0,1,761.0,Pending,8
+ORD-11514,2024-11-19,Electronics,British Columbia,350.3,1,350.3,Pending,18
+ORD-11515,2024-11-19,Electronics,Manitoba,749.36,1,749.36,Fulfilled,1
+ORD-11516,2024-11-19,Electronics,Nova Scotia,289.53,1,289.53,Fulfilled,3
+ORD-11517,2024-11-20,Home & Garden,Ontario,170.87,1,170.87,Fulfilled,2
+ORD-11518,2024-11-20,Books,Quebec,34.98,1,34.98,Pending,12
+ORD-11519,2024-11-20,Books,Quebec,47.31,2,94.62,Fulfilled,1
+ORD-11520,2024-11-20,Sports & Outdoors,Alberta,245.16,2,490.32,Fulfilled,2
+ORD-11521,2024-11-20,Electronics,Quebec,717.7,1,717.7,Fulfilled,5
+ORD-11522,2024-11-20,Clothing,Quebec,38.8,1,38.8,Fulfilled,7
+ORD-11523,2024-11-20,Electronics,Ontario,410.25,1,410.25,Fulfilled,7
+ORD-11524,2024-11-21,Sports & Outdoors,Quebec,84.09,1,84.09,Fulfilled,5
+ORD-11525,2024-11-21,Clothing,Quebec,49.9,1,49.9,Fulfilled,5
+ORD-11526,2024-11-21,Clothing,Quebec,117.27,1,117.27,Fulfilled,1
+ORD-11527,2024-11-21,Electronics,Alberta,358.03,1,358.03,Fulfilled,1
+ORD-11528,2024-11-21,Electronics,Ontario,771.43,2,1542.86,Fulfilled,3
+ORD-11529,2024-11-21,Clothing,Alberta,91.69,2,183.38,Fulfilled,2
+ORD-11530,2024-11-21,Sports & Outdoors,Ontario,60.31,3,180.93,Fulfilled,4
+ORD-11531,2024-11-21,Sports & Outdoors,Quebec,123.43,1,123.43,Fulfilled,5
+ORD-11532,2024-11-21,Electronics,Alberta,789.9,1,789.9,Fulfilled,1
+ORD-11533,2024-11-21,Electronics,Ontario,756.4,1,756.4,Fulfilled,4
+ORD-11534,2024-11-22,Clothing,Nova Scotia,81.11,1,81.11,Fulfilled,6
+ORD-11535,2024-11-22,Home & Garden,Ontario,67.86,2,135.72,Fulfilled,7
+ORD-11536,2024-11-22,Electronics,Ontario,386.92,1,386.92,Returned,10
+ORD-11537,2024-11-22,Clothing,Alberta,139.48,1,139.48,Fulfilled,4
+ORD-11538,2024-11-22,Beauty & Personal Care,Ontario,16.43,1,16.43,Returned,6
+ORD-11539,2024-11-22,Electronics,Ontario,383.44,2,766.88,Returned,4
+ORD-11540,2024-11-22,Sports & Outdoors,British Columbia,98.89,1,98.89,Pending,10
+ORD-11541,2024-11-22,Electronics,Ontario,410.58,1,410.58,Fulfilled,3
+ORD-11542,2024-11-22,Home & Garden,Alberta,32.7,1,32.7,Fulfilled,1
+ORD-11543,2024-11-23,Books,Ontario,18.06,2,36.12,Fulfilled,1
+ORD-11544,2024-11-23,Beauty & Personal Care,Quebec,49.45,2,98.9,Fulfilled,3
+ORD-11545,2024-11-23,Electronics,Ontario,883.45,2,1766.9,Returned,6
+ORD-11546,2024-11-23,Electronics,British Columbia,352.45,1,352.45,Fulfilled,3
+ORD-11547,2024-11-23,Electronics,Quebec,135.84,2,271.68,Fulfilled,5
+ORD-11548,2024-11-23,Sports & Outdoors,British Columbia,221.13,1,221.13,Fulfilled,6
+ORD-11549,2024-11-23,Clothing,Manitoba,32.12,1,32.12,Pending,20
+ORD-11550,2024-11-23,Home & Garden,Ontario,222.59,3,667.77,Fulfilled,6
+ORD-11551,2024-11-23,Home & Garden,Quebec,236.36,1,236.36,Fulfilled,3
+ORD-11552,2024-11-23,Electronics,Alberta,416.26,2,832.52,Fulfilled,4
+ORD-11553,2024-11-24,Home & Garden,Nova Scotia,180.89,3,542.67,Fulfilled,1
+ORD-11554,2024-11-24,Electronics,Manitoba,515.06,3,1545.18,Fulfilled,1
+ORD-11555,2024-11-24,Clothing,British Columbia,42.05,1,42.05,Fulfilled,5
+ORD-11556,2024-11-24,Electronics,Ontario,202.3,2,404.6,Fulfilled,4
+ORD-11557,2024-11-24,Beauty & Personal Care,Alberta,40.93,2,81.86,Pending,17
+ORD-11558,2024-11-24,Clothing,Ontario,57.25,1,57.25,Fulfilled,6
+ORD-11559,2024-11-24,Electronics,Ontario,768.1,3,2304.3,Fulfilled,6
+ORD-11560,2024-11-24,Clothing,British Columbia,134.05,3,402.15,Fulfilled,6
+ORD-11561,2024-11-24,Electronics,Alberta,644.77,1,644.77,Fulfilled,1
+ORD-11562,2024-11-25,Clothing,Alberta,48.99,2,97.98,Fulfilled,3
+ORD-11563,2024-11-25,Clothing,Quebec,137.01,1,137.01,Fulfilled,6
+ORD-11564,2024-11-25,Electronics,Nova Scotia,387.39,1,387.39,Fulfilled,1
+ORD-11565,2024-11-25,Electronics,Nova Scotia,463.34,1,463.34,Fulfilled,3
+ORD-11566,2024-11-25,Clothing,Quebec,143.3,1,143.3,Fulfilled,5
+ORD-11567,2024-11-25,Electronics,Quebec,373.23,2,746.46,Fulfilled,4
+ORD-11568,2024-11-25,Beauty & Personal Care,Ontario,24.79,1,24.79,Fulfilled,4
+ORD-11569,2024-11-25,Electronics,Quebec,121.04,1,121.04,Fulfilled,3
+ORD-11570,2024-11-26,Clothing,Ontario,136.09,1,136.09,Fulfilled,4
+ORD-11571,2024-11-26,Electronics,Alberta,189.84,1,189.84,Fulfilled,4
+ORD-11572,2024-11-26,Clothing,Alberta,145.52,1,145.52,Pending,17
+ORD-11573,2024-11-26,Electronics,Ontario,715.6,1,715.6,Fulfilled,6
+ORD-11574,2024-11-26,Clothing,Ontario,106.32,2,212.64,Fulfilled,7
+ORD-11575,2024-11-26,Sports & Outdoors,Ontario,63.1,1,63.1,Fulfilled,7
+ORD-11576,2024-11-26,Electronics,Alberta,622.84,1,622.84,Fulfilled,4
+ORD-11577,2024-11-26,Beauty & Personal Care,Alberta,54.39,1,54.39,Fulfilled,1
+ORD-11578,2024-11-26,Electronics,Nova Scotia,407.14,1,407.14,Fulfilled,4
+ORD-11579,2024-11-26,Electronics,Ontario,212.48,1,212.48,Returned,8
+ORD-11580,2024-11-27,Books,British Columbia,44.7,1,44.7,Fulfilled,4
+ORD-11581,2024-11-27,Clothing,Ontario,127.65,1,127.65,Returned,8
+ORD-11582,2024-11-27,Electronics,Ontario,414.12,1,414.12,Fulfilled,5
+ORD-11583,2024-11-27,Clothing,Ontario,105.74,1,105.74,Fulfilled,6
+ORD-11584,2024-11-27,Home & Garden,Manitoba,260.66,3,781.98,Fulfilled,1
+ORD-11585,2024-11-27,Electronics,Ontario,842.61,1,842.61,Fulfilled,5
+ORD-11586,2024-11-27,Beauty & Personal Care,Ontario,41.08,1,41.08,Fulfilled,3
+ORD-11587,2024-11-28,Sports & Outdoors,Quebec,55.18,2,110.36,Returned,8
+ORD-11588,2024-11-28,Beauty & Personal Care,Manitoba,38.9,2,77.8,Fulfilled,6
+ORD-11589,2024-11-28,Electronics,Nova Scotia,714.86,1,714.86,Fulfilled,6
+ORD-11590,2024-11-28,Electronics,Alberta,725.86,1,725.86,Fulfilled,4
+ORD-11591,2024-11-28,Electronics,Ontario,721.92,2,1443.84,Fulfilled,6
+ORD-11592,2024-11-28,Home & Garden,Ontario,288.76,3,866.28,Fulfilled,4
+ORD-11593,2024-11-28,Electronics,Quebec,754.26,2,1508.52,Fulfilled,2
+ORD-11594,2024-11-29,Sports & Outdoors,British Columbia,99.98,1,99.98,Fulfilled,6
+ORD-11595,2024-11-29,Sports & Outdoors,British Columbia,168.91,2,337.82,Pending,18
+ORD-11596,2024-11-29,Books,Alberta,16.35,1,16.35,Fulfilled,1
+ORD-11597,2024-11-29,Clothing,Quebec,97.12,1,97.12,Fulfilled,1
+ORD-11598,2024-11-29,Clothing,Ontario,115.43,3,346.29,Fulfilled,7
+ORD-11599,2024-11-29,Electronics,Ontario,813.21,1,813.21,Fulfilled,2
+ORD-11600,2024-11-29,Sports & Outdoors,Alberta,113.17,1,113.17,Fulfilled,1
+ORD-11601,2024-11-29,Beauty & Personal Care,Quebec,54.68,1,54.68,Fulfilled,4
+ORD-11602,2024-11-29,Beauty & Personal Care,Ontario,19.92,1,19.92,Fulfilled,1
+ORD-11603,2024-11-29,Clothing,Ontario,128.97,1,128.97,Fulfilled,1
+ORD-11604,2024-11-30,Home & Garden,Ontario,140.46,2,280.92,Fulfilled,4
+ORD-11605,2024-11-30,Sports & Outdoors,Ontario,32.22,1,32.22,Fulfilled,5
+ORD-11606,2024-11-30,Books,Ontario,23.7,1,23.7,Returned,3
+ORD-11607,2024-11-30,Electronics,Quebec,837.59,1,837.59,Fulfilled,1
+ORD-11608,2024-11-30,Clothing,Alberta,48.11,1,48.11,Pending,8
+ORD-11609,2024-11-30,Electronics,Ontario,668.57,2,1337.14,Fulfilled,4
+ORD-11610,2024-11-30,Electronics,Ontario,651.86,1,651.86,Fulfilled,7
+ORD-11611,2024-11-30,Clothing,British Columbia,71.98,1,71.98,Fulfilled,6
+ORD-11612,2024-11-30,Books,Quebec,48.46,1,48.46,Fulfilled,5
+ORD-11613,2024-11-30,Electronics,Alberta,860.69,1,860.69,Pending,14
+ORD-11614,2024-12-01,Electronics,Ontario,375.58,1,375.58,Fulfilled,6
+ORD-11615,2024-12-01,Sports & Outdoors,British Columbia,225.67,3,677.01,Fulfilled,4
+ORD-11616,2024-12-01,Electronics,Alberta,598.32,3,1794.96,Fulfilled,1
+ORD-11617,2024-12-01,Electronics,Alberta,414.97,1,414.97,Fulfilled,2
+ORD-11618,2024-12-01,Home & Garden,Ontario,239.36,1,239.36,Fulfilled,1
+ORD-11619,2024-12-01,Home & Garden,Ontario,181.04,1,181.04,Fulfilled,1
+ORD-11620,2024-12-01,Electronics,Quebec,498.16,1,498.16,Fulfilled,5
+ORD-11621,2024-12-01,Beauty & Personal Care,Alberta,56.98,1,56.98,Fulfilled,6
+ORD-11622,2024-12-01,Sports & Outdoors,Ontario,100.42,1,100.42,Fulfilled,4
+ORD-11623,2024-12-01,Electronics,Ontario,151.36,1,151.36,Fulfilled,5
+ORD-11624,2024-12-01,Electronics,Quebec,292.27,1,292.27,Pending,8
+ORD-11625,2024-12-01,Books,Ontario,43.66,1,43.66,Pending,16
+ORD-11626,2024-12-01,Electronics,Quebec,109.03,1,109.03,Fulfilled,6
+ORD-11627,2024-12-01,Electronics,Ontario,343.94,1,343.94,Fulfilled,4
+ORD-11628,2024-12-01,Home & Garden,British Columbia,216.52,1,216.52,Pending,9
+ORD-11629,2024-12-02,Electronics,Ontario,751.63,1,751.63,Returned,9
+ORD-11630,2024-12-02,Electronics,Ontario,665.48,2,1330.96,Fulfilled,5
+ORD-11631,2024-12-02,Beauty & Personal Care,Nova Scotia,70.75,1,70.75,Fulfilled,1
+ORD-11632,2024-12-02,Electronics,Ontario,274.16,1,274.16,Fulfilled,4
+ORD-11633,2024-12-02,Electronics,Ontario,167.09,1,167.09,Fulfilled,7
+ORD-11634,2024-12-02,Electronics,Quebec,772.62,2,1545.24,Fulfilled,6
+ORD-11635,2024-12-02,Electronics,Quebec,541.19,1,541.19,Returned,8
+ORD-11636,2024-12-02,Sports & Outdoors,British Columbia,50.19,2,100.38,Fulfilled,3
+ORD-11637,2024-12-02,Clothing,Manitoba,105.72,1,105.72,Fulfilled,1
+ORD-11638,2024-12-03,Electronics,Ontario,233.71,2,467.42,Fulfilled,1
+ORD-11639,2024-12-03,Electronics,Alberta,697.35,1,697.35,Fulfilled,3
+ORD-11640,2024-12-03,Home & Garden,Quebec,258.14,1,258.14,Fulfilled,3
+ORD-11641,2024-12-03,Electronics,British Columbia,577.4,1,577.4,Fulfilled,1
+ORD-11642,2024-12-03,Electronics,Ontario,311.06,2,622.12,Fulfilled,2
+ORD-11643,2024-12-03,Clothing,Ontario,34.32,1,34.32,Fulfilled,3
+ORD-11644,2024-12-03,Electronics,Quebec,434.73,1,434.73,Pending,9
+ORD-11645,2024-12-04,Electronics,British Columbia,481.73,1,481.73,Fulfilled,1
+ORD-11646,2024-12-04,Electronics,British Columbia,838.81,1,838.81,Fulfilled,2
+ORD-11647,2024-12-04,Home & Garden,Quebec,160.73,1,160.73,Fulfilled,6
+ORD-11648,2024-12-04,Electronics,Ontario,147.9,2,295.8,Fulfilled,2
+ORD-11649,2024-12-04,Electronics,Ontario,242.49,1,242.49,Fulfilled,4
+ORD-11650,2024-12-04,Electronics,Ontario,750.45,1,750.45,Fulfilled,2
+ORD-11651,2024-12-04,Sports & Outdoors,Ontario,93.35,1,93.35,Fulfilled,1
+ORD-11652,2024-12-04,Electronics,Manitoba,578.79,1,578.79,Pending,19
+ORD-11653,2024-12-05,Home & Garden,Ontario,116.33,1,116.33,Returned,10
+ORD-11654,2024-12-05,Clothing,Ontario,146.66,2,293.32,Fulfilled,7
+ORD-11655,2024-12-05,Books,Quebec,48.77,1,48.77,Fulfilled,2
+ORD-11656,2024-12-05,Clothing,Ontario,22.25,1,22.25,Fulfilled,2
+ORD-11657,2024-12-05,Clothing,Ontario,39.05,1,39.05,Fulfilled,6
+ORD-11658,2024-12-06,Sports & Outdoors,Nova Scotia,86.6,1,86.6,Fulfilled,1
+ORD-11659,2024-12-06,Sports & Outdoors,Ontario,103.41,1,103.41,Fulfilled,7
+ORD-11660,2024-12-06,Books,Quebec,14.5,1,14.5,Fulfilled,1
+ORD-11661,2024-12-06,Electronics,British Columbia,237.21,3,711.63,Fulfilled,1
+ORD-11662,2024-12-06,Electronics,Quebec,877.29,1,877.29,Fulfilled,2
+ORD-11663,2024-12-06,Books,Ontario,14.31,1,14.31,Fulfilled,5
+ORD-11664,2024-12-06,Books,British Columbia,48.32,1,48.32,Fulfilled,6
+ORD-11665,2024-12-06,Electronics,Ontario,550.77,2,1101.54,Fulfilled,2
+ORD-11666,2024-12-07,Electronics,Quebec,418.43,1,418.43,Returned,8
+ORD-11667,2024-12-07,Electronics,Nova Scotia,474.08,1,474.08,Fulfilled,2
+ORD-11668,2024-12-07,Clothing,Ontario,92.55,1,92.55,Fulfilled,1
+ORD-11669,2024-12-07,Sports & Outdoors,Ontario,39.0,1,39.0,Fulfilled,1
+ORD-11670,2024-12-07,Clothing,Ontario,65.78,2,131.56,Fulfilled,2
+ORD-11671,2024-12-07,Electronics,Ontario,780.15,1,780.15,Fulfilled,2
+ORD-11672,2024-12-07,Beauty & Personal Care,Quebec,19.98,1,19.98,Fulfilled,1
+ORD-11673,2024-12-07,Electronics,Ontario,842.98,1,842.98,Fulfilled,4
+ORD-11674,2024-12-07,Clothing,Nova Scotia,32.75,1,32.75,Fulfilled,3
+ORD-11675,2024-12-07,Electronics,British Columbia,794.53,2,1589.06,Fulfilled,7
+ORD-11676,2024-12-07,Electronics,Ontario,521.13,1,521.13,Fulfilled,5
+ORD-11677,2024-12-07,Beauty & Personal Care,British Columbia,22.83,2,45.66,Pending,9
+ORD-11678,2024-12-08,Electronics,Nova Scotia,655.7,1,655.7,Fulfilled,4
+ORD-11679,2024-12-08,Beauty & Personal Care,British Columbia,73.87,1,73.87,Fulfilled,1
+ORD-11680,2024-12-08,Sports & Outdoors,Quebec,96.52,1,96.52,Fulfilled,2
+ORD-11681,2024-12-08,Home & Garden,Manitoba,266.39,1,266.39,Pending,10
+ORD-11682,2024-12-08,Electronics,Ontario,736.35,2,1472.7,Fulfilled,1
+ORD-11683,2024-12-08,Electronics,Ontario,888.24,1,888.24,Fulfilled,7
+ORD-11684,2024-12-08,Electronics,British Columbia,331.6,1,331.6,Fulfilled,6
+ORD-11685,2024-12-08,Clothing,Quebec,111.19,1,111.19,Fulfilled,4
+ORD-11686,2024-12-08,Electronics,Manitoba,593.71,1,593.71,Fulfilled,6
+ORD-11687,2024-12-08,Beauty & Personal Care,Ontario,43.94,1,43.94,Fulfilled,1
+ORD-11688,2024-12-08,Electronics,Manitoba,491.84,1,491.84,Fulfilled,1
+ORD-11689,2024-12-08,Sports & Outdoors,British Columbia,42.23,1,42.23,Fulfilled,2
+ORD-11690,2024-12-09,Clothing,Alberta,108.56,2,217.12,Fulfilled,4
+ORD-11691,2024-12-09,Electronics,Ontario,170.42,1,170.42,Fulfilled,5
+ORD-11692,2024-12-09,Sports & Outdoors,Quebec,134.74,1,134.74,Fulfilled,5
+ORD-11693,2024-12-09,Clothing,Quebec,70.84,1,70.84,Fulfilled,4
+ORD-11694,2024-12-09,Sports & Outdoors,Ontario,92.34,1,92.34,Fulfilled,5
+ORD-11695,2024-12-09,Electronics,Quebec,809.23,1,809.23,Fulfilled,3
+ORD-11696,2024-12-10,Home & Garden,Ontario,294.97,1,294.97,Pending,16
+ORD-11697,2024-12-10,Electronics,Manitoba,496.29,1,496.29,Fulfilled,2
+ORD-11698,2024-12-10,Electronics,Quebec,338.39,1,338.39,Fulfilled,3
+ORD-11699,2024-12-10,Sports & Outdoors,Quebec,233.15,1,233.15,Pending,15
+ORD-11700,2024-12-10,Electronics,British Columbia,610.12,1,610.12,Pending,20
+ORD-11701,2024-12-10,Home & Garden,Ontario,216.88,1,216.88,Fulfilled,5
+ORD-11702,2024-12-11,Electronics,Ontario,672.94,1,672.94,Fulfilled,4
+ORD-11703,2024-12-11,Beauty & Personal Care,British Columbia,63.18,3,189.54,Fulfilled,6
+ORD-11704,2024-12-11,Sports & Outdoors,Ontario,223.76,1,223.76,Fulfilled,4
+ORD-11705,2024-12-11,Books,Ontario,20.01,1,20.01,Fulfilled,4
+ORD-11706,2024-12-11,Sports & Outdoors,Quebec,214.94,2,429.88,Fulfilled,6
+ORD-11707,2024-12-11,Clothing,Ontario,102.85,1,102.85,Fulfilled,4
+ORD-11708,2024-12-11,Clothing,Ontario,46.15,1,46.15,Fulfilled,7
+ORD-11709,2024-12-11,Sports & Outdoors,Ontario,35.32,3,105.96,Fulfilled,1
+ORD-11710,2024-12-11,Sports & Outdoors,Manitoba,109.09,1,109.09,Fulfilled,1
+ORD-11711,2024-12-11,Electronics,Quebec,864.07,1,864.07,Fulfilled,2
+ORD-11712,2024-12-11,Sports & Outdoors,Quebec,134.21,1,134.21,Fulfilled,5
+ORD-11713,2024-12-12,Clothing,Quebec,133.61,1,133.61,Fulfilled,5
+ORD-11714,2024-12-12,Electronics,Ontario,245.98,1,245.98,Fulfilled,2
+ORD-11715,2024-12-12,Sports & Outdoors,Ontario,212.18,1,212.18,Fulfilled,7
+ORD-11716,2024-12-12,Books,Nova Scotia,12.98,1,12.98,Pending,17
+ORD-11717,2024-12-12,Clothing,British Columbia,27.35,1,27.35,Fulfilled,4
+ORD-11718,2024-12-12,Beauty & Personal Care,Nova Scotia,55.72,1,55.72,Fulfilled,2
+ORD-11719,2024-12-13,Electronics,Ontario,744.24,1,744.24,Fulfilled,1
+ORD-11720,2024-12-13,Electronics,Ontario,855.79,2,1711.58,Fulfilled,7
+ORD-11721,2024-12-13,Sports & Outdoors,Ontario,45.56,1,45.56,Fulfilled,1
+ORD-11722,2024-12-13,Books,British Columbia,15.17,1,15.17,Fulfilled,4
+ORD-11723,2024-12-13,Clothing,Quebec,76.09,1,76.09,Pending,11
+ORD-11724,2024-12-13,Electronics,Ontario,707.56,2,1415.12,Fulfilled,7
+ORD-11725,2024-12-13,Electronics,Quebec,65.37,1,65.37,Fulfilled,4
+ORD-11726,2024-12-13,Home & Garden,British Columbia,142.37,1,142.37,Fulfilled,5
+ORD-11727,2024-12-13,Beauty & Personal Care,Ontario,23.55,1,23.55,Fulfilled,2
+ORD-11728,2024-12-14,Clothing,Alberta,125.0,1,125.0,Fulfilled,7
+ORD-11729,2024-12-14,Electronics,Quebec,740.72,1,740.72,Fulfilled,2
+ORD-11730,2024-12-14,Electronics,Ontario,562.04,2,1124.08,Returned,5
+ORD-11731,2024-12-14,Home & Garden,British Columbia,58.64,1,58.64,Fulfilled,5
+ORD-11732,2024-12-14,Electronics,Quebec,741.4,2,1482.8,Pending,15
+ORD-11733,2024-12-14,Home & Garden,Nova Scotia,239.55,1,239.55,Fulfilled,5
+ORD-11734,2024-12-14,Books,Ontario,31.65,1,31.65,Fulfilled,4
+ORD-11735,2024-12-14,Home & Garden,Quebec,101.93,1,101.93,Fulfilled,5
+ORD-11736,2024-12-14,Electronics,Quebec,229.14,1,229.14,Fulfilled,2
+ORD-11737,2024-12-14,Electronics,Ontario,424.23,2,848.46,Returned,3
+ORD-11738,2024-12-15,Clothing,Ontario,145.45,1,145.45,Pending,14
+ORD-11739,2024-12-15,Clothing,Alberta,70.0,1,70.0,Fulfilled,2
+ORD-11740,2024-12-15,Home & Garden,Quebec,206.6,1,206.6,Fulfilled,1
+ORD-11741,2024-12-15,Books,Alberta,23.44,2,46.88,Fulfilled,7
+ORD-11742,2024-12-15,Clothing,Alberta,64.31,2,128.62,Fulfilled,4
+ORD-11743,2024-12-15,Sports & Outdoors,Manitoba,195.52,2,391.04,Fulfilled,6
+ORD-11744,2024-12-15,Beauty & Personal Care,Ontario,79.35,1,79.35,Fulfilled,6
+ORD-11745,2024-12-15,Clothing,British Columbia,41.12,1,41.12,Fulfilled,2
+ORD-11746,2024-12-15,Electronics,Ontario,729.64,3,2188.92,Fulfilled,2
+ORD-11747,2024-12-16,Clothing,Ontario,55.65,1,55.65,Fulfilled,6
+ORD-11748,2024-12-16,Sports & Outdoors,Quebec,57.34,1,57.34,Fulfilled,3
+ORD-11749,2024-12-16,Books,British Columbia,10.68,1,10.68,Fulfilled,3
+ORD-11750,2024-12-16,Clothing,Alberta,48.31,1,48.31,Pending,12
+ORD-11751,2024-12-16,Books,Quebec,48.12,1,48.12,Fulfilled,7
+ORD-11752,2024-12-16,Electronics,Alberta,158.13,1,158.13,Fulfilled,5
+ORD-11753,2024-12-16,Home & Garden,Ontario,205.01,1,205.01,Fulfilled,4
+ORD-11754,2024-12-16,Clothing,Ontario,113.25,1,113.25,Fulfilled,3
+ORD-11755,2024-12-16,Beauty & Personal Care,Ontario,69.14,2,138.28,Fulfilled,1
+ORD-11756,2024-12-17,Electronics,British Columbia,146.2,1,146.2,Fulfilled,5
+ORD-11757,2024-12-17,Electronics,Alberta,403.56,1,403.56,Pending,10
+ORD-11758,2024-12-17,Electronics,Quebec,356.23,3,1068.69,Pending,13
+ORD-11759,2024-12-17,Clothing,Nova Scotia,100.84,1,100.84,Fulfilled,2
+ORD-11760,2024-12-17,Books,Ontario,34.35,2,68.7,Fulfilled,7
+ORD-11761,2024-12-17,Sports & Outdoors,Alberta,186.81,2,373.62,Fulfilled,5
+ORD-11762,2024-12-17,Electronics,Quebec,373.92,3,1121.76,Fulfilled,1
+ORD-11763,2024-12-17,Beauty & Personal Care,Nova Scotia,49.57,3,148.71,Fulfilled,6
+ORD-11764,2024-12-17,Clothing,Quebec,130.18,1,130.18,Fulfilled,4
+ORD-11765,2024-12-18,Clothing,Ontario,128.67,1,128.67,Fulfilled,2
+ORD-11766,2024-12-18,Sports & Outdoors,Nova Scotia,80.79,1,80.79,Returned,6
+ORD-11767,2024-12-18,Clothing,Nova Scotia,73.28,1,73.28,Fulfilled,1
+ORD-11768,2024-12-18,Books,Quebec,34.2,1,34.2,Fulfilled,5
+ORD-11769,2024-12-18,Sports & Outdoors,Nova Scotia,233.65,1,233.65,Pending,18
+ORD-11770,2024-12-18,Clothing,Ontario,53.83,1,53.83,Fulfilled,1
+ORD-11771,2024-12-18,Clothing,British Columbia,39.28,1,39.28,Pending,11
+ORD-11772,2024-12-18,Books,Manitoba,10.61,1,10.61,Fulfilled,5
+ORD-11773,2024-12-18,Home & Garden,British Columbia,52.76,2,105.52,Pending,8
+ORD-11774,2024-12-18,Home & Garden,Nova Scotia,61.39,2,122.78,Pending,14
+ORD-11775,2024-12-19,Home & Garden,Ontario,105.67,1,105.67,Pending,13
+ORD-11776,2024-12-19,Clothing,Quebec,149.23,1,149.23,Fulfilled,3
+ORD-11777,2024-12-19,Beauty & Personal Care,Manitoba,54.15,1,54.15,Fulfilled,7
+ORD-11778,2024-12-19,Clothing,Ontario,43.84,2,87.68,Pending,16
+ORD-11779,2024-12-19,Electronics,Manitoba,554.51,1,554.51,Fulfilled,4
+ORD-11780,2024-12-19,Electronics,Ontario,664.14,1,664.14,Fulfilled,2
+ORD-11781,2024-12-19,Electronics,Ontario,529.5,2,1059.0,Fulfilled,7
+ORD-11782,2024-12-20,Electronics,Alberta,860.48,1,860.48,Returned,6
+ORD-11783,2024-12-20,Clothing,Ontario,134.34,1,134.34,Fulfilled,2
+ORD-11784,2024-12-20,Electronics,Ontario,423.07,2,846.14,Fulfilled,3
+ORD-11785,2024-12-20,Beauty & Personal Care,Alberta,74.71,1,74.71,Fulfilled,2
+ORD-11786,2024-12-20,Clothing,British Columbia,41.94,1,41.94,Fulfilled,5
+ORD-11787,2024-12-20,Clothing,Ontario,83.48,2,166.96,Fulfilled,3
+ORD-11788,2024-12-20,Beauty & Personal Care,Quebec,61.24,1,61.24,Pending,12
+ORD-11789,2024-12-21,Books,British Columbia,27.28,1,27.28,Pending,12
+ORD-11790,2024-12-21,Sports & Outdoors,Ontario,107.81,1,107.81,Fulfilled,6
+ORD-11791,2024-12-21,Electronics,Ontario,335.03,1,335.03,Fulfilled,6
+ORD-11792,2024-12-21,Sports & Outdoors,Quebec,99.25,2,198.5,Fulfilled,6
+ORD-11793,2024-12-21,Sports & Outdoors,Ontario,215.1,1,215.1,Pending,8
+ORD-11794,2024-12-21,Beauty & Personal Care,Quebec,27.2,1,27.2,Pending,11
+ORD-11795,2024-12-21,Home & Garden,Ontario,66.63,2,133.26,Fulfilled,3
+ORD-11796,2024-12-21,Electronics,Quebec,125.39,1,125.39,Fulfilled,2
+ORD-11797,2024-12-21,Electronics,Ontario,524.07,1,524.07,Fulfilled,4
+ORD-11798,2024-12-21,Home & Garden,Quebec,198.52,1,198.52,Fulfilled,5
+ORD-11799,2024-12-21,Home & Garden,Ontario,107.52,1,107.52,Fulfilled,4
+ORD-11800,2024-12-21,Clothing,Quebec,97.71,1,97.71,Fulfilled,2
+ORD-11801,2024-12-21,Electronics,Manitoba,691.71,1,691.71,Returned,8
+ORD-11802,2024-12-22,Electronics,Nova Scotia,611.51,1,611.51,Fulfilled,2
+ORD-11803,2024-12-22,Sports & Outdoors,British Columbia,207.03,1,207.03,Fulfilled,2
+ORD-11804,2024-12-22,Electronics,Ontario,232.83,2,465.66,Fulfilled,5
+ORD-11805,2024-12-22,Sports & Outdoors,Ontario,99.87,1,99.87,Fulfilled,4
+ORD-11806,2024-12-22,Electronics,Ontario,462.67,1,462.67,Fulfilled,1
+ORD-11807,2024-12-22,Electronics,British Columbia,536.62,1,536.62,Fulfilled,6
+ORD-11808,2024-12-22,Electronics,Nova Scotia,569.13,1,569.13,Fulfilled,6
+ORD-11809,2024-12-22,Electronics,Ontario,713.36,1,713.36,Fulfilled,7
+ORD-11810,2024-12-22,Clothing,Quebec,87.41,1,87.41,Fulfilled,2
+ORD-11811,2024-12-22,Books,British Columbia,38.7,1,38.7,Fulfilled,3
+ORD-11812,2024-12-22,Electronics,Ontario,673.32,2,1346.64,Fulfilled,1
+ORD-11813,2024-12-22,Sports & Outdoors,Quebec,140.32,2,280.64,Fulfilled,3
+ORD-11814,2024-12-23,Home & Garden,Quebec,34.28,1,34.28,Fulfilled,4
+ORD-11815,2024-12-23,Home & Garden,Ontario,228.63,1,228.63,Fulfilled,1
+ORD-11816,2024-12-23,Clothing,Quebec,115.23,1,115.23,Fulfilled,5
+ORD-11817,2024-12-23,Home & Garden,Ontario,227.36,2,454.72,Fulfilled,5
+ORD-11818,2024-12-23,Books,Alberta,27.0,1,27.0,Fulfilled,4
+ORD-11819,2024-12-23,Electronics,Ontario,607.63,1,607.63,Fulfilled,1
+ORD-11820,2024-12-23,Electronics,British Columbia,286.76,1,286.76,Fulfilled,5
+ORD-11821,2024-12-24,Beauty & Personal Care,Quebec,76.59,2,153.18,Fulfilled,4
+ORD-11822,2024-12-24,Electronics,Nova Scotia,387.74,1,387.74,Fulfilled,5
+ORD-11823,2024-12-24,Electronics,Ontario,172.2,1,172.2,Fulfilled,5
+ORD-11824,2024-12-24,Electronics,Alberta,466.33,1,466.33,Fulfilled,5
+ORD-11825,2024-12-24,Books,Quebec,43.58,2,87.16,Fulfilled,4
+ORD-11826,2024-12-24,Electronics,Ontario,337.18,1,337.18,Fulfilled,5
+ORD-11827,2024-12-25,Electronics,Quebec,691.77,2,1383.54,Fulfilled,3
+ORD-11828,2024-12-25,Beauty & Personal Care,Ontario,42.29,1,42.29,Fulfilled,6
+ORD-11829,2024-12-25,Beauty & Personal Care,Ontario,17.34,1,17.34,Fulfilled,7
+ORD-11830,2024-12-25,Electronics,British Columbia,153.25,1,153.25,Pending,9
+ORD-11831,2024-12-25,Electronics,British Columbia,195.1,2,390.2,Fulfilled,6
+ORD-11832,2024-12-25,Books,British Columbia,10.36,1,10.36,Returned,7
+ORD-11833,2024-12-25,Clothing,Quebec,68.3,1,68.3,Fulfilled,5
+ORD-11834,2024-12-25,Home & Garden,Alberta,286.79,1,286.79,Fulfilled,4
+ORD-11835,2024-12-25,Clothing,Nova Scotia,140.51,1,140.51,Pending,10
+ORD-11836,2024-12-25,Electronics,Quebec,452.78,1,452.78,Fulfilled,4
+ORD-11837,2024-12-26,Electronics,Quebec,219.37,1,219.37,Fulfilled,1
+ORD-11838,2024-12-26,Electronics,British Columbia,182.98,1,182.98,Fulfilled,2
+ORD-11839,2024-12-26,Electronics,Ontario,213.73,1,213.73,Pending,14
+ORD-11840,2024-12-26,Clothing,Ontario,101.18,1,101.18,Fulfilled,5
+ORD-11841,2024-12-26,Home & Garden,Ontario,187.97,1,187.97,Fulfilled,2
+ORD-11842,2024-12-26,Electronics,Ontario,727.34,1,727.34,Fulfilled,3
+ORD-11843,2024-12-26,Clothing,Alberta,98.61,3,295.83,Fulfilled,5
+ORD-11844,2024-12-27,Electronics,Ontario,247.05,1,247.05,Pending,17
+ORD-11845,2024-12-27,Electronics,Ontario,793.41,1,793.41,Pending,8
+ORD-11846,2024-12-27,Electronics,Alberta,411.58,1,411.58,Fulfilled,7
+ORD-11847,2024-12-27,Electronics,Quebec,370.7,1,370.7,Fulfilled,3
+ORD-11848,2024-12-27,Books,Ontario,13.12,1,13.12,Fulfilled,2
+ORD-11849,2024-12-27,Beauty & Personal Care,Alberta,59.78,2,119.56,Fulfilled,4
+ORD-11850,2024-12-27,Home & Garden,Ontario,58.06,2,116.12,Fulfilled,2
+ORD-11851,2024-12-27,Electronics,Ontario,446.15,1,446.15,Fulfilled,2
+ORD-11852,2024-12-27,Home & Garden,Manitoba,278.16,1,278.16,Fulfilled,6
+ORD-11853,2024-12-27,Beauty & Personal Care,Ontario,35.26,1,35.26,Fulfilled,3
+ORD-11854,2024-12-27,Electronics,Ontario,265.69,2,531.38,Fulfilled,1
+ORD-11855,2024-12-28,Electronics,Nova Scotia,648.61,1,648.61,Fulfilled,5
+ORD-11856,2024-12-28,Sports & Outdoors,Alberta,234.06,3,702.18,Fulfilled,4
+ORD-11857,2024-12-28,Electronics,Quebec,600.41,1,600.41,Fulfilled,3
+ORD-11858,2024-12-28,Electronics,Manitoba,180.2,1,180.2,Pending,10
+ORD-11859,2024-12-28,Electronics,Alberta,151.5,1,151.5,Fulfilled,3
+ORD-11860,2024-12-28,Electronics,Quebec,885.88,1,885.88,Fulfilled,1
+ORD-11861,2024-12-28,Electronics,Quebec,814.71,2,1629.42,Fulfilled,5
+ORD-11862,2024-12-28,Home & Garden,Ontario,28.89,1,28.89,Fulfilled,6
+ORD-11863,2024-12-28,Home & Garden,Ontario,251.88,1,251.88,Fulfilled,1
+ORD-11864,2024-12-28,Electronics,Ontario,567.24,1,567.24,Fulfilled,6
+ORD-11865,2024-12-28,Sports & Outdoors,Alberta,30.7,1,30.7,Fulfilled,3
+ORD-11866,2024-12-28,Clothing,Alberta,31.18,2,62.36,Fulfilled,1
+ORD-11867,2024-12-28,Electronics,Ontario,319.87,1,319.87,Fulfilled,2
+ORD-11868,2024-12-28,Sports & Outdoors,Ontario,112.39,1,112.39,Fulfilled,2
+ORD-11869,2024-12-28,Electronics,Quebec,851.25,2,1702.5,Fulfilled,6
+ORD-11870,2024-12-29,Home & Garden,Ontario,63.61,1,63.61,Fulfilled,2
+ORD-11871,2024-12-29,Electronics,Ontario,882.38,1,882.38,Fulfilled,1
+ORD-11872,2024-12-29,Clothing,Quebec,65.34,1,65.34,Fulfilled,6
+ORD-11873,2024-12-29,Home & Garden,Ontario,286.15,1,286.15,Fulfilled,5
+ORD-11874,2024-12-29,Electronics,Quebec,344.87,2,689.74,Fulfilled,2
+ORD-11875,2024-12-29,Electronics,Nova Scotia,518.86,1,518.86,Fulfilled,5
+ORD-11876,2024-12-29,Sports & Outdoors,Ontario,132.88,1,132.88,Fulfilled,6
+ORD-11877,2024-12-29,Home & Garden,British Columbia,153.48,1,153.48,Fulfilled,6
+ORD-11878,2024-12-29,Clothing,Ontario,111.16,1,111.16,Pending,8
+ORD-11879,2024-12-30,Electronics,Quebec,135.17,2,270.34,Fulfilled,4
+ORD-11880,2024-12-30,Clothing,Alberta,77.06,1,77.06,Fulfilled,6
+ORD-11881,2024-12-30,Clothing,British Columbia,128.42,1,128.42,Fulfilled,3
+ORD-11882,2024-12-30,Clothing,British Columbia,25.21,2,50.42,Fulfilled,5
+ORD-11883,2024-12-30,Electronics,British Columbia,278.95,1,278.95,Fulfilled,2
+ORD-11884,2024-12-30,Clothing,Manitoba,135.25,3,405.75,Returned,6
+ORD-11885,2024-12-31,Electronics,Ontario,865.92,3,2597.76,Fulfilled,7
+ORD-11886,2024-12-31,Electronics,Ontario,386.58,1,386.58,Fulfilled,2
+ORD-11887,2024-12-31,Books,Ontario,13.21,1,13.21,Fulfilled,1
+ORD-11888,2024-12-31,Home & Garden,Ontario,177.71,2,355.42,Fulfilled,2
+ORD-11889,2024-12-31,Electronics,British Columbia,633.76,1,633.76,Pending,18
+ORD-11890,2024-12-31,Electronics,British Columbia,256.32,2,512.64,Fulfilled,3
+ORD-11891,2024-12-31,Sports & Outdoors,Ontario,200.11,2,400.22,Fulfilled,6
+ORD-11892,2024-12-31,Books,Quebec,31.35,1,31.35,Fulfilled,5
+ORD-11893,2024-12-31,Electronics,Manitoba,201.43,1,201.43,Fulfilled,5
+ORD-11894,2024-12-31,Sports & Outdoors,Quebec,195.36,2,390.72,Fulfilled,2
+ORD-11895,2024-12-31,Clothing,Ontario,59.24,1,59.24,Fulfilled,2
